@@ -63,17 +63,15 @@
           "items": {
             "type": "object",
             "additionalProperties": false,
-            "$comment": "Geschrapt op 17-08-2026: `deuren` en het volledige kofferblok (`koffer` met liter/breedte_cm/hoogte_cm/diepte_cm). Ze staan bewust niet meer in `properties`, zodat `additionalProperties: false` hierboven ze ook actief tegenhoudt in plaats van ze alleen niet te eisen. Op 12-09-2026 ging `inschrijving` er op dezelfde manier uit: de fiscale categorie leest als een vorm terwijl ze een belastingregime is, en de kaart deed er niets mee. `carrosserie` blijft het veld dat zegt hoe een wagen eruitziet; de inschrijving zit nog in `vehicle_type_id`.",
+            "$comment": "Geschrapt op 17-08-2026: `deuren` en het volledige kofferblok (`koffer` met liter/breedte_cm/hoogte_cm/diepte_cm). Ze staan bewust niet meer in `properties`, zodat `additionalProperties: false` hierboven ze ook actief tegenhoudt in plaats van ze alleen niet te eisen. Op 12-09-2026 ging `inschrijving` er op dezelfde manier uit: de fiscale categorie leest als een vorm terwijl ze een belastingregime is, en de kaart deed er niets mee. `carrosserie` blijft het veld dat zegt hoe een wagen eruitziet. Sinds 11-2026 volgt ook `vehicle_type_id` de carrosserie en niet meer de inschrijving, die niet in de publieke API staat. Ook sinds 11-2026 is `carrosserie` niet meer verplicht (een geplande run laat ze leeg voor een model dat nog niet ingedeeld is; `vehicle_type_id` heeft dan geen vormdeel), en is `bouwjaar` niet meer verplicht: een onmogelijk bouwjaar in de bron blijft weg in plaats van geraden te worden.",
             "required": [
               "station_id",
               "vehicle_type_id",
               "naam",
               "merk",
               "model",
-              "carrosserie",
               "brandstof",
               "zitplaatsen",
-              "bouwjaar",
               "versnellingsbak",
               "toebehoren",
               "plaats",
@@ -86,9 +84,9 @@
                 "pattern": "^st-[a-z]{12}$"
               },
               "vehicle_type_id": {
-                "description": "Verwijst naar vehicle_types.json.",
+                "description": "Verwijst naar vehicle_types.json: aandrijving, carrosserie (passenger = personenwagen, van = bestelwagen; ontbreekt als ze nog niet bekend is) en zitplaatsen.",
                 "type": "string",
-                "pattern": "^car-[a-z_]+-(passenger|freight)-[0-9]+$"
+                "pattern": "^car-[a-z_]+(-(passenger|van))?-[0-9]+$"
               },
               "naam": {
                 "type": "string",

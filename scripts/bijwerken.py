@@ -14,18 +14,18 @@ venster open, zodat je kunt lezen wat er gebeurd is.
 
 Waarom de volgorde vastligt
 ---------------------------
-De drie laatste scripts LEZEN uit de feed die het eerste schrijft. `haal_ov.py` schrijft er
-zelfs de datum van de feed bij, en de kaart toont die gegevens alleen als die datum klopt.
-Vandaar: eerst de feed, dan de rest. Dat is de enige reden dat dit script bestaat — zo hoeft
+De drie laatste scripts LEZEN uit de feed die het eerste schrijft. Vandaar: eerst de feed,
+dan de rest. (De geplande run in de interne repo draait elke nacht alleen de eerste drie,
+`--alleen feed,fotos,bereik`; het openbaar vervoer gebeurt met de hand.) Dat is de enige reden dat dit script bestaat — zo hoeft
 niemand die volgorde en die voorwaarden te onthouden.
 
 Wat het NIET doet
 -----------------
-De databankreplica inladen — dat gebeurt in de data-analytics-repo, vóór dit script. De
-replica lezen doet het ook niet zelf: dat doet `scripts/lees_replica.py` in de interne repo
-(`degage-deelautokaart-gbfs-private`, naast deze map), die daarna de bouwer in deze repo
-aanroept. En publiceren doet het niet vanzelf: dat biedt het aan het eind aan, en het gebeurt pas als je
-met zoveel woorden ja zegt.
+De vloot ophalen doet het niet zelf: dat doet `scripts/lees_api.py` in de interne repo
+(`degage-deelautokaart-gbfs-private`, naast deze map). Dat haalt de auto's op bij de
+publieke API van Dégage en roept daarna de bouwer in deze repo aan. En publiceren doet
+het niet vanzelf: dat biedt het aan het eind aan, en het gebeurt pas als je met zoveel
+woorden ja zegt.
 """
 
 from __future__ import annotations
@@ -40,7 +40,7 @@ from pathlib import Path
 
 HIER = Path(__file__).resolve().parent
 REPO = HIER.parent
-# De interne repo, met het script dat de replica leest. Zie de docstring.
+# De interne repo, met het script dat de vloot ophaalt. Zie de docstring.
 PRIVAAT = REPO.parent / "degage-deelautokaart-gbfs-private"
 
 BREED = 100
@@ -63,8 +63,8 @@ class Stap:
 
 
 STAPPEN = [
-    Stap("feed", "de feed genereren", "lees_replica.py",
-         "uit de databankreplica       -> gbfs/", False, "een halve minuut",
+    Stap("feed", "de feed genereren", "lees_api.py",
+         "uit de API van Dégage        -> gbfs/", True, "een halve minuut",
          map=PRIVAAT / "scripts"),
     Stap("fotos", "de modelfoto's ophalen", "haal_stockfotos.py",
          "van Wikimedia Commons        -> map/fotos/", True,
@@ -90,11 +90,12 @@ UITVOER = [
     "map/bereik.json",
     "map/ov.json",
     "scripts/carrosserie.json",
+    "scripts/districten.json",
 ]
 
 # Wat de publiceerstap aanbiedt — mappen, want er komen ook fotobestanden bij.
 TE_PUBLICEREN = ["gbfs", "map/fotos", "map/bereik.json", "map/ov.json",
-                 "scripts/carrosserie.json"]
+                 "scripts/carrosserie.json", "scripts/districten.json"]
 
 
 def zeg(regel: str = "") -> None:
@@ -130,7 +131,7 @@ def momentopname() -> dict[str, str | None]:
 def controleer_vooraf(stappen: list[Stap]) -> list[str]:
     """Kijkt na wat er nodig is en geeft de klachten terug; een lege lijst is goed nieuws.
 
-    Dit gebeurt VÓÓR de eerste stap, niet halverwege: een ontbrekende replica na tien
+    Dit gebeurt VÓÓR de eerste stap, niet halverwege: een ontbrekende module na tien
     minuten foto's ophalen is dezelfde fout, maar op het slechtst denkbare moment.
     """
     klachten: list[str] = []
@@ -143,56 +144,35 @@ def controleer_vooraf(stappen: list[Stap]) -> list[str]:
 
     heeft_feedstap = any(s.sleutel == "feed" for s in stappen)
     if heeft_feedstap:
-        for module, waarvoor in (("duckdb", "de databankreplica te lezen"),
-                                 ("jsonschema", "de feed te controleren")):
-            try:
-                __import__(module)
-            except ImportError:
-                zeg(f"  {module:<14} ONTBREEKT")
-                klachten.append(f"De module `{module}` ontbreekt — die is nodig om {waarvoor}. "
-                                f"Installeer ze met:   py -m pip install {module}")
-            else:
-                zeg(f"  {module:<14} aanwezig")
+        try:
+            __import__("jsonschema")
+        except ImportError:
+            zeg(f"  {'jsonschema':<14} ONTBREEKT")
+            klachten.append("De module `jsonschema` ontbreekt — die is nodig om de feed te "
+                            "controleren. Installeer ze met:   py -m pip install jsonschema")
+        else:
+            zeg(f"  {'jsonschema':<14} aanwezig")
 
-        # De feed bouwen kan alleen met de interne repo erbij: daar staat het script dat
-        # de replica leest.
-        if not (PRIVAAT / "scripts" / "lees_replica.py").is_file():
+        # De feed bouwen kan alleen met de interne repo erbij: daar staan het script dat de
+        # vloot ophaalt en de sleutel van de vervaging.
+        if not (PRIVAAT / "scripts" / "lees_api.py").is_file():
             zeg(f"  {'interne repo':<14} NIET GEVONDEN")
             zeg(f"  {'':<14}    gezocht op {PRIVAAT}")
             klachten.append(
                 "De interne repo `degage-deelautokaart-gbfs-private` staat niet naast deze "
-                "map. Daarin staat het script dat de databankreplica leest. Clone ze naast "
+                "map. Daarin staat het script dat de vloot ophaalt. Clone ze naast "
                 "deze map, of werk alleen de rest bij:\n"
                 "      py scripts/bijwerken.py --alleen fotos,bereik,ov")
             return klachten
         zeg(f"  {'interne repo':<14} {PRIVAAT}")
-
-        # Dat script weet zelf het beste waar de replica staat; we vragen het hém, zodat
-        # hier nooit een tweede, afwijkende zoekregel ontstaat.
-        replica, bron, bekeken = None, "niet kunnen nakijken", []
-        try:
-            sys.path.insert(0, str(PRIVAAT / "scripts"))
-            import lees_replica
-
-            replica, bron, bekeken = lees_replica.zoek_replica(None)
-        except Exception:                                   # noqa: BLE001
-            pass
-        if replica is not None and replica.is_file():
-            zeg(f"  {'replica':<14} {replica}")
-            zeg(f"  {'':<14} <- {bron}, {replica.stat().st_size / 1_000_000:.0f} MB")
-        else:
-            zeg(f"  {'replica':<14} NIET GEVONDEN")
-            if replica is not None:
-                zeg(f"  {'':<14}    {replica} bestaat niet ({bron})")
-            for kandidaat in bekeken:
-                zeg(f"  {'':<14}    gezocht op {kandidaat}")
+        if not (PRIVAAT / "vervaging-sleutel.txt").is_file():
+            zeg(f"  {'sleutel':<14} NIET GEVONDEN")
             klachten.append(
-                "De databankreplica (degage.duckdb) is er niet. Die zit bewust niet in deze "
-                "map — ze bevat persoonsgegevens. Pak de laatste replica-zip uit in een map "
-                "`degage-replica` NAAST deze map, of geef het pad mee:\n"
-                "      py scripts/bijwerken.py --replica <pad naar degage.duckdb>")
-    else:
-        zeg(f"  {'replica':<14} niet nodig (de feedstap wordt overgeslagen)")
+                "De sleutel van de vervaging (vervaging-sleutel.txt) staat niet in de interne "
+                "repo. Haal de laatste versie van die repo op; maak de sleutel NOOIT opnieuw "
+                "aan, want dan verspringt elke stip op de kaart.")
+        else:
+            zeg(f"  {'sleutel':<14} aanwezig")
 
     for stap in stappen:
         if not stap.pad.is_file():
@@ -305,15 +285,11 @@ def main() -> int:
     ap = argparse.ArgumentParser(
         description="Werk alles in één keer bij: feed, foto's, rijbereik en openbaar vervoer.",
         epilog="Zonder vlaggen doet dit script alles wat nodig is. De vlaggen hieronder zijn "
-               "er voor uitzonderingen, niet voor de gewone kwartaalronde.",
+               "er voor uitzonderingen, niet voor de gewone ronde.",
     )
     ap.add_argument("--alleen", default=None, metavar="STAP,STAP",
                     help="draai alleen deze stappen, kommagescheiden: "
                          + ", ".join(s.sleutel for s in STAPPEN))
-    ap.add_argument("--replica", default=None, metavar="PAD",
-                    help="pad naar degage.duckdb. Standaard wordt er naast deze map gezocht.")
-    ap.add_argument("--dump-datum", default=None, metavar="JJJJ-MM-DD",
-                    help="datum van de dump. Standaard uit de replica zelf.")
     ap.add_argument("--basis-url", default=None, metavar="URL",
                     help="publieke basis-URL van de feed. Standaard uit CNAME of de git-remote.")
     ap.add_argument("--opnieuw-fotos", action="store_true",
@@ -330,6 +306,9 @@ def main() -> int:
                     help="vraag achteraf niets over publiceren.")
     ap.add_argument("--no-interactive", action="store_true",
                     help="vraag niets, aan niemand. Faalt luid in plaats van te vragen.")
+    ap.add_argument("--onbekende-carrosserie-leeg", action="store_true",
+                    help="voor de geplande run: een nieuw model krijgt geen carrosserie in "
+                         "plaats van dat de feedstap faalt. De beheerpagina meldt het.")
     args = ap.parse_args()
 
     interactief = sys.stdin.isatty() and not args.no_interactive
@@ -387,14 +366,12 @@ def main() -> int:
     for nummer, stap in enumerate(stappen, 1):
         extra: list[str] = []
         if stap.sleutel == "feed":
-            if args.replica:
-                extra += ["--replica", args.replica]
-            if args.dump_datum:
-                extra += ["--dump-datum", args.dump_datum]
             if args.basis_url:
                 extra += ["--basis-url", args.basis_url]
             if args.no_interactive:
                 extra.append("--no-interactive")
+            if args.onbekende_carrosserie_leeg:
+                extra.append("--onbekende-carrosserie-leeg")
         elif stap.sleutel == "fotos" and args.opnieuw_fotos:
             extra.append("--opnieuw")
         elif stap.sleutel == "ov" and args.vernieuw_ov:
@@ -441,8 +418,8 @@ def main() -> int:
         if ongemoeid:
             zeg(f"  De overige {len(ongemoeid)} zijn onveranderd gebleven.")
     else:
-        zeg("  Geen enkel bestand is veranderd. Dat kan kloppen: dezelfde dump erin betekent")
-        zeg("  byte-voor-byte dezelfde feed eruit.")
+        zeg("  Geen enkel bestand is veranderd. Dat kan kloppen: dezelfde vloot op dezelfde")
+        zeg("  dag erin betekent byte-voor-byte dezelfde feed eruit.")
     zeg()
     zeg("  Kijk even of het klopt vóór je publiceert:")
     zeg("     py -m http.server 8000")

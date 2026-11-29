@@ -21,29 +21,23 @@ wat er gebeurd is.
 
 1. **Python.** Staat het er niet, dan zegt `BIJWERKEN.bat` dat en waar je het haalt. Vink bij
    het installeren *"Add python.exe to PATH"* aan.
-2. **Twee modules**, eenmalig te installeren:
+2. **Eén module**, eenmalig te installeren:
 
    ```
-   py -m pip install duckdb jsonschema
+   py -m pip install jsonschema
    ```
 
-3. **De databankreplica** — het bestand `degage.duckdb`. Dat zit **niet** in deze map en
-   hoort daar ook nooit in te komen: er staan persoonsgegevens in. Pak de laatste
-   replica-zip uit in een map `degage-replica` **naast** deze map:
+3. **Internet.** De feed komt uit de publieke API van Dégage,
+   [`degapp.be/api/v1/public/cars`](https://degapp.be/api/v1/public/cars); er is geen
+   databankreplica meer nodig.
+
+4. **De interne repo** `degage-deelautokaart-gbfs-private`, **naast** deze map. Daarin staan
+   het script dat de vloot ophaalt en de sleutel van de vervaging; zie
+   [De feed](#de-feed--genereer_gbfspy).
 
    ```
-   ...\Degage\degage-replica\degage.duckdb          <- de replica
-   ...\Degage\degage-deelautokaart-gbfs\            <- deze map
-   ```
-
-   Staat ze ergens anders, geef het pad dan mee:
-   `py scripts/bijwerken.py --replica <pad naar degage.duckdb>`
-
-4. **De interne repo** `degage-deelautokaart-gbfs-private`, **naast** deze map. Daarin staat
-   het script dat de replica leest; zie [De feed](#de-feed--genereer_gbfspy).
-
-   ```
-   ...\Degage\degage-deelautokaart-gbfs-private\  <- de interne repo
+   ...\Degage\degage-deelautokaart-gbfs\           <- deze map
+   ...\Degage\degage-deelautokaart-gbfs-private\   <- de interne repo
    ```
 
    Daarin staat ook `correcties-token.txt`: het token waarmee de feedstap na het bouwen
@@ -61,23 +55,31 @@ Vier stappen, in deze volgorde, samen ongeveer een minuut:
 
 | | wat | waarvandaan | resultaat |
 |---|---|---|---|
-| 1 | de feed | de databankreplica | `gbfs/` |
+| 1 | de feed | de API van Dégage | `gbfs/` |
 | 2 | de modelfoto's | Wikimedia Commons | `map/fotos/` |
 | 3 | het rijbereik | Open EV Data | `map/bereik.json` |
 | 4 | openbaar vervoer en Mobiscore | De Lijn, NMBS, Mercator | `map/ov.json` |
 
 De volgorde ligt vast en dáárom bestaat dit script: stap 2 tot 4 lezen uit de feed die stap 1
-schrijft. `map/ov.json` draagt zelfs de datum van die feed, en de kaart toont die gegevens
-alleen als ze klopt — vergeet je stap 4, dan verdwijnt het OV-blok uit alle popups. Met één
-opdracht kan dat niet meer misgaan.
+schrijft.
+
+Elke nacht draait er een geplande run (in de interne repo) met **stap 1 tot 3**. Het
+openbaar vervoer (stap 4) draait alleen met de hand, met dit script: een nieuwe of
+verhuisde standplaats heeft tot dan geen OV-blok, de rest houdt het zijne. Draai het dus af
+en toe — `py scripts/bijwerken.py --alleen ov` volstaat.
 
 Je hoeft niets te beslissen onderweg. Eén uitzondering: zit er een **auto van een merk of
 model dat er nog nooit was** bij, dan vraagt stap 1 of dat een personenwagen of een
-bestelwagen is. Dat kan de databank niet beantwoorden. Typ het antwoord en het script gaat
+bestelwagen is. Dat staat niet in de API. Typ het antwoord en het script gaat
 verder; het onthoudt het voorgoed in `scripts/carrosserie.json`.
 
+Duikt er een **nieuw district** op, dan zet stap 1 het leeg in `scripts/districten.json`.
+Vul daar het contactadres van die lokale groep in (alleen een adres op `@degage.be`); tot
+dan draagt de feed voor die auto's geen contact.
+
 Aan het eind staat er wat er veranderd is. **Geen enkel bestand veranderd is geen fout:**
-dezelfde dump erin betekent byte-voor-byte dezelfde feed eruit.
+dezelfde vloot op dezelfde dag erin betekent byte-voor-byte dezelfde feed eruit. Op een
+andere dag verandert minstens de datum van de feed.
 
 ### Als er iets misgaat
 
@@ -109,7 +111,7 @@ popup als je erop klikt, werken de filters en de taalwissel (`?taal=nl`, `?taal=
 
 Daarna vraagt het script of het mag publiceren. **Het doet dat nooit uit zichzelf** — pas als
 je `ja` typt. Het legt alleen de bijgewerkte gegevens vast (`gbfs/`, `map/fotos/`,
-`map/bereik.json`, `map/ov.json`, `scripts/carrosserie.json`) en laat werk aan de kaart zelf
+`map/bereik.json`, `map/ov.json`, `scripts/carrosserie.json`, `scripts/districten.json`) en laat werk aan de kaart zelf
 met rust. Wat er precies online gaat, staat op je scherm voor je antwoordt.
 
 Heb je "nee" geantwoord en wil je het later alsnog:
@@ -130,14 +132,17 @@ Je hebt ze zelden nodig; zonder vlaggen doet het script wat nodig is.
 |---|---|
 | `--alleen feed,fotos,bereik,ov` | draai alleen deze stappen |
 | `--alleen-publiceren` | werk niets bij, zet alleen online wat al klaar staat |
-| `--replica <pad>` | een replica die ergens anders staat |
-| `--dump-datum <datum>` | een replica zonder `_meta`-tabel |
 | `--basis-url <url>` | een ander adres dan `CNAME` of de git-remote |
 | `--opnieuw-fotos` | ⚠ **af te raden**: gooit alle met de hand gekozen modelfoto's weg en zoekt ze opnieuw zonder bouwjaar — zie [De juiste generatie](#de-juiste-generatie). Vraagt eerst bevestiging |
 | `--vernieuw-ov` | haal de dienstregelingen opnieuw op in plaats van uit de cache |
 | `--publiceer` | publiceer na afloop zonder het te vragen |
 | `--niet-publiceren` | vraag achteraf niets over publiceren |
 | `--no-interactive` | vraag niets, aan niemand; faal luid in plaats van te vragen |
+| `--onbekende-carrosserie-leeg` | voor een geplande run: een nieuw model krijgt geen carrosserie in plaats van dat de feedstap faalt. `/beheer/datafouten` meldt het als *Soort auto ontbreekt*; draai daarna eens met de hand om het in te delen |
+
+**Veranderde er niets** aan de vloot behalve de datum, dan schrijft de feedstap niets: de
+feed houdt zijn datum, en er valt niets te publiceren. Zo kan dit script ook gepland
+draaien (de planning zelf staat in de interne repo) zonder elke dag een commit te maken.
 
 Verderop staat per onderdeel wat het doet en wat je eraan kunt bijstellen — een lelijke foto
 weigeren, een bereik met de hand invullen. Voor een gewone verversing hoef je dat niet te
@@ -207,7 +212,7 @@ tabblad. Daar meld je je apart aan, met een account dat toegang heeft tot Cloudf
   kaart te zien.
 - **Datafouten** — wat er niet klopt aan de auto's in de feed, per auto bij elkaar, zoals
   een elektrische auto met een euronorm of een euronorm die niet bij het bouwjaar past.
-  Ook wat de generator bij de kwartaalrun al rechtzette (schrijfwijze, hoofdletters, een
+  Ook wat de generator bij de laatste feedrun al rechtzette (schrijfwijze, hoofdletters, een
   onbruikbare euronorm) staat erbij, want in de bron is het nog fout. Verbeter de bron en
   druk op *Opgelost, wissen*. Een gewiste fout komt terug als de volgende feed ze nog
   altijd bevat; tot dan staat ze onderaan bij *Als opgelost gewist*, met wie ze wiste, en
@@ -257,11 +262,11 @@ iets gaat zoals het gaat.
 
 De feed wordt in twee helften gebouwd:
 
-- **`scripts/genereer_gbfs.py`** (deze repo) is de **bouwer**. Hij kent de databank niet:
+- **`scripts/genereer_gbfs.py`** (deze repo) is de **bouwer**. Hij kent de bron niet:
   hij neemt een lijst wagens in een vast, neutraal formaat (zie `INVOERVELDEN` bovenaan het
   script) en maakt daar de zes bestanden van. Normaliseren, vervagen, stations vormen,
   valideren en de privacyscan gebeuren hier.
-- **`scripts/lees_replica.py`** in de interne repo leest de wagens uit de databankreplica,
+- **`scripts/lees_api.py`** in de interne repo haalt de wagens op bij de API van Dégage,
   zet ze om naar dat formaat en roept de bouwer aan. `bijwerken.py` start dat script
   vanzelf als de interne repo naast deze map staat.
 
@@ -282,15 +287,13 @@ py scripts/genereer_gbfs.py --invoer scripts/voorbeeld_vloot.json --uit voorbeel
 De generator zoekt zelf uit welke datum erbij hoort en wat de publieke basis-URL is, en
 **print bij elke waarde waar ze vandaan komt** — zodat in het logboek staat waarop een feed
 gebouwd is. Wat hij niet kan vinden, vult hij niet in: dan faalt hij en zegt hij wat je mee
-moet geven. De datum komt uit de gegevens en nooit van de klok — zelfde invoer betekent
-byte-voor-byte dezelfde bestanden.
+moet geven. De datum is de dag waarop de vloot bij de API opgehaald werd — zelfde invoer
+op dezelfde dag betekent byte-voor-byte dezelfde bestanden.
 
 Overrulen kan, maar hoeft niet. Al deze vlaggen kun je ook aan `bijwerken.py` meegeven:
 
 | vlag | in plaats van |
 |---|---|
-| `--replica <pad>` | naast de repo gezocht |
-| `--dump-datum <datum>` | de datum die in de replica staat |
 | `--basis-url <url>` | `CNAME` of de git-remote |
 | `--no-interactive` | gebeurt vanzelf zonder terminal |
 
@@ -395,9 +398,11 @@ heeft ook een auto die nog niet in de feed staat een OV-blok en een afstand tot 
 trein. Een auto die na de run bijkomt, heeft dat pas na de volgende run — wie dat wil
 bijwerken zonder nieuwe feed, draait gewoon `py scripts/bijwerken.py --alleen ov`.
 
-**`haal_ov.py` moet na elke nieuwe feed opnieuw draaien.** `map/ov.json` draagt de datum
-van de feed waarvoor het berekend is, en de kaart toont het alleen als die klopt — anders
-zou een verhuisde standplaats de bereikbaarheid van haar oude adres dragen. De eerste run
+**`haal_ov.py` draait met de hand**, niet in de nachtelijke run. `map/ov.json` hangt aan
+het `station_id` van elke standplaats, een hash van het vervaagde punt: een plek die
+blijft, houdt haar gegevens, en een nieuwe of verhuisde plek krijgt ze bij de volgende run.
+De datum van de feed waarvoor het berekend is, staat erin als `voor_feed`; de kaart meldt
+een verschil alleen in de console. De eerste run
 haalt de dienstregelingen van De Lijn (±210 MB) en de NMBS (±9 MB) binnen, in
 `~/.cache/degage-gtfs/` — buiten de repo. Die worden een week hergebruikt; `--vernieuw`
 haalt ze toch opnieuw.

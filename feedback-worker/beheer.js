@@ -798,9 +798,9 @@ async function datafouten(env, wie, url) {
     '<details class="uitleg"><summary>Hoe dit werkt</summary>' +
       "<p>Elke nacht kijkt de Worker de feed na: een elektrische auto met een euronorm, een " +
       "euronorm die niet bij het bouwjaar past, een veld dat ontbreekt. Daarbij komt wat de " +
-      "generator bij de kwartaalrun al rechtzette maar in de bron nog fout staat, zoals een " +
+      "generator bij de laatste feedrun al rechtzette maar in de bron nog fout staat, zoals een " +
       "merk in een andere schrijfwijze of een gemeente in hoofdletters.</p>" +
-      "<p>De feed wordt maar per kwartaal ververst. Een gewiste fout blijft weg tot de " +
+      "<p>De feed wordt dagelijks ververst. Een gewiste fout blijft weg tot de " +
       "volgende feed; staat ze daar nog altijd in, dan komt ze terug. Een fout die uit de " +
       "feed verdwijnt, gaat vanzelf van de lijst.</p></details>" +
     controleUitslag(vraag) +
@@ -811,9 +811,9 @@ async function datafouten(env, wie, url) {
           dag(laatst.feed) + "."
         : "Nog nooit nagekeken.") + " " + (ontvangen
         ? "Rechtzettingen van de generator ontvangen op " + dag(ontvangen.wanneer) +
-          " (dump van " + dag(ontvangen.feed) + ")."
+          " (feed van " + dag(ontvangen.feed) + ")."
         : "Nog geen rechtzettingen van de generator ontvangen; die komen met de volgende " +
-          "kwartaalrun.") + "</span>" +
+          "feedrun.") + "</span>" +
       '<button class="knop">Nu controleren</button>' +
     "</form>" +
     (fouten.length
@@ -840,12 +840,12 @@ async function datafouten(env, wie, url) {
         '<script src="/beheer/datafouten.js"></script>'
       : '<p class="vlak leeg"><em>Geen datafouten gevonden.</em></p>') +
     gewistHtml +
-    '<h2 id="nieuw">Nieuwe auto\'s zonder gegevens' +
+    '<h2 id="nieuw">Nieuwe auto\'s, nog niet in de feed' +
       (nieuw && nieuw.length ? ' <span class="zacht">(' + nieuw.length + ")</span>" : "") + "</h2>" +
     '<p class="inleiding">Deze auto\'s staan in de live vloot van Dégage, maar nog niet in de ' +
-      "feed. De kaart toont ze met alleen hun naam, brandstof en versnellingsbak; merk, model, " +
-      "bouwjaar, zitplaatsen, euronorm en toebehoren volgen met de volgende feed. Geen fout: " +
-      "zo gaat het tussen twee kwartaalruns.</p>" + nieuwHtml,
+      "feed. De kaart toont ze al, met wat de API over hen weet; alleen de carrosserie en het " +
+      "contactadres volgen met de volgende feed, en de schrijfwijze van merk, model en " +
+      "gemeente wordt dan rechtgezet. Geen fout: zo gaat het tussen twee feeds.</p>" + nieuwHtml,
     await kopregel(env, wie, "datafouten"));
 }
 

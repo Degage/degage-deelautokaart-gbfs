@@ -60,7 +60,7 @@ const OV_BESTAND = "ov.json";
    waarheid voor het bestaan en de plaats van een auto; de feed levert alleen nog de
    details erbij. Zie "de live vloot" hieronder en FUNCTIONEEL.md. Antwoordt deze bron
    niet binnen VLOOT_WACHTTIJD_MS, dan toont de kaart gewoon de feed. */
-const VLOOT_API = "https://degapp.be/api/v1/car/stands";
+const VLOOT_API = "https://degapp.be/api/v1/public/cars";
 const VLOOT_WACHTTIJD_MS = 8000;
 
 /* Welke filters de kaart toont, en welke keuzes daarin, zoals de beheerders dat op
@@ -841,27 +841,32 @@ async function laadOv() {
 /* ==========================================================================
    de live vloot
    ==========================================================================
-   De feed is een momentopname van een databankdump, en die wordt maar per kwartaal
-   ververst. Wat de kaart toont, moet echter kloppen met de vloot van VANDAAG. Daarom
-   leest ze bij het openen ook VLOOT_API, die per auto alleen dit draagt:
+   De feed is een momentopname van dezelfde API, en die wordt dagelijks ververst. Wat de
+   kaart toont, moet echter kloppen met de vloot van VANDAAG. Daarom leest ze bij het
+   openen ook VLOOT_API, die per auto dit draagt:
 
-     displayName, geoPosition {latitude, longitude},
-     vehicleInformation {fuelType, type}, stationType
+     name, location {latitude, longitude, city, zipcode, district},
+     vehicle {fuelType, transmission, brand, model, year, seats, category, euronorm},
+     accessories {gps, towHook, kidseat, bicycleRack, trailer, bed},
+     agreements {petsOK, studentOK}
 
-   (en een nummer per auto, dat de kaart bewust nergens voor gebruikt)
-
-   Die bron is de baas over twee dingen, en over niets anders:
+   Die bron is de baas over drie dingen:
 
    · BESTAAN. Staat een auto niet in de API, dan bestaat hij niet — ook al staat hij nog
      in de feed. Hij verdwijnt van de kaart.
    · PLAATS. Een auto die verhuisd is, staat meteen op zijn nieuwe plek (zie "Waar de
      stip komt" hieronder).
+   · GEGEVENS. Merk, model, brandstof, versnellingsbak, zitplaatsen, bouwjaar, klasse,
+     euronorm, toebehoren, gemeente, postcode en district (LIVE_VELDEN) komen voor elke
+     auto uit de API, in de woorden van de feed (naarFeedwagen(), metLiveGegevens()).
+
+   De feed levert nog wat de API niet kent: de carrosserie en het contactadres (allebei
+   handmatige lijsten bij de generator), en de schrijfwijze die de generator rechtzette.
 
    Staat een auto in de API maar niet in de feed, dan is hij NIEUW. Hij komt op de kaart
-   met alleen wat de API over hem weet — naam, brandstof, versnellingsbak — en de popup
-   zegt dat de rest volgt. Wat we niet weten (merk, model, bouwjaar, zitplaatsen,
-   toebehoren, gemeente, contact) laten we weg; er wordt niets bijgeraden. Filteren op
-   zo'n onbekend gegeven laat hem vallen, net als een wagen zonder gekende euronorm.
+   met wat de API over hem weet, zonder carrosserie en contactadres; er wordt niets
+   bijgeraden. Filteren op zo'n onbekend gegeven laat hem vallen, net als een wagen zonder
+   gekende euronorm. Zijn schrijfwijze blijft zoals in de bron tot de volgende feed.
 
    Hoe een API-auto aan een feedwagen gekoppeld wordt: op naam, en alleen op naam — de
    namen zijn uniek in de vloot. De feed draagt bewust geen nummer van de auto, en de
@@ -914,6 +919,93 @@ const API_BRANDSTOF = {
   lpg: "LPG"
 };
 const API_BAK = { manual: "manueel", automatic: "automatisch" };
+const API_KLASSEN = new Set(["A", "B"]);
+/* [blok, sleutel in de API, sleutel in de feed]. Alleen `true` komt mee, zoals in de feed. */
+const API_TOEBEHOREN = [
+  ["accessories", "gps", "gps"],
+  ["accessories", "towHook", "trekhaak"],
+  ["agreements", "petsOK", "huisdieren"],
+  ["accessories", "kidseat", "kinderzitje"],
+  ["accessories", "bicycleRack", "fietsdrager"],
+  ["accessories", "trailer", "aanhanger"],
+  ["accessories", "bed", "bed"],
+  ["agreements", "studentOK", "leren_autorijden"]
+];
+
+/* De tegenhanger van `euronorm()` in scripts/genereer_gbfs.py: vrije tekst ("6b", "Euro
+   6d", "5*") tot "Euro 1".."Euro 6", of null. Niets met "of" erin: dat is een gok. */
+function apiEuronorm(ruw) {
+  if (ruw === null || ruw === undefined) return null;
+  let s = String(ruw).trim().replace(/\s+/g, " ").toLowerCase();
+  if (!s || /\bof\b/.test(s)) return null;
+  s = s.replace(/^euro\s*/, "");
+  const m = /^([1-6])/.exec(s);
+  return m ? "Euro " + m[1] : null;
+}
+
+/* De velden die de kaart live uit de API haalt, voor elke auto. Wat er niet bij staat,
+   komt alleen uit de feed: de carrosserie en het contactadres (handmatige lijsten bij de
+   generator) en het station_id. */
+const LIVE_VELDEN = ["merk", "model", "brandstof", "versnellingsbak", "zitplaatsen",
+                     "bouwjaar", "klasse", "euronorm", "toebehoren", "plaats", "postcode",
+                     "district"];
+
+/* Zonder accenten, hoofdletters en dubbele spaties: de sleutel waarop de generator
+   schrijfvarianten samenklapt (`_variantsleutel()` in scripts/genereer_gbfs.py). */
+const variant = (s) => String(s == null ? "" : s).normalize("NFKD")
+  .replace(/[̀-ͯ]/g, "").trim().replace(/\s+/g, " ").toLowerCase();
+
+/* Een auto uit de API, in de vorm van een feedwagen. Wat de API niet weet of wat niet
+   klopt, blijft weg — dezelfde regels als de generator. */
+function naarFeedwagen(v, station_id, naam) {
+  const loc = v.location || {};
+  const info = v.vehicle || {};
+  const tekst = (x) => (typeof x === "string" ? x.trim().replace(/\s+/g, " ") : "");
+  const w = { station_id, naam, nieuw: true, toebehoren: {} };
+  if (tekst(info.brand)) w.merk = tekst(info.brand);
+  if (tekst(info.model)) w.model = tekst(info.model);
+  if (API_BRANDSTOF[info.fuelType]) w.brandstof = API_BRANDSTOF[info.fuelType];
+  if (API_BAK[info.transmission]) w.versnellingsbak = API_BAK[info.transmission];
+  if (Number.isInteger(info.seats) && info.seats > 0) w.zitplaatsen = info.seats;
+  if (Number.isInteger(info.year) && info.year >= 1950 && info.year <= 2100) w.bouwjaar = info.year;
+  if (API_KLASSEN.has(tekst(info.category))) w.klasse = tekst(info.category);
+  const norm = apiEuronorm(info.euronorm);
+  if (norm) w.euronorm = norm;
+  for (const [blok, sleutel, feed] of API_TOEBEHOREN) {
+    if (v[blok] && v[blok][sleutel] === true) w.toebehoren[feed] = true;
+  }
+  if (tekst(loc.city)) w.plaats = tekst(loc.city);
+  const postcode = /^\s*([0-9]{4})/.exec(String(loc.zipcode || ""));
+  if (postcode) w.postcode = postcode[1];
+  if (tekst(loc.district)) w.district = tekst(loc.district);
+  return w;
+}
+
+/* Een auto die ook in de feed staat: de gegevens uit de API, met wat alleen de feed kent.
+
+   · Elk veld uit LIVE_VELDEN komt uit de API. Kent de API het niet (of klopt het niet,
+     zoals een bouwjaar 0), dan valt het weg, ook als de feed het nog had: de API is de
+     stand van vandaag.
+   · Verschilt een tekst alleen in hoofdletters, accenten of spaties van de feed
+     ("citroen" tegen "Citroën", "GENT" tegen "Gent"), dan blijft de schrijfwijze van de
+     feed: die heeft de generator rechtgezet, en de foto's en het rijbereik hangen eraan.
+   · De carrosserie hoort bij merk en model, het contactadres bij het district. Veranderde
+     dat in de API echt, dan klopt wat de feed erover zegt niet meer, en valt het weg tot
+     de volgende feed. */
+function metLiveGegevens(f, v, station_id, naam) {
+  const live = naarFeedwagen(v, station_id, naam);
+  const w = Object.assign({}, f, { station_id, naam });
+  for (const veld of LIVE_VELDEN) {
+    if (!(veld in live)) { delete w[veld]; continue; }
+    if (typeof live[veld] === "string" && variant(live[veld]) === variant(f[veld])) continue;
+    w[veld] = live[veld];
+  }
+  if (variant(w.merk) !== variant(f.merk) || variant(w.model) !== variant(f.model)) {
+    delete w.carrosserie;
+  }
+  if (variant(w.district) !== variant(f.district)) delete w.contact;
+  return w;
+}
 
 /* Wat de beheerders uitzetten: `filters` als Set van `data-filter`-sleutels uit
    index.html, `opties` als { filter: Set(keuze) }, en `meer` als Set van de filters die
@@ -1012,14 +1104,14 @@ const puntSleutel = (lat, lon) => lat.toFixed(6) + "," + lon.toFixed(6);
    er niets bruikbaars in de API staat. */
 async function metLiveVloot(api, feedStations, feedWagens, ov, ovBestand) {
   const auto = api.filter((v) =>
-    v && v.geoPosition &&
-    Number.isFinite(v.geoPosition.latitude) && Number.isFinite(v.geoPosition.longitude) &&
-    v.geoPosition.latitude !== 0 && v.geoPosition.longitude !== 0);
+    v && v.location &&
+    Number.isFinite(v.location.latitude) && Number.isFinite(v.location.longitude) &&
+    v.location.latitude !== 0 && v.location.longitude !== 0);
   if (!auto.length) return null;
 
   // --- koppelen, op naam -------------------------------------------------------------
   const feedOpNaam = new Map(feedWagens.map((w) => [w.naam, w]));
-  const naamVan = (v) => String(v.displayName || "").trim();
+  const naamVan = (v) => String(v.name || "").trim();
   const koppeling = new Map();   // API-auto -> feedwagen
   const gebruikt = new Set();
   for (const v of auto) {
@@ -1030,8 +1122,8 @@ async function metLiveVloot(api, feedStations, feedWagens, ov, ovBestand) {
   // --- groeperen op het API-punt ----------------------------------------------------
   const perPunt = new Map();
   for (const v of auto) {
-    const lat = Number(v.geoPosition.latitude.toFixed(6));
-    const lon = Number(v.geoPosition.longitude.toFixed(6));
+    const lat = Number(v.location.latitude.toFixed(6));
+    const lon = Number(v.location.longitude.toFixed(6));
     const k = puntSleutel(lat, lon);
     if (!perPunt.has(k)) perPunt.set(k, { lat, lon, autos: [] });
     perPunt.get(k).autos.push(v);
@@ -1082,16 +1174,12 @@ async function metLiveVloot(api, feedStations, feedWagens, ov, ovBestand) {
     for (const v of plek.autos) {
       const f = koppeling.get(v);
       if (f) {
-        // Alles uit de feed, behalve de standplaats en de naam: die zijn live.
-        wagens.push(Object.assign({}, f, { station_id, naam: naamVan(v) || f.naam }));
+        // De gegevens live, met wat alleen de feed kent (zie metLiveGegevens()).
+        wagens.push(metLiveGegevens(f, v, station_id, naamVan(v) || f.naam));
         continue;
       }
       nieuw++;
-      const w = { station_id, naam: naamVan(v) || t("popup.nieuw"), nieuw: true, toebehoren: {} };
-      const info = v.vehicleInformation || {};
-      if (API_BRANDSTOF[info.fuelType]) w.brandstof = API_BRANDSTOF[info.fuelType];
-      if (API_BAK[info.type]) w.versnellingsbak = API_BAK[info.type];
-      wagens.push(w);
+      wagens.push(naarFeedwagen(v, station_id, naamVan(v) || t("popup.nieuw")));
     }
   }
 
@@ -1136,15 +1224,15 @@ async function laden() {
   toonVoorbehoudLocatie();
   staat.bijgewerkt = stationBestand.last_updated;
 
-  /* De OV-gegevens alleen als ze bij DEZE feed horen. Een standplaats kan tussen twee
-     dumps verhuizen en toch hetzelfde station_id houden; zonder deze test zou ze dan de
-     bereikbaarheid van haar oude adres dragen — een fout die niemand zou opmerken. */
-  let ov = null;
-  if (ovBestand && ovBestand.voor_feed === stationBestand.last_updated) {
-    ov = ovBestand;
-  } else if (ovBestand) {
-    console.warn("map/ov.json hoort bij een andere feed (" + ovBestand.voor_feed +
-                 ") en wordt niet getoond. Draai scripts/haal_ov.py opnieuw.");
+  /* De OV-gegevens, ook als ze bij een oudere feed horen: de feed wordt elke nacht
+     ververst, het openbaar vervoer alleen met de hand (scripts/haal_ov.py). Dat mag, want
+     een station_id is een hash van het vervaagde punt: een plek die blijft, houdt haar id
+     en haar OV-gegevens; een plek die verhuist, krijgt een nieuw id en dus geen OV-blok tot
+     de volgende OV-run. Wat er in ov.json staat, hoort dus altijd bij de plek met dat id. */
+  const ov = ovBestand || null;
+  if (ov && ov.voor_feed !== stationBestand.last_updated) {
+    console.info("map/ov.json is berekend voor de feed van " + ov.voor_feed +
+                 "; plekken die er sindsdien bij kwamen, hebben nog geen OV-gegevens.");
   }
 
   /* De live vloot beslist welke auto's er zijn en waar ze staan; zie "de live vloot". */
@@ -1165,10 +1253,9 @@ async function laden() {
   if (live) {
     feedStations = live.stations;
     feedWagens = live.wagens;
-    ov = live.ov;
   }
   staat.live = !!live;
-  staat.ov = ov;
+  staat.ov = live ? live.ov : ov;
 
   const wagensPerStation = new Map();
   /* Eén keer over de hele feed voor de index, daarna per wagen de sleutel erbij zetten:
@@ -1969,14 +2056,15 @@ function popupHtml(station, wagen) {
              '<p class="wagen__naam">' + ontsnap(w.naam) +
                (w.plaats ? ' <span class="wagen__plaats">(' + ontsnap(w.plaats) + ")</span>" : "") +
              "</p>" +
-             /* Een nieuwe wagen (alleen in de live vloot, nog niet in de feed) heeft geen
-                merk of model: in de plaats daarvan het label en wat er nog volgt. */
-             (w.nieuw
+             /* Een nieuwe wagen (alleen in de live vloot, nog niet in de feed) krijgt merk
+                en model uit de API. Kent die ze niet, dan in de plaats daarvan het label en
+                wat er nog volgt. */
+             (w.nieuw && !w.merk
                ? '<p class="wagen__model"><span class="wagen__nieuw">' +
                    ontsnap(t("popup.nieuw")) + "</span>" +
                    '<span class="wagen__nieuwuitleg">' + ontsnap(t("popup.nieuwUitleg")) +
                    "</span></p>"
-               : '<p class="wagen__model">' + ontsnap(w.merk + " " + w.model) +
+               : '<p class="wagen__model">' + ontsnap([w.merk, w.model].filter(Boolean).join(" ")) +
                    (w.bouwjaar ? " · " + ontsnap(w.bouwjaar) : "") + "</p>") +
              (buiten.length
                ? '<p class="wagen__buiten">' +

@@ -178,7 +178,8 @@ def titel_ok(titel: str, merk: str, model: str,
              gezocht_model: str | None = None,
              categorieen: list[str] | None = None,
              verhouding: float | None = None,
-             geweigerd: set[str] | None = None) -> tuple[bool, str]:
+             geweigerd: set[str] | None = None,
+             met_de_hand: bool = False) -> tuple[bool, str]:
     """Keur een treffer. Geeft (goed, reden-als-afgekeurd) terug.
 
     De categorieën van Commons doen het zware werk, want een bestandsnaam liegt niet
@@ -207,6 +208,13 @@ def titel_ok(titel: str, merk: str, model: str,
     resultaten staat. Pas als 'C3 Picasso' niets oplevert, zakt de zoektocht naar 'C3'.
     Ontbreekt het argument (bij het herkeuren van oudere regels), dan volstaat elk
     beginstuk — anders zouden we foto's weggooien die destijds terecht zijn gekozen.
+
+    `met_de_hand`: de foto is door een mens gekozen, niet door de zoektocht hieronder (zie
+    met_de_hand_gekozen()). Dan vervalt zeef 2: die bestaat om de zoekmachine te wantrouwen,
+    niet een mens. Op 28-09-2026 zijn zo 95 foto's per generatie gekozen ("Citroën C3 (2nd
+    generation)"); zeef 2 gooide ze bij de eerstvolgende run allemaal weg. Zeef 0, 1 en 3
+    gelden wel: wie een foto achteraf weigert, of een strengere regel invoert, moet ook een
+    handgekozen foto kunnen raken.
     """
     # Zeef 0: met de hand afgekeurd. Sommige foto's zijn technisch in orde maar gewoon
     # lelijk — een rommelig beursplaatje met drie andere auto's erop. Daar bestaat geen
@@ -236,6 +244,9 @@ def titel_ok(titel: str, merk: str, model: str,
         if " " + w + " " in doorzoek or " " + w + "s " in doorzoek:
             waar = "bestandsnaam" if (" " + w + " " in t or " " + w + "s " in t) else "categorie"
             return False, f"{waar} bevat {woord!r}"
+
+    if met_de_hand:
+        return True, ""
 
     if gezocht_model is not None:
         woorden = kaal(gezocht_model).split()
@@ -312,6 +323,23 @@ def normaliseer(merk: str, model: str,
             if treffer:
                 return treffer
     return (merk, model)
+
+
+def met_de_hand_gekozen(gezocht_op: str | None, model: str,
+                        zoekmodel: str | None = None) -> bool:
+    """Kwam deze foto NIET uit de zoektocht van dit script?
+
+    De zoektocht schrijft in `gezocht_op` altijd een modeldeel uit zoekvarianten(): het
+    model zelf of een beginstuk ervan (of van de handmatige zoekterm in `zoek_als`). Staat
+    er iets anders — een generatie, een Commons-categorie — dan heeft een mens de foto
+    gekozen. Zonder `gezocht_op` (heel oude regels) weten we het niet: dan niet.
+    """
+    if not gezocht_op:
+        return False
+    for bron in filter(None, (model, zoekmodel)):
+        if any(kaal(deel) == kaal(gezocht_op) for _, deel in zoekvarianten("", bron)):
+            return False
+    return True
 
 
 def zoekvarianten(merk: str, model: str) -> list[tuple[str, str]]:
@@ -561,10 +589,13 @@ def main() -> int:
     afgekeurd = []
     for sleutel, gegevens in sorted(manifest["fotos"].items()):
         merk, model = sleutel.split("|", 1)
+        zoekmodel = zoek_als[sleutel].split("|", 1)[1] if sleutel in zoek_als else None
         goed, reden = titel_ok(gegevens.get("titel", ""), merk, model,
                                gegevens.get("gezocht_op"),
                                gegevens.get("categorieen"),
-                               gegevens.get("verhouding"), geweigerd)
+                               gegevens.get("verhouding"), geweigerd,
+                               met_de_hand=met_de_hand_gekozen(
+                                   gegevens.get("gezocht_op"), model, zoekmodel))
         if not goed:
             afgekeurd.append((sleutel, gegevens, reden))
     if afgekeurd:

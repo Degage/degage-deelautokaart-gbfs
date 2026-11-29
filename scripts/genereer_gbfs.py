@@ -12,11 +12,12 @@ voor de datafouten op de beheerpagina.
 
 Waar de wagens vandaan komen
 ----------------------------
-Dit script kent de databank van Dégage niet. Het neemt een lijst wagens in een vast,
-neutraal formaat (zie INVOERVELDEN hieronder) en maakt daar de feed van. Het inlezen van
-de databankreplica gebeurt in de interne repo, die deze module importeert en `genereer()`
-aanroept met de wagens die ze daar gelezen heeft. Wie die repo niet heeft, kan de bouwer
-toch draaien op het verzonnen voorbeeld:
+Dit script kent de bron van de wagens niet. Het neemt een lijst wagens in een vast,
+neutraal formaat (zie INVOERVELDEN hieronder) en maakt daar de feed van. Het inlezen
+gebeurt in de interne repo: die haalt de vloot op bij de publieke API van Dégage
+(degapp.be/api/v1/public/cars), importeert deze module en roept `genereer()` aan met de
+wagens die ze daar gelezen heeft. Wie die repo niet heeft, kan de bouwer toch draaien op
+het verzonnen voorbeeld:
 
     py scripts/genereer_gbfs.py --invoer scripts/voorbeeld_vloot.json --uit voorbeeld-uit
 
@@ -77,10 +78,9 @@ from typing import Callable
 #   naam             str    de naam van de auto, uniek in de vloot
 #   merk, model      str    vrije tekst; schrijfvarianten worden hier samengeklapt
 #   brandstof        str    één van BRANDSTOF_NAAR_PROPULSION
-#   inschrijving     str    één van INSCHRIJVING_SLUG
-#   klasse           str    één van KLASSEN: de tariefklasse van Dégage, of None
+#   klasse          str    één van KLASSEN: de tariefklasse van Dégage, of None
 #   zitplaatsen      int
-#   bouwjaar         int
+#   bouwjaar         int    buiten BOUWJAAR_MIN..BOUWJAAR_MAX blijft het veld weg
 #   versnellingsbak  str    "manueel" of "automatisch"
 #   toebehoren       list   sleutels uit TOEBEHOREN_SLEUTELS, alleen wat er IS
 #   lat, lon         float  het echte punt; dit script vervaagt het
@@ -89,7 +89,7 @@ from typing import Callable
 #   euronorm         str    vrije tekst, of None; hier herleid tot "Euro 1".."Euro 6"
 #   district         str    de lokale groep, of None
 INVOERVELDEN = {
-    "naam": str, "merk": str, "model": str, "brandstof": str, "inschrijving": str,
+    "naam": str, "merk": str, "model": str, "brandstof": str,
     "klasse": (str, type(None)), "zitplaatsen": int, "bouwjaar": int,
     "versnellingsbak": str, "toebehoren": list,
     "lat": float, "lon": float, "plaats": str, "postcode": (str, type(None)),
@@ -143,18 +143,11 @@ PROPULSION_NL = {
     "plug_in_hybrid": "plug-in hybride",
 }
 
-# De inschrijving kent twee waarden. Een derde laat dit script luid vallen.
-#
-# LET OP BIJ HET LEZEN: dit is de INSCHRIJVING, niet de vorm van de wagen. "Lichte vracht"
-# is de Belgische fiscale categorie — een bestelwagen zonder achterbank, ingeschreven met
-# het bijhorende belastingregime. Het zegt niets over hoe groot of hoe busvormig een wagen
-# eruitziet: hetzelfde model (een Kangoo, een Berlingo) kan in beide categorieën staan,
-# afhankelijk van hoe dat exemplaar is ingeschreven.
-#
-# Daarom heet dit veld naar buiten "Lichte vracht" en niet "Bestelwagen". De vorm zelf
-# staat in de handmatige carrosserielijst hieronder.
-INSCHRIJVING_SLUG = {"personenwagen": "passenger", "lichte_vracht": "freight"}
-INSCHRIJVING_NL = {"personenwagen": "Personenwagen", "lichte_vracht": "Lichte vracht"}
+# Het voertuigtype in de GBFS-feed (vehicle_type_id) volgt de carrosserie uit de
+# handmatige lijst hieronder: de vorm van de wagen, en dat is wat een voertuigtype
+# beschrijft. Tot 11-2026 stond daar de fiscale inschrijving (personenwagen of lichte
+# vracht), maar die staat niet in de publieke API waar de feed nu op gebouwd wordt.
+CARROSSERIE_SLUG = {"Personenwagen": "passenger", "Bestelwagen": "van"}
 
 # De klasse is de tariefklasse van Dégage: elke wagen rijdt aan de kilometerprijs van zijn
 # klasse, en B is duurder dan A. Ze zegt dus iets wat een lid wil weten vóór het boekt.
@@ -167,9 +160,8 @@ KLASSEN = ("A", "B")
 # ============================================================================
 # CARROSSERIE — een handmatige lijst
 # ============================================================================
-# De vraag "is dit een bestelwagen?" is niet uit de gegevens te beantwoorden. De
-# inschrijving gaat over de belasting (zie hierboven), en de modelnaam is vrije tekst
-# waar we niets uit afleiden.
+# De vraag "is dit een bestelwagen?" is niet uit de gegevens te beantwoorden: de
+# modelnaam is vrije tekst, en daar leiden we niet automatisch iets uit af.
 #
 # Daarom een lijst die met de hand wordt bijgehouden: `scripts/carrosserie.json`, met per
 # 'merk|model' één van twee waarden. Dat is geen omweg maar de enige eerlijke manier —
@@ -213,7 +205,7 @@ LICENSE_URL = "https://creativecommons.org/licenses/by/4.0/"
 # dan wint een `CNAME` in de root hierop — of geef `--basis-url` mee.
 BASIS_URL_STANDAARD = "https://degagemain.github.io/degage-deelautokaart-gbfs/gbfs"
 
-# `ttl` staat op de refreshcadans. Wij verversen manueel per kwartaal, dus een korte ttl
+# `ttl` staat op de refreshcadans. De feed wordt dagelijks ververst, dus een korte ttl
 # liegt. 86400 = één dag: consumers mogen dagelijks pollen zonder valse belofte.
 TTL = 86_400
 GBFS_VERSIE = "3.0"
@@ -302,6 +294,10 @@ TOEBEHOREN_SLEUTELS = [
 # manueel of automatisch. "Afwezig" bestaat hier niet, dus dit veld is altijd ingevuld.
 VERSNELLINGSBAKKEN = ("manueel", "automatisch")
 
+# Het bouwjaar is met de hand ingevuld; daarbuiten is het een tikfout ("0"), en die komt
+# niet in de feed. Dezelfde grenzen als in gbfs/schema/degage_vehicles.json.
+BOUWJAAR_MIN, BOUWJAAR_MAX = 1950, 2100
+
 # ============================================================================
 # EURONORM — vrije tekst in de bron, hier herleid tot één generatie
 # ============================================================================
@@ -349,7 +345,7 @@ def brussel_offset(d: date) -> str:
     """De UTC-offset van Europe/Brussels op datum `d`, als '+01:00' of '+02:00'.
 
     De EU-regel staat hier expliciet uitgeschreven in plaats van via `zoneinfo`: op
-    Windows hangt die af van een los `tzdata`-pakket, en een kwartaalrefresh over een
+    Windows hangt die af van een los `tzdata`-pakket, en een verversing over een
     jaar mag daar niet op stuklopen. Zomertijd loopt van de laatste zondag van maart
     tot de laatste zondag van oktober; we rekenen op dagniveau, dus het omschakelingsuur
     zelf speelt niet mee.
@@ -410,8 +406,6 @@ def controleer_invoer(vloot: list[dict]) -> None:
                 fouten.append(f"{wie}: {veld} = {waarde!r} heeft het verkeerde type")
         if w.get("brandstof") not in BRANDSTOF_NAAR_PROPULSION:
             fouten.append(f"{wie}: onbekende brandstof {w.get('brandstof')!r}")
-        if w.get("inschrijving") not in INSCHRIJVING_SLUG:
-            fouten.append(f"{wie}: onbekende inschrijving {w.get('inschrijving')!r}")
         if w.get("klasse") is not None and w.get("klasse") not in KLASSEN:
             fouten.append(f"{wie}: onbekende klasse {w.get('klasse')!r}")
         if w.get("versnellingsbak") not in VERSNELLINGSBAKKEN:
@@ -450,8 +444,14 @@ def bewaar_carrosserie(pad: Path, gegevens: dict) -> None:
 
 
 def vul_carrosserie_aan(vloot: list[dict], merk_map: dict, model_map: dict,
-                        pad: Path, interactief: bool) -> dict[str, str]:
+                        pad: Path, interactief: bool,
+                        onbekend_leeg: bool = False) -> dict[str, str]:
     """Zorg dat elk merk+model in de lijst staat; vraag ernaar of faal luid.
+
+    Met `onbekend_leeg` (voor een geplande run, zonder iemand om te vragen) faalt dit niet
+    maar laat het de carrosserie van een onbekend model leeg: die wagens krijgen dan geen
+    `carrosserie` en een voertuigtype zonder vorm. De Worker meldt ze op /beheer/datafouten
+    ("Soort auto ontbreekt"), tot iemand ze in de lijst zet.
 
     Geeft de afbeelding {'merk|model' -> carrosserie} terug.
     """
@@ -470,6 +470,16 @@ def vul_carrosserie_aan(vloot: list[dict], merk_map: dict, model_map: dict,
     zeg("carrosserie — handmatige lijst, want de gegevens kennen het soort voertuig niet")
     zeg(f"  lijst: {pad}")
     zeg(f"  {len(aantallen)} modellen in de vloot, {len(aantallen) - len(ontbreekt)} al ingedeeld")
+
+    if ontbreekt and not interactief and onbekend_leeg:
+        zeg()
+        zeg(f"  LET OP: {len(ontbreekt)} model(len) staan niet in {pad.name}. Er wordt niets")
+        zeg("  gevraagd en niets geraden: die wagens krijgen geen carrosserie tot iemand ze")
+        zeg("  indeelt (draai bijwerken.py met de hand, of vul de lijst aan):")
+        for s in ontbreekt:
+            zeg(f"    {s}   ({aantallen[s]} wagens)")
+        zeg()
+        ontbreekt = []
 
     if ontbreekt and not interactief:
         zeg()
@@ -504,9 +514,9 @@ def vul_carrosserie_aan(vloot: list[dict], merk_map: dict, model_map: dict,
         zeg()
         zeg(f"  {len(ontbreekt)} model(len) toegevoegd aan {pad.name}.")
 
-    telling = Counter(lijst[s] for s in aantallen)
+    telling = Counter(lijst.get(s) for s in aantallen)
     for soort in CARROSSERIE_WAARDEN:
-        wagens = sum(aantallen[s] for s in aantallen if lijst[s] == soort)
+        wagens = sum(aantallen[s] for s in aantallen if lijst.get(s) == soort)
         zeg(f"  {soort:<14} {telling[soort]:>3} modellen, {wagens:>3} wagens")
     zeg()
     return lijst
@@ -522,11 +532,20 @@ def laad_districten(vloot: list[dict], pad: Path) -> dict[str, str]:
     carrosserie. Reden: een leeg adres is hier ongevaarlijk — de feed draagt dan gewoon
     geen contact — terwijl een ontbrekende carrosserie een filter stuk zou maken.
     """
-    namen = sorted({r["district"] for r in vloot if r["district"]})
+    # Op de naam zonder spaties voor- en achteraan: zo staat hij ook in de feed, en een
+    # spatie die in de bron verschijnt of verdwijnt, mag het adres niet doen wegvallen.
+    namen = sorted({r["district"].strip() for r in vloot if r["district"] and r["district"].strip()})
     gegevens = {"toelichting": "", "adressen": {}}
     if pad.exists():
         gegevens = json.loads(pad.read_text(encoding="utf-8"))
         gegevens.setdefault("adressen", {})
+        # Een sleutel met spaties eromheen gaat op in de sleutel zonder; een ingevuld adres
+        # wint van een leeg.
+        samen: dict[str, str] = {}
+        for naam, adres in gegevens["adressen"].items():
+            if not samen.get(naam.strip()):
+                samen[naam.strip()] = adres
+        gegevens["adressen"] = samen
 
     gegevens["toelichting"] = (
         "Handmatig onderhouden: het contactadres van de lokale Dégage-groep, per district. "
@@ -786,7 +805,7 @@ def render(payload: dict) -> str:
 def bouw(vloot: list[dict], stempel: str, basis_url: str,
          carrosserie_pad: Path, districten_pad: Path, interactief: bool,
          correcties_uit: list[dict] | None = None, *,
-         vervaag: Vervaging) -> dict[str, dict]:
+         vervaag: Vervaging, onbekende_carrosserie_leeg: bool = False) -> dict[str, dict]:
     """Bouw de zes payloads. Print elke keuze die de data aanraakt.
 
     Wat er per auto rechtgezet werd, komt in `correcties_uit` als de oproeper een lijst
@@ -803,15 +822,12 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
     zeg()
 
     carrosserie = vul_carrosserie_aan(vloot, merk_map, model_map,
-                                      carrosserie_pad, interactief)
+                                      carrosserie_pad, interactief,
+                                      onbekend_leeg=onbekende_carrosserie_leeg)
     district_mail = laad_districten(vloot, districten_pad)
 
-    soort_telling = Counter(INSCHRIJVING_NL[r["inschrijving"]] for r in vloot)
     zitplaats_telling = Counter(r["zitplaatsen"] for r in vloot)
-    zeg("inschrijving en zitplaatsen")
-    for soort, n in soort_telling.most_common():
-        zeg(f"  {soort:<16} {n:>4} wagens")
-    zeg("  zitplaatsen: " + ", ".join(
+    zeg("zitplaatsen: " + ", ".join(
         f"{z}x{zitplaats_telling[z]}" for z in sorted(zitplaats_telling)))
     zeg()
 
@@ -840,9 +856,10 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
     # --- vehicle_types ----------------------------------------------------------------
     for r in vloot:
         r["propulsion"] = BRANDSTOF_NAAR_PROPULSION[r["brandstof"]]
-        r["vehicle_type_id"] = (
-            f"car-{r['propulsion']}-{INSCHRIJVING_SLUG[r['inschrijving']]}-{r['zitplaatsen']}"
-        )
+        # None alleen met onbekende_carrosserie_leeg: dan een type zonder vorm.
+        r["carrosserie"] = carrosserie.get(r["carrosserie_sleutel"])
+        vorm = f"-{CARROSSERIE_SLUG[r['carrosserie']]}" if r["carrosserie"] else ""
+        r["vehicle_type_id"] = f"car-{r['propulsion']}{vorm}-{r['zitplaatsen']}"
 
     types: dict[str, dict] = {}
     for r in vloot:
@@ -854,8 +871,9 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
                 "propulsion_type": r["propulsion"],
                 "max_range_meters": MAX_RANGE_METERS[r["propulsion"]],
                 "name": tekst(
-                    f"{INSCHRIJVING_NL[r['inschrijving']]}, {PROPULSION_NL[r['propulsion']]}, "
-                    f"{r['zitplaatsen']} zitplaatsen"
+                    (f"{r['carrosserie']}, {PROPULSION_NL[r['propulsion']]}"
+                     if r["carrosserie"] else PROPULSION_NL[r["propulsion"]].capitalize())
+                    + f", {r['zitplaatsen']} zitplaatsen"
                 ),
                 "rider_capacity": r["zitplaatsen"],
             },
@@ -946,6 +964,7 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
     # stuur_correcties()). Alleen wat in de bron FOUT staat; een
     # subletter ("6b" -> "Euro 6") is geen fout maar een verfijning, en blijft eruit.
     correcties: list[dict] = []
+    zonder_bouwjaar: list[str] = []
     for r in sorted(vloot, key=lambda r: (r["station_id"], r["naam"].strip())):
         # Alleen wat er is, in een vaste volgorde. Zie TOEBEHOREN_SLEUTELS.
         toebehoren = {s: True for s in TOEBEHOREN_SLEUTELS if s in r["toebehoren"]}
@@ -990,16 +1009,18 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
             "merk": merk_map[r["merk"]],
             "model": model_map[r["model"]],
             # Het soort voertuig komt uit de handmatige lijst, niet uit de gegevens.
-            "carrosserie": carrosserie[r["carrosserie_sleutel"]],
-            # De inschrijving (de fiscale categorie, zie INSCHRIJVING_NL) staat bewust
-            # niet in het detailbestand: ze leest als een vorm terwijl ze een
-            # belastingregime is, en niets in de kaart doet er iets mee. Ze zit nog wel in
-            # vehicle_type_id.
+            # Ontbreekt het daar (alleen met onbekende_carrosserie_leeg), dan geen veld.
+            **({"carrosserie": r["carrosserie"]} if r["carrosserie"] else {}),
             "brandstof": r["brandstof"],
             "zitplaatsen": r["zitplaatsen"],
-            "bouwjaar": r["bouwjaar"],
             "versnellingsbak": r["versnellingsbak"],
         }
+        # Een onmogelijk bouwjaar (0, 20, 2201) blijft weg in plaats van geraden te
+        # worden; de Worker meldt het ontbrekende bouwjaar bij de datafouten.
+        if BOUWJAAR_MIN <= r["bouwjaar"] <= BOUWJAAR_MAX:
+            wagen["bouwjaar"] = r["bouwjaar"]
+        else:
+            zonder_bouwjaar.append(f"{naam} ({r['bouwjaar']})")
         # Een onbekende klasse krijgt geen veld, net als een onbekende euronorm.
         if r["klasse"]:
             wagen["klasse"] = r["klasse"]
@@ -1014,8 +1035,8 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
         if r["district"]:
             wagen["district"] = r["district"].strip()
             # Alleen als iemand het adres met de hand heeft ingevuld.
-            if r["district"] in district_mail:
-                wagen["contact"] = district_mail[r["district"]]
+            if r["district"].strip() in district_mail:
+                wagen["contact"] = district_mail[r["district"].strip()]
         vehicles.append(wagen)
     # Op naam (uniek in de vloot), om dezelfde reden als de stations hierboven.
     vehicles.sort(key=lambda w: (w["naam"].casefold(), w["naam"]))
@@ -1027,6 +1048,11 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
             f"({n / len(vloot) * 100:.1f}%)")
     zeg(f"  wagens zonder énig toebehoren: {zonder_toebehoren} van {len(vloot)} "
         f"({zonder_toebehoren / len(vloot) * 100:.1f}%) — leeg object, geen rij vol 'false'.")
+    zeg()
+
+    zeg(f"bouwjaar — buiten {BOUWJAAR_MIN}–{BOUWJAAR_MAX} blijft het veld weg: "
+        f"{len(zonder_bouwjaar)} wagens" + (": " + ", ".join(zonder_bouwjaar)
+                                            if zonder_bouwjaar else ""))
     zeg()
 
     zeg("euronorm — vrije tekst, herleid tot één generatie")
@@ -1076,8 +1102,8 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
             "Eigen detailbestand van Dégage, geen GBFS. Aggregatoren mogen dit negeren. "
             "Let op bij het lezen van de feed: Dégage kent geen live beschikbaarheid — "
             "num_vehicles_available in station_status.json is het aantal wagens dat op die "
-            "standplaats staat, niet het aantal dat nu vrij is. De feed wordt manueel "
-            "ververst, per kwartaal. De coördinaten in station_information.json zijn "
+            "standplaats staat, niet het aantal dat nu vrij is. De feed wordt dagelijks "
+            "ververst. De coördinaten in station_information.json zijn "
             "bewust vervaagd: elke standplaats staat een eindje opzij, zodat het "
             "coördinaat geen voordeur aanwijst."
         ),
@@ -1274,12 +1300,17 @@ def herkomst(label: str, waarde: str, bron: str) -> None:
 def genereer(vloot: list[dict], datum: date, *, uit: Path | None = None,
              basis_url: str | None = None, interactief: bool = False,
              extra_verboden: list[str] | None = None,
-             vervaag: Vervaging) -> dict[str, dict] | None:
+             vervaag: Vervaging,
+             onbekende_carrosserie_leeg: bool = False) -> dict[str, dict] | None:
     """Bouw, controleer en schrijf de feed. Geeft de payloads terug, of None bij een fout.
 
     Dit is de ingang voor de oproeper die de wagens zelf inleest. Hij print vooraf zelf
     waar de wagens en de datum vandaan komen; dit print de rest. `vervaag` zet een
     coördinaat opzij; voor de echte feed komt ze uit de interne repo.
+    `onbekende_carrosserie_leeg`: zie vul_carrosserie_aan().
+
+    Verandert er niets behalve de datum, dan blijft de feed die er staat, met zijn datum:
+    een geplande run maakt zo geen commit per dag voor een vloot die stilstond.
     """
     controleer_invoer(vloot)
 
@@ -1299,7 +1330,7 @@ def genereer(vloot: list[dict], datum: date, *, uit: Path | None = None,
     correcties: list[dict] = []
     payloads = bouw(vloot, stempel, basis, REPO / "scripts" / CARROSSERIE_BESTAND,
                     REPO / "scripts" / DISTRICTEN_BESTAND, interactief, correcties,
-                    vervaag=vervaag)
+                    vervaag=vervaag, onbekende_carrosserie_leeg=onbekende_carrosserie_leeg)
 
     # ---- poort 1: validatie tegen de officiële schema's -------------------------------
     zeg("validatie tegen de JSON Schemas (poort — er wordt niets geschreven als dit faalt)")
@@ -1339,6 +1370,22 @@ def genereer(vloot: list[dict], datum: date, *, uit: Path | None = None,
     zeg(f"  (toegelaten '@': {FEED_CONTACT_EMAIL} en de groepsadressen uit {DISTRICTEN_BESTAND})")
     zeg()
 
+    # ---- ongewijzigd? -----------------------------------------------------------------
+    # Zet de datum van de feed die er staat in de nieuwe uitvoer. Is alles dan byte voor
+    # byte gelijk, dan veranderde er alleen de datum: niets schrijven, niets sturen.
+    try:
+        vorige = json.loads((uit / "gbfs.json").read_text(encoding="utf-8"))["last_updated"]
+    except (OSError, ValueError, KeyError, TypeError):
+        vorige = None
+    if vorige and vorige != stempel and all(
+            (uit / f"{naam}.json").is_file()
+            and (uit / f"{naam}.json").read_text(encoding="utf-8") == ruw.replace(stempel, vorige)
+            for naam, ruw in gerenderd.items()):
+        zeg(f"ongewijzigd — alleen de datum zou veranderen; de feed van {vorige[:10]} blijft staan")
+        zeg("  en er wordt niets geschreven of gestuurd.")
+        zeg()
+        return payloads
+
     # ---- schrijven --------------------------------------------------------------------
     uit.mkdir(parents=True, exist_ok=True)
     zeg("wegschrijven")
@@ -1366,8 +1413,8 @@ def genereer(vloot: list[dict], datum: date, *, uit: Path | None = None,
 def main() -> int:
     ap = argparse.ArgumentParser(
         description="Bouw de GBFS v3.0-feed van Dégage uit een lijst wagens in JSON.",
-        epilog="De echte feed wordt gebouwd vanuit de interne repo, die de wagens uit de "
-               "databank leest. Dit is de ingang voor een proefrun op eigen gegevens, "
+        epilog="De echte feed wordt gebouwd vanuit de interne repo, die de wagens bij de "
+               "API van Dégage ophaalt. Dit is de ingang voor een proefrun op eigen gegevens, "
                "zoals scripts/voorbeeld_vloot.json.",
     )
     ap.add_argument("--invoer", type=Path, required=True, metavar="JSON",

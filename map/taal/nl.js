@@ -160,7 +160,7 @@
     "instellingen.taal": "Taal",
     "instellingen.taalOnthouden": "Taal onthouden in deze browser.",
     "instellingen.taalVergeten": "Vergeten",
-    "instellingen.bronLive": "De auto's en hun standplaats zijn actueel. Merk, model en toebehoren zijn bijgewerkt op {datum}.",
+    "instellingen.bronLive": "De auto's, hun standplaats en hun gegevens zijn actueel. De soort auto, het contactadres, de foto's, het rijbereik en het openbaar vervoer zijn bijgewerkt op {datum}.",
     "instellingen.bronDump": "Gegevens van {datum}.",
     "instellingen.pictogram": "Tabbladpictogram:",
     "melden.knop": "Probleem of feedback",

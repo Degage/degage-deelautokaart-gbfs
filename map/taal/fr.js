@@ -166,7 +166,7 @@
     "instellingen.taal": "Langue",
     "instellingen.taalOnthouden": "Langue mémorisée dans ce navigateur.",
     "instellingen.taalVergeten": "Oublier",
-    "instellingen.bronLive": "Les voitures et leur emplacement sont à jour. La marque, le modèle et les équipements ont été mis à jour le {datum}.",
+    "instellingen.bronLive": "Les voitures, leur emplacement et leurs données sont à jour. Le type de véhicule, l'adresse de contact, les photos, l'autonomie et les transports en commun ont été mis à jour le {datum}.",
     "instellingen.bronDump": "Données du {datum}.",
     "instellingen.pictogram": "Icône de l'onglet :",
     "melden.knop": "Problème ou avis",

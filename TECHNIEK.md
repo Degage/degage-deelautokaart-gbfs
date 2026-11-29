@@ -63,7 +63,7 @@ laden vaststelt. Alles wat met afmetingen te maken heeft, houdt daar rekening me
 | tile.openstreetmap.org | de kaarttegels | attributie is een licentievoorwaarde |
 | tile.openstreetmap.fr | de kaarttegels in het Frans (Franse plaatsnamen) | eigen naamsvermelding; bij storing terug naar de standaardtegels (`TEGELS_PER_TAAL`) |
 | nominatim.openstreetmap.org | adres → coördinaat | alleen bij verzenden, zie "Zoeken" |
-| degapp.be/api/v1/car/stands | de live vloot: welke auto's er zijn en waar | `VLOOT_API`; bij fout of na `VLOOT_WACHTTIJD_MS` terug naar de feed, zie "De live vloot" |
+| degapp.be/api/v1/public/cars | de live vloot: welke auto's er zijn, waar, en hun gegevens | `VLOOT_API`; bij fout of na `VLOOT_WACHTTIJD_MS` terug naar de feed, zie "De live vloot" |
 | de Cloudflare Worker | het meldformulier → een issue op GitHub | `melden.url` in `config.js`; leeg = de knop linkt gewoon naar GitHub, zie "Melden" |
 | challenges.cloudflare.com | Turnstile, de spamcontrole in het meldformulier | pas geladen als iemand het formulier opent; `melden.turnstileSitekey` |
 
@@ -104,63 +104,91 @@ Alle drie komen uit een script dat **buiten de generator** draait, want ze hebbe
 nodig en een externe bron kan morgen iets anders zeggen; de generator blijft zo zonder
 netwerk en deterministisch.
 
-`ov.json` is gesleuteld op `station_id` en draagt daarom `voor_feed`: de `last_updated` van
-de feed waarvoor het berekend is. De kaart gebruikt het **alleen** als dat overeenkomt met
-`station_information.json` (zie `laden()`). Een standplaats kan tussen twee dumps verhuizen
-en toch hetzelfde `station_id` houden; zonder die test zou ze de bereikbaarheid van haar
-oude adres dragen. Past het niet, dan staat er een waarschuwing in de console en geen
-OV-blok in de popup.
+`ov.json` is gesleuteld op `station_id` en draagt `voor_feed`: de `last_updated` van de
+feed waarvoor het berekend is. De kaart gebruikt het **ook bij een andere feed** (zie
+`laden()`), want de feed wordt elke nacht ververst en het OV alleen met de hand. Dat mag:
+een `station_id` is een hash van het vervaagde punt, dus een plek die blijft, houdt haar
+id, en een verhuisde plek krijgt een nieuw. Wat onder een id staat, hoort dus altijd bij die
+plek; een plek zonder regel in `ov.json` heeft gewoon geen OV-blok. Verschilt `voor_feed`,
+dan staat er een regel in de console.
 
 Naast `stations` draagt `ov.json` **`live_plekken`**: de plekken die de kaart maakt voor
 een auto uit de live vloot die niet op een feedstip staat (zie "Waar de stip komt"
 hieronder). `haal_ov.py` vraagt daarvoor zelf `VLOOT_API` op en rekent die plekken uit met
 `nieuwe_plekken()`, de Python-tegenhanger van het plaatsdeel van `metLiveVloot()`. Hun
 `station_id` is een hash van het vervaagde punt, dus van de plek zelf: die kan niet
-verhuizen met hetzelfde id, en daarom geldt `voor_feed` er niet voor. Lukt het opvragen
+verhuizen met hetzelfde id. Lukt het opvragen
 niet, dan schrijft het script `stations` gewoon, met een waarschuwing.
 
 ### De live vloot
 
-De feed is een kwartaaldump; de vloot verandert elke week. Daarom haalt `laden()` ook
-**`VLOOT_API`** op (`https://degapp.be/api/v1/car/stands`, publiek, CORS `*`). Die geeft
-per auto alleen dit (verzonnen voorbeeld):
+De feed is een momentopname van de API, één keer per dag ververst; de vloot verandert
+ook tussendoor. Daarom haalt `laden()` ook **`VLOOT_API`** op (`https://degapp.be/api/v1/public/cars`,
+publiek, CORS `*`), dezelfde bron als de feed. Zonder paginaparameters geeft die alle
+auto's in één lijst, op naam gesorteerd. Per auto (verzonnen voorbeeld):
 
 ```json
-{ "displayName": "Voorbeeld Korenmarkt",
-  "geoPosition": { "latitude": 51.0545, "longitude": 3.7213 },
-  "vehicleInformation": { "fuelType": "diesel", "type": "manual" },
-  "stationType": "fixed" }
+{ "name": "Voorbeeld Korenmarkt",
+  "location": { "latitude": 51.0545, "longitude": 3.7213, "city": "Gent",
+                "zipcode": "9000", "district": "Gent - Binnenstad" },
+  "vehicle": { "fuelType": "diesel", "transmission": "manual", "brand": "Citroën",
+               "model": "Berlingo", "year": 2019, "seats": 5, "category": "A",
+               "euronorm": "6b" },
+  "accessories": { "gps": true, "towHook": false, "kidseat": true,
+                   "bicycleRack": false, "trailer": false, "bed": false },
+  "agreements": { "petsOK": false, "studentOK": true } }
 ```
 
-Daar staat ook een nummer per auto bij. De kaart gebruikt dat bewust nergens voor.
+(Met `pageSize` en `page` geeft de API een stuk van de lijst, in een object
+`{ base: [...], pageSize, fullSize }`. De kaart vraagt dat nooit.)
 
-**De regel: die lijst beslist wélke auto's er zijn en wáár ze staan. De feed levert alleen
-nog de details.** `metLiveVloot()` herschikt de feed daarnaar en geeft stations, wagens en
+**De regel: die lijst beslist wélke auto's er zijn, wáár ze staan en wát ze zijn. De feed
+levert wat de API niet kent: `carrosserie`, `contact` en de rechtgezette schrijfwijze.**
+`metLiveVloot()` herschikt de feed daarnaar en geeft stations, wagens en
 een OV-bestand terug in precies de vorm van de feed, zodat de rest van `laden()` en de hele
 kaart niet hoeft te weten waar ze vandaan komen.
 
 **1. Koppelen.** Op naam, en alleen op naam: namen zijn uniek in de vloot (nagekeken op
 28-09-2026, aan beide kanten). De feed draagt bewust geen nummer van een auto. Gevolg: een
-auto die sinds de dump een andere naam kreeg, staat als nieuw op de kaart tot de volgende
+auto die sinds de laatste feed een andere naam kreeg, staat als nieuw op de kaart tot de volgende
 feed, en de oude naam verdwijnt.
 
 **2. Wat met elke auto gebeurt.**
 
 | | in de API | niet in de API |
 |---|---|---|
-| **in de feed** | feedwagen, met de naam uit de API en de standplaats van hieronder | **weg** — bestaat niet meer |
-| **niet in de feed** | **nieuw**: `{ naam, brandstof?, versnellingsbak?, toebehoren: {}, nieuw: true }` | — |
+| **in de feed** | `metLiveGegevens()`: de feedwagen met de naam, de gegevens en de standplaats uit de API | **weg** — bestaat niet meer |
+| **niet in de feed** | **nieuw**: `naarFeedwagen()`, met `nieuw: true` | — |
 
-Een nieuwe wagen draagt **alleen** wat de API weet. `fuelType` en `type` worden vertaald
-met `API_BRANDSTOF` en `API_BAK` naar de woorden van de feed; een waarde die daar niet in
-staat, wordt weggelaten in plaats van geraden. Alle andere velden ontbreken, en de kaart
-kan daar al tegen: een popup toont wat er is, en een filter op een ontbrekend gegeven laat
-de wagen vallen (`wagenPast()`, dezelfde regel als voor een onbekende euronorm). De popup
-toont het label `popup.nieuw` op de plaats van merk en model, met `popup.nieuwUitleg`
-eronder; de balk met dichtstbijzijnde auto's toont hetzelfde label. De stijl is
-`.wagen__nieuw` in `index.css`.
+`naarFeedwagen()` zet een API-auto om naar een feedwagen, met de regels van de generator:
+brandstof en versnellingsbak via `API_BRANDSTOF` en `API_BAK`, de toebehoren via
+`API_TOEBEHOREN` (alleen wat `true` is), de euronorm via `apiEuronorm()` (de kopie van
+`euronorm()` in de generator), de postcode als vier cijfers, het bouwjaar alleen tussen
+1950 en 2100. Een waarde die niet past, wordt weggelaten in plaats van geraden. Twee
+velden kent de API niet: `carrosserie` en `contact` (allebei handmatige lijsten bij de
+generator). Ook de schrijfwijze van merk, model en gemeente blijft zoals in de bron. De
+kaart kan daar al tegen: een popup toont wat er is, en een filter op een ontbrekend gegeven
+laat de wagen vallen (`wagenPast()`, dezelfde regel als voor een onbekende euronorm).
+Alleen als de API ook geen merk kent, toont de popup het label `popup.nieuw` op de plaats
+van merk en model, met `popup.nieuwUitleg` eronder (stijl `.wagen__nieuw` in `index.css`).
 
-Een API-auto zonder bruikbare `geoPosition` (ontbrekend, geen getal, of 0) wordt
+`metLiveGegevens()` doet hetzelfde voor een auto die ook in de feed staat, en neemt elk veld
+uit `LIVE_VELDEN` uit de API. Drie uitzonderingen:
+
+- verschilt een tekst alleen in hoofdletters, accenten of spaties (`variant()`, dezelfde
+  sleutel als `_variantsleutel()` in de generator), dan blijft de schrijfwijze van de feed.
+  Daar hangen de foto's (`fotos.json`) en het rijbereik (`bereik.json`) aan;
+- ontbreekt een veld in de API, of is het onbruikbaar, dan valt het weg — ook als de feed
+  het nog had. De API is de stand van vandaag;
+- `carrosserie` valt weg als merk of model echt veranderde, `contact` als het district
+  echt veranderde: wat de feed daarover zegt, hoort dan bij de oude waarde.
+
+Nagekeken op 27-11-2026, met de feed van de dump van 31-07-2026 tegenover de API van die
+dag: 17 auto's kregen andere toebehoren, 7 een ander district (en dus geen contactadres
+tot de volgende feed), 6 een andere postcode, 5 een andere gemeente, 2 een andere
+versnellingsbak en 2 andere zitplaatsen; geen enkel verschil in schrijfwijze kwam door.
+
+Een API-auto zonder bruikbare `location` (ontbrekend, geen getal, of 0) wordt
 overgeslagen: een auto zonder plek kan niet op een kaart.
 
 **3. Waar de stip komt.** Eerst groeperen op het exacte API-punt (op 6 decimalen, net als
@@ -188,7 +216,7 @@ Het `station_id` van een nieuwe plek volgt de regel van de generator: `stationId
 kopie van `station_id()` in `scripts/genereer_gbfs.py` — `"st-"` + twaalf letters uit een
 SHA-256 van het **vervaagde** punt. Een plek op een feedstip houdt het id van die stip.
 
-*Waarom niet gewoon elk API-punt opnieuw vervagen?* De coördinaten in de API en in de dump
+*Waarom niet gewoon elk API-punt opnieuw vervagen?* De coördinaten in de API en in de feed
 zijn niet bit voor bit gelijk, en de hash ziet elk verschil: opnieuw vervagen gaf bijna
 élke stip een andere richting — verspringende stippen tegenover de feed, en geen enkele
 OV-regel meer. Wijzig je `verschuif()` in de generator, wijzig dan deze mee; dat beide
@@ -211,8 +239,8 @@ details zijn (`instellingen.bronLive`); zonder live vloot staat `telling.bijgewe
 de teller en in de instellingen `instellingen.bronDump`. Bij succes staat er een regel in de
 console met het aantal nieuwe, verhuisde en verdwenen auto's, en de namen van die laatste.
 
-**Wat dit niet raakt:** de GBFS-feed zelf. Aggregatoren lezen nog altijd de kwartaaldump;
-de live vloot bestaat alleen in de kaart.
+**Wat dit niet raakt:** de GBFS-feed zelf. Aggregatoren lezen de feed zoals ze de laatste
+keer gebouwd werd; de live vloot bestaat alleen in de kaart.
 
 ## 4. Datastroom
 
@@ -226,7 +254,7 @@ laden()
   ├── haal("degage_vehicles")  ────┤
   ├── laadFotos()              ────┤ parallel
   ├── laadBereik()             ────┤
-  ├── laadOv()                 ────┤  (daarna de test op voor_feed)
+  ├── laadOv()                 ────┤
   └── laadVloot()              ────┘  (VLOOT_API; null bij fout)
         │
         ├─ metLiveVloot()  → stations, wagens en OV volgens de live vloot

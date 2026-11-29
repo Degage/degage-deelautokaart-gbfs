@@ -16,8 +16,10 @@ Draaien
 -------
     py scripts/haal_ov.py
 
-Ná `genereer_gbfs.py`, want het leest de standplaatsen uit de feed — en bij ÉLKE nieuwe feed:
-de kaart gebruikt dit bestand alleen als het bij de feed hoort die ze toont (`voor_feed`).
+Ná `genereer_gbfs.py`, want het leest de standplaatsen uit de feed. Met de hand, af en toe:
+de feed wordt elke nacht ververst, dit niet. De kaart gebruikt dit bestand ook bij een
+nieuwere feed, want het hangt aan het station_id (een hash van het vervaagde punt): een plek
+die blijft, houdt haar gegevens; een nieuwe of verhuisde plek krijgt ze bij de volgende run.
 De eerste keer duurt het een paar minuten: de dienstregeling van De Lijn is een zip van ruim
 200 MB, en de Mobiscore wordt per standplaats opgevraagd. Allebei komen in een cachemap
 BUITEN de repo: de dienstregelingen worden een week hergebruikt, de Mobiscore per punt drie
@@ -158,7 +160,7 @@ MOBISCORE = {
 # Beleefd blijven tegen een publieke dienst: één verzoek tegelijk, met een korte pauze.
 MOBISCORE_PAUZE_S = 0.15
 # Hoe lang een opgevraagde score per punt geldig blijft. De Mobiscore wordt af en toe
-# herberekend (laatst oktober 2025); elke kwartaalrun 565 keer opnieuw vragen is onnodig.
+# herberekend (laatst oktober 2025); bij elke run 565 keer opnieuw vragen is onnodig.
 MOBISCORE_CACHE_DAGEN = 90
 
 BRONNEN = {
@@ -180,7 +182,7 @@ BRONNEN = {
 # in de feed staat, of verhuisd is, op een NIEUWE plek met een eigen station_id; zonder
 # deze bron staat bij zo'n plek geen OV-blok en valt ze uit elk afstandsfilter. Zie
 # `nieuwe_plekken()`.
-VLOOT_API = "https://degapp.be/api/v1/car/stands"
+VLOOT_API = "https://degapp.be/api/v1/public/cars"
 # De vervaging en de verhuisgrens van de kaart voor de live vloot: gelijk aan LIVE_SLEUTEL,
 # LIVE_MIN_M, LIVE_MAX_M en VERHUIS_GRENS_M in map/index.js. Publiek, en bewust niet die van
 # de feed.
@@ -650,11 +652,11 @@ def nieuwe_plekken(api: list, feed_stations: list, feed_wagens: list) -> tuple[l
                 and math.isfinite(x) and x != 0)
 
     def naam_van(v) -> str:
-        return str(v.get("displayName") or "").strip()
+        return str(v.get("name") or "").strip()
 
-    auto = [v for v in api if isinstance(v, dict) and isinstance(v.get("geoPosition"), dict)
-            and bruikbaar(v["geoPosition"].get("latitude"))
-            and bruikbaar(v["geoPosition"].get("longitude"))]
+    auto = [v for v in api if isinstance(v, dict) and isinstance(v.get("location"), dict)
+            and bruikbaar(v["location"].get("latitude"))
+            and bruikbaar(v["location"].get("longitude"))]
 
     feed_op_naam = {w["naam"]: w for w in feed_wagens}
     koppeling, gebruikt = {}, set()
@@ -667,8 +669,8 @@ def nieuwe_plekken(api: list, feed_stations: list, feed_wagens: list) -> tuple[l
     per_punt: dict[str, list[int]] = defaultdict(list)
     punt_van = {}
     for i, v in enumerate(auto):
-        lat = round(v["geoPosition"]["latitude"], 6)
-        lon = round(v["geoPosition"]["longitude"], 6)
+        lat = round(v["location"]["latitude"], 6)
+        lon = round(v["location"]["longitude"], 6)
         k = f"{lat:.6f},{lon:.6f}"
         per_punt[k].append(i)
         punt_van[k] = (lat, lon)
@@ -829,9 +831,8 @@ def main() -> int:
             "popup); `halte` de dichtste met bus of tram, voor een kaart die dat nog verwacht; "
             "flexvervoer telt niet mee; afstanden in vogelvlucht."
         ),
-        # De kaart gebruikt dit bestand alleen als het bij de feed hoort die ze toont.
-        # Een standplaats kan tussen twee dumps verhuizen met hetzelfde station_id; dan
-        # zou ze anders de bereikbaarheid van haar oude adres dragen.
+        # Voor welke feed dit berekend is. Ter informatie: de kaart gebruikt het bestand
+        # ook bij een nieuwere feed (zie de docstring), en meldt het verschil in de console.
         "voor_feed": info["last_updated"],
         "referentiedag": dag.isoformat(),
         "venster": f"{VENSTER_VAN // 3600:02d}:00-{VENSTER_TOT // 3600:02d}:00",
@@ -843,7 +844,7 @@ def main() -> int:
         "stations": dict(sorted((k, v) for k, v in resultaat.items() if k not in nieuwe_ids)),
         # De plekken die de kaart maakt voor een auto uit de live vloot die niet op een
         # feedstip staat. Hun station_id is een hash van het vervaagde punt, dus het punt
-        # zelf: ze kunnen niet verhuizen met hetzelfde id, en hangen niet af van voor_feed.
+        # zelf: ze kunnen niet verhuizen met hetzelfde id.
         "live_plekken": dict(sorted((k, v) for k, v in resultaat.items() if k in nieuwe_ids)),
     }
     uit.write_text(json.dumps(bestand, ensure_ascii=False, indent=1) + "\n",

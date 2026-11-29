@@ -22,15 +22,19 @@ Daarom staat er standaard een regel in beeld:
 Wie ze gelezen heeft, kan ze wegklikken met het kruisje. De kaart vraagt eerst een
 bevestiging, en in de instellingen zet je ze terug. Je browser onthoudt die keuze.
 
-**Welke auto's er zijn en waar ze staan, is live.** Bij elk openen vraagt de kaart de
-actuele vloot op bij Dégage zelf (zie [De live vloot](#de-live-vloot-welke-autos-er-zijn)).
-De **details** van elke auto — merk, model, bouwjaar, toebehoren, gemeente — komen uit
-een bestand dat **per kwartaal met de hand** ververst wordt.
+**Welke auto's er zijn, waar ze staan en hun gegevens, is live.** Bij elk openen vraagt
+de kaart de actuele vloot op bij Dégage zelf (zie
+[De live vloot](#de-live-vloot-welke-autos-er-zijn)): merk, model, bouwjaar, toebehoren,
+gemeente en de rest komen daaruit. Alleen wat Dégage daar niet bijhoudt — of het een
+personenwagen of een bestelwagen is, het contactadres van de lokale groep — en de foto's,
+het rijbereik en het openbaar vervoer komen uit een bestand dat **dagelijks** ververst
+wordt.
 
 Naast de teller staat daarom **geen datum**: wat je op de kaart ziet, klopt met vandaag.
-Een datum daar zou doen denken dat het beeld oud is. Hoe oud de details zijn, is een
-voetnoot en staat in de instellingen (het tandwiel): *"De auto's en hun standplaats zijn
-actueel. Merk, model en toebehoren zijn bijgewerkt op 31 juli 2026."*
+Een datum daar zou doen denken dat het beeld oud is. Hoe oud de rest is, is een voetnoot
+en staat in de instellingen (het tandwiel): *"De auto's, hun standplaats en hun gegevens
+zijn actueel. De soort auto, het contactadres, de foto's, het rijbereik en het openbaar
+vervoer zijn bijgewerkt op 27 november 2026."*
 
 Lukt het live opvragen niet, dan toont de kaart gewoon dat bestand. Dan is heel het beeld
 van die datum, en staat ze wél naast de teller: *"577 auto's · bijgewerkt 31 juli 2026"*.
@@ -38,37 +42,45 @@ van die datum, en staat ze wél naast de teller: *"577 auto's · bijgewerkt 31 j
 ## De live vloot: welke auto's er zijn
 
 De lijst van Dégage op
-[`degapp.be/api/v1/car/stands`](https://degapp.be/api/v1/car/stands) is **de enige
-waarheid** over welke auto's er zijn en waar ze staan. Daaruit volgen drie regels:
+[`degapp.be/api/v1/public/cars`](https://degapp.be/api/v1/public/cars) is **de enige
+waarheid** over welke auto's er zijn, waar ze staan en wat ze zijn. Het bestand wordt uit
+diezelfde lijst gebouwd. Daaruit volgen vier regels:
 
 1. **Staat een auto niet in die lijst, dan bestaat hij niet.** Ook als hij nog in het
-   kwartaalbestand staat: hij verdwijnt van de kaart, uit de teller, uit de filters en uit
-   de zoekresultaten.
-2. **Staat een auto er wél in maar niet in het kwartaalbestand, dan is hij nieuw.** Hij
-   komt op de kaart, met een groen label **"Nieuwe auto"** in de popup (en in de lijst
-   met dichtstbijzijnde auto's) waar anders merk en model staan.
+   bestand staat: hij verdwijnt van de kaart, uit de teller, uit de filters en uit de
+   zoekresultaten.
+2. **Staat een auto er wél in maar niet in het bestand, dan is hij nieuw.** Hij komt
+   meteen op de kaart, met wat de live lijst over hem weet: merk, model, bouwjaar,
+   zitplaatsen, brandstof, versnellingsbak, euronorm, prijsklasse, toebehoren, gemeente en
+   district.
 3. **Is een auto verhuisd, dan staat hij meteen op zijn nieuwe plek.**
+4. **Veranderde er iets aan een auto, dan staat dat meteen op de kaart** — een trekhaak
+   erbij, een andere gemeente, een rechtgezet bouwjaar. Verschilt alleen de schrijfwijze
+   ("citroen" tegen "Citroën"), dan houdt de kaart de rechtgezette van het bestand. Staat
+   iets niet meer in de live lijst, dan valt het ook op de kaart weg.
 
-**Een nieuwe auto toont alleen wat de live lijst over hem weet:** zijn naam, zijn
-brandstof en zijn versnellingsbak. Al de rest — merk, model, bouwjaar, zitplaatsen,
-euronorm, toebehoren, gemeente, district, contactadres, modelfoto, rijbereik — kent de
-live lijst niet, en **dat laten we gewoon weg**. Er wordt niets
-bijgeraden. De popup zegt: *"Merk, model en de andere details volgen bij de volgende
-bijwerking van de kaart."* Bij de volgende
-kwartaalverversing staat hij in het bestand en verdwijnt het label vanzelf.
+**Twee dingen kent de live lijst niet:** of een auto een personenwagen of een bestelwagen
+is, en het contactadres van de lokale groep. Die komen uit het bestand. Bij een nieuwe
+auto **laten we ze gewoon weg** tot de volgende verversing van het bestand; er wordt niets
+bijgeraden. Hetzelfde bij een auto die van merk of model veranderde (dan klopt de soort
+auto misschien niet meer) of van district (dan hoort het contactadres bij de oude groep). Filter je op
+personenwagen of bestelwagen, dan valt een nieuwe auto dus even uit beeld. Ook de
+schrijfwijze blijft tot dan zoals ze ingevuld werd ("citroen", "GENT"). Kent de live lijst
+zelfs het merk niet, dan staat er in de popup een groen label **"Nieuwe auto"** waar anders
+merk en model staan.
 
 **Het openbaar vervoer is de uitzondering**, want dat hangt aan de plek en niet aan de
-auto. Bij het bijwerken van de kaart wordt de live lijst ook opgevraagd, en voor elke plek
-waar een nieuwe of verhuisde auto staat, worden de Mobiscore en de afstand tot de dichtste
-halte en het dichtste station berekend. Een nieuwe auto heeft dus gewoon een OV-blok en doet
-mee in het filter voor bus, tram en trein. Alleen een auto die pas ná de laatste bijwerking
-verscheen of verhuisde, heeft dat nog niet.
+auto, en het wordt niet elke nacht maar af en toe met de hand bijgewerkt. Daarbij wordt
+ook de live lijst opgevraagd, en voor elke plek waar een nieuwe of verhuisde auto staat,
+worden de Mobiscore en de afstand tot de dichtste halte en het dichtste station berekend.
+Een auto die pas ná die laatste OV-bijwerking verscheen of verhuisde, heeft nog geen
+OV-blok en valt weg als je op bus, tram of trein filtert; alle andere houden het hunne.
 
 Wat dat betekent voor de filters: zet je een filter op iets wat we van een nieuwe auto
-niet weten (zitplaatsen, bouwjaar, soort auto, euronorm, een toebehoren), dan valt hij af — net als een auto waarvan de euronorm onbekend is. Van
-een auto waarvan we het niet weten, kunnen we niet volhouden dat hij voldoet. Op brandstof
-en versnellingsbak filter je hem wel gewoon, en bij de prijsklasse staat hij onder
-*"Prijsklasse onbekend"*.
+niet weten — de soort auto (personenwagen of bestelwagen), of een euronorm of bouwjaar dat
+in de bron ontbreekt — dan valt hij af, net als elke auto waarvan de euronorm onbekend is.
+Van een auto waarvan we het niet weten, kunnen we niet volhouden dat hij voldoet. Op alle
+andere filters doet hij gewoon mee.
 
 **De stip van een nieuwe of verhuisde auto wordt ook vervaagd**, net als alle andere (zie
 [Wat je ziet](#wat-je-ziet)). Een auto die niet verhuisd is, houdt zijn vertrouwde stip.
@@ -374,7 +386,7 @@ euronorm en bouwjaar onder *Meer filters*.
 | filter | wat het doet |
 |---|---|
 | **Soort auto** | personenwagen of bestelwagen |
-| **Prijsklasse** | de prijsklasse van Dégage, A of B, of *onbekend* voor een auto waarvan we ze niet kennen (zoals een nieuwe auto). Achter de ⓘ staat dat B meer per kilometer kost dan A; bedragen staan er niet, die veranderen per kwartaal |
+| **Prijsklasse** | de prijsklasse van Dégage, A of B, of *onbekend* voor een auto waarvan we ze niet kennen. Achter de ⓘ staat dat B meer per kilometer kost dan A; bedragen staan er niet, die veranderen per kwartaal |
 | **Zitplaatsen** | een ondergrens: "vanaf 5 plaatsen" toont ook de zeven- en negenzitters |
 | **Brandstof** | benzine, diesel, elektrisch, hybride, plug-in hybride, CNG, LPG |
 | **Versnellingsbak** | manueel of automatisch |
@@ -581,9 +593,9 @@ rechtstreeks kwijt kunt — daar heb je wél een account voor nodig.
 - **Geen officieel rijbereik.** Het bereik is een schatting bij gemengd gebruik uit een
   open databank, geen WLTP-cijfer van de fabrikant — en een marge waar de batterij niet
   bekend is.
-- **Geen live details.** Welke auto's er zijn en waar ze staan, is live; al de rest komt
-  uit een bestand dat per kwartaal met de hand wordt vernieuwd. Een nieuwe auto staat dus
-  op de kaart zonder merk, model of toebehoren tot die verversing — zie
+- **Niet alles live.** Welke auto's er zijn, waar ze staan en hun gegevens, is live. De
+  soort auto (personenwagen of bestelwagen), het contactadres, de modelfoto, het rijbereik
+  en het openbaar vervoer komen uit een bestand dat dagelijks vernieuwd wordt — zie
   [De live vloot](#de-live-vloot-welke-autos-er-zijn).
 - **Niets doen met je locatie.** Vraag je "auto's in mijn buurt", dan blijft dat punt in
   je browser: het gaat niet naar Dégage, niet naar een server, en het wordt niet bewaard.

@@ -304,7 +304,7 @@ voor wie de bron beheert.
 
 De Worker leest de feed elke nacht (en meteen met *Nu controleren*) op het adres in
 `FEED_URL` in `wrangler.toml`. Wat de generator rechtzette, stuurt
-`scripts/genereer_gbfs.py` na elke kwartaalrun naar **`POST /api/datacorrecties`**; dat
+`scripts/genereer_gbfs.py` na elke feedrun naar **`POST /api/datacorrecties`**; dat
 komt in de tabel `datacorrecties`, en elke run vervangt de vorige lijst. Daarvoor is één
 token nodig, aan beide kanten hetzelfde:
 
@@ -315,7 +315,7 @@ token nodig, aan beide kanten hetzelfde:
 
 **Een bewust aanvaard risico.** Het token is eenvoudig gehouden. Wie het kent, kan niets
 anders dan deze werklijst met rechtzettingen overschrijven: geen mailadressen, meldingen,
-feed of GitHub. De volgende kwartaalrun zet de lijst weer goed. Dat kleine risico hebben we
+feed of GitHub. De volgende feedrun zet de lijst weer goed. Dat kleine risico hebben we
 genomen in ruil voor een eenvoudige opzet; de afweging staat in de README van de interne
 repo. Een ander token kiezen: het geheim én het bestand opnieuw instellen.
 
@@ -328,12 +328,12 @@ filters staan in het adres, dus een gefilterde lijst is een link.
 
 De pagina legt de feed naast de live vloot (`VLOOT_URL`). Een auto die in de feed staat
 maar niet meer in de live vloot, toont de kaart niet; zijn fouten zijn standaard verborgen
-(filter **Vloot**). Onderaan staan omgekeerd de **nieuwe auto's zonder gegevens**: auto's
+(filter **Vloot**). Onderaan staan omgekeerd de **nieuwe auto's die nog niet in de feed staan**: auto's
 in de live vloot die nog niet in de feed staan. Dat is geen fout. Geen van beide wordt
 bewaard; het wordt bij elk bezoek opnieuw gemaakt. De fouten staan in de tabellen `datafouten` en
 `datacorrecties`; bestond de databank al, voer dan `schema.sql` opnieuw uit (zie stap 6).
 
-Omdat de feed maar per kwartaal ververst wordt, gooit *wissen* een fout niet weg: ze wordt
+Omdat de feed maar één keer per dag ververst wordt, gooit *wissen* een fout niet weg: ze wordt
 als opgelost onthouden met de datum van de feed op dat moment, en blijft verborgen tot een
 nieuwere feed. Staat ze daar nog altijd in, dan komt ze terug. Een fout die niet meer in
 de feed staat, verdwijnt vanzelf. Een nieuwe controle: een regel bij in `REGELS` in

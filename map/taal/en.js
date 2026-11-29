@@ -158,7 +158,7 @@
     "instellingen.taal": "Language",
     "instellingen.taalOnthouden": "Language remembered in this browser.",
     "instellingen.taalVergeten": "Forget",
-    "instellingen.bronLive": "The cars and their locations are up to date. Make, model and equipment were last updated on {datum}.",
+    "instellingen.bronLive": "The cars, their locations and their details are up to date. Vehicle type, contact address, photos, range and public transport were last updated on {datum}.",
     "instellingen.bronDump": "Data as of {datum}.",
     "instellingen.pictogram": "Tab icon:",
     "melden.knop": "Problem or feedback",

@@ -33,8 +33,8 @@ BEWAARTERMIJN_DAGEN = "30"
 # De feed die de Worker elke nacht nakijkt op datafouten (datafouten.js, /beheer/datafouten).
 FEED_URL = "https://degagemain.github.io/degage-deelautokaart-gbfs/gbfs/degage_vehicles.json"
 # De live vloot, zoals de kaart ze leest (VLOOT_API in map/index.js): voor de lijst met
-# nieuwe auto's zonder gegevens op /beheer/datafouten.
-VLOOT_URL = "https://degapp.be/api/v1/car/stands"
+# nieuwe auto's die nog niet in de feed staan, op /beheer/datafouten.
+VLOOT_URL = "https://degapp.be/api/v1/public/cars"
 
 # De mailadressen van wie een antwoord wil. Maak de databank aan met
 #   npx wrangler d1 create degage-kaart-feedback

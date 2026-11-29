@@ -16,27 +16,30 @@ vooraf nodig hebt en wat er gebeurt, staat in [`BEDIENING.md`](BEDIENING.md).
 
 ## De onderdelen
 
-**1. De bouwer — `scripts/`, één keer per kwartaal, met de hand.**
+**1. De bouwer — `scripts/`, dagelijks (gepland) of met de hand.**
 `bijwerken.py` (of `BIJWERKEN.bat`) draait vier stappen in een vaste volgorde:
-`genereer_gbfs.py` maakt van de databankreplica (gelezen via de interne repo) de feed in
-`gbfs/`, met elke standplaats vervaagd. Daarna halen `haal_stockfotos.py`,
+`genereer_gbfs.py` maakt van de vloot uit de publieke API van Dégage,
+[`degapp.be/api/v1/public/cars`](https://degapp.be/api/v1/public/cars) (opgehaald via de
+interne repo), de feed in `gbfs/`, met elke standplaats vervaagd. Daarna halen `haal_stockfotos.py`,
 `haal_bereik.py` en `haal_ov.py` de modelfoto's, het rijbereik en het openbaar vervoer op,
 in `map/fotos/`, `map/bereik.json` en `map/ov.json`. Die drie lezen uit de feed, vandaar de
 vaste volgorde. Publiceren gebeurt pas als je "ja" typt.
 
 **2. De feed — `gbfs/`.** Standaard GBFS v3.0 voor partners, plus `degage_vehicles.json`:
-de Dégage-uitbreiding met de details per auto (merk, model, brandstof, toebehoren...). Er
-is **geen live verbinding met de databank**: de feed beschrijft de laatste dump.
+de Dégage-uitbreiding met de details per auto (merk, model, brandstof, toebehoren...). De
+feed is een momentopname: ze beschrijft de vloot op de dag dat ze gebouwd werd.
 
 **3. De kaart — `map/`.** Geen bouwstap: `index.html`, `index.css`, `index.js` en de
 taalbestanden in `map/taal/`, met Leaflet ernaast. Bij het openen haalt ze alles tegelijk
-op: de feed, de drie verrijkingen, en de **live vloot** van
-[`degapp.be/api/v1/car/stands`](https://degapp.be/api/v1/car/stands). Die lijst is de baas
-over welke auto's er zijn en waar ze staan; de feed levert alleen nog de details:
+op: de feed, de drie verrijkingen, en de **live vloot** van dezelfde API,
+[`degapp.be/api/v1/public/cars`](https://degapp.be/api/v1/public/cars). Die lijst is de baas
+over welke auto's er zijn, waar ze staan en wat ze zijn (merk, model, toebehoren,
+gemeente...); de feed levert nog wat die lijst niet kent — de carrosserie en het
+contactadres — en de rechtgezette schrijfwijze:
 
 - staat een auto daar niet in, dan verdwijnt hij van de kaart — ook als hij nog in de feed staat;
-- staat hij er wel in maar niet in de feed, dan komt hij erop als **"Nieuwe auto"**, met
-  alleen wat die lijst weet (naam, brandstof, versnellingsbak);
+- staat hij er wel in maar niet in de feed, dan komt hij erop met wat die lijst weet: alles
+  behalve de carrosserie en het contactadres, die bij de volgende feed volgen;
 - is een auto verhuisd, dan staat hij op zijn nieuwe plek, vervaagd zoals alle andere.
 
 De GBFS-feed voor aggregatoren verandert daar niet door.
@@ -58,7 +61,7 @@ voor GitHub bewaren, vandaar dit tussenstuk:
 het issueformulier op GitHub (`.github/ISSUE_TEMPLATE/`, in drie talen).
 
 ```
-databankreplica ─▶ scripts/ ─▶ gbfs/ + map/{fotos,bereik.json,ov.json} ─▶ GitHub Pages
+degapp.be (API) ─▶ scripts/ ─▶ gbfs/ + map/{fotos,bereik.json,ov.json} ─▶ GitHub Pages
                                         │
 degapp.be (live vloot) ────────────────▶ kaart (map/) ◀── GET /instellingen ──┐
                                         │                                     │
@@ -72,8 +75,9 @@ degapp.be (live vloot) ────────────────▶ kaart
   kopie in `map/index.js`, voor de auto's uit de live vloot. Wijzig je de ene, wijzig dan de andere.
   De feed vervaagt met instellingen uit de interne repo, de kaart met de eigen, publieke
   `LIVE_*`-instellingen in `map/index.js` en `scripts/haal_ov.py`.
-- **`map/ov.json` draagt de datum van de feed** waarvoor het berekend is. Klopt die niet,
-  dan laat de kaart het OV-blok weg — daarom draait `bijwerken.py` alles in één keer.
+- **`map/ov.json` hangt aan het `station_id`**, een hash van het vervaagde punt. De feed
+  wordt elke nacht ververst, het openbaar vervoer alleen met de hand: een plek die blijft,
+  houdt haar OV-gegevens; een nieuwe of verhuisde plek heeft er pas na de volgende OV-run.
 - **Elke storing valt terug op iets dat werkt.** Antwoordt de live vloot niet, dan toont de
   kaart de feed. Is de Worker plat, dan krijgt de melder de link naar GitHub. Antwoordt
   `/instellingen` niet, dan staan alle filters er.
@@ -97,8 +101,8 @@ degapp.be (live vloot) ────────────────▶ kaart
 | `favicon.png`, `favicon-32.png` | het pictogram in het tabblad, op elke pagina van de site (512 px en 32 px) |
 | `BIJWERKEN.bat` | **dubbelklik hierop om alles bij te werken** (Windows) |
 | `scripts/bijwerken.py` | hetzelfde, vanaf de opdrachtregel: roept de vier scripts hieronder in de juiste volgorde aan |
-| `scripts/genereer_gbfs.py` | de bouwer: lijst wagens → feed (het inlezen van de databank gebeurt in de interne repo) |
-| `scripts/voorbeeld_vloot.json` | een verzonnen vloot om de bouwer zonder databank te proberen |
+| `scripts/genereer_gbfs.py` | de bouwer: lijst wagens → feed (het ophalen bij de API gebeurt in de interne repo) |
+| `scripts/voorbeeld_vloot.json` | een verzonnen vloot om de bouwer zonder de interne repo te proberen |
 | `scripts/carrosserie.json` | handmatige lijst: personenwagen of bestelwagen, per model |
 | `scripts/districten.json` | handmatige lijst: contactadres per lokale groep |
 | `scripts/haal_stockfotos.py` | haalt één vrij gelicentieerde modelfoto per merk+model |
@@ -116,7 +120,7 @@ degapp.be (live vloot) ────────────────▶ kaart
 
 > **Een deel van de documentatie is intern en wordt niet publiek gedeeld:** `SCOPE.md`
 > (afbakening, datamodel, privacygrenzen), `FEEDSPEC.md` (de volledige veldspecificatie),
-> `WERKWIJZE.md` (de kwartaalverversing), `OPENSTAAND.md` en de interne controlescripts.
+> `WERKWIJZE.md` (de verversing), `OPENSTAAND.md` en de interne controlescripts.
 > Verwijzingen naar `SCOPE.md` en `FEEDSPEC.md` in de code slaan daarop.
 > Interne notities die niet in deze repo horen, staan in de map
 > `degage-deelautokaart-gbfs-private` naast deze map; "de interne notities" in de code en

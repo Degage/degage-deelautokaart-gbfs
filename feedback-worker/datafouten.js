@@ -3,7 +3,7 @@
    ------------------------------------------------------------------------------------
    De Worker leest elke nacht `degage_vehicles.json` (FEED_URL in wrangler.toml) en legt
    elke auto langs de REGELS hieronder. Daarnaast neemt hij de tabel `datacorrecties` mee:
-   wat de generator (scripts/genereer_gbfs.py) bij de kwartaalrun al rechtzette of liet
+   wat de generator (scripts/genereer_gbfs.py) bij de laatste feedrun al rechtzette of liet
    vallen — een merk in een andere schrijfwijze, een gemeente in hoofdletters, een
    euronorm als "nvt" of "5 of 6". De generator stuurt dat na elke run naar
    POST /api/datacorrecties (ontvangCorrecties() hieronder), met een token. In
@@ -12,8 +12,8 @@
    meteen, met "Nu controleren".
 
    Los daarvan legt de pagina de feed naast de live vloot (VLOOT_URL, vergelijkVloot()):
-   de auto's die er nog niet in de feed staan — nieuwe auto's, waarvan de kaart tot de
-   volgende feed alleen de naam, de brandstof en de versnellingsbak kent — en de auto's
+   de auto's die er nog niet in de feed staan — nieuwe auto's, die de kaart al toont maar
+   tot de volgende feed zonder carrosserie en contactadres — en de auto's
    die niet meer in de vloot staan, waarvan de fouten dus niet voorgaan. Dat wordt niet
    bewaard; het wordt bij elk bezoek opnieuw gemaakt.
 
@@ -24,7 +24,7 @@
    · de beheerder drukt "Opgelost, wissen", nadat hij de bron verbeterd heeft;
    · de fout staat niet meer in de feed — dan is ze verbeterd en gaat de rij vanzelf weg.
 
-   Het eerste vraagt een kleine omweg. De feed wordt maar per kwartaal ververst: wie
+   Het eerste vraagt een kleine omweg. De feed wordt maar één keer per dag ververst: wie
    vandaag de bron verbetert, ziet de oude fout tot de volgende feed in de feed blijven
    staan, en de controle van morgen zou ze gewoon weer vinden. Daarom wordt een "gewiste"
    fout niet weggegooid maar als opgelost onthouden, samen met de datum van de feed op dat
@@ -107,7 +107,7 @@ const REGELS = {
   // tabel datacorrecties. Dit is de zin voor als die (nog) niets over deze auto zegt.
   "norm-ontbreekt": (w) => MOTOR.has(w.brandstof) && !w.euronorm
     ? "Euronorm ontbreekt in de feed bij een auto op " + w.brandstof + ". Wat er in de bron " +
-      "staat, komt met de rechtzettingen van de volgende kwartaalrun. Op de kaart valt de " +
+      "staat, komt met de rechtzettingen van de volgende feedrun. Op de kaart valt de " +
       "auto weg zodra iemand op euronorm filtert."
     : null,
   "norm-bouwjaar": (w) => {
@@ -227,7 +227,7 @@ export function soortVan(regel) {
   return Object.hasOwn(SOORTEN, regel) ? regel : "andere";
 }
 
-/* De correcties van de laatste kwartaalrun, uit de databank. */
+/* De correcties van de laatste feedrun, uit de databank. */
 async function leesCorrecties(env) {
   const { results } = await env.DB.prepare(
     "SELECT naam, veld, soort, bron, feed FROM datacorrecties").all();
@@ -248,7 +248,7 @@ function gelijk(a, b) {
   return verschil === 0;
 }
 
-/* POST /api/datacorrecties — wat de generator na een kwartaalrun stuurt:
+/* POST /api/datacorrecties — wat de generator na een feedrun stuurt:
    { feed: last_updated van de nieuwe feed, correcties: [{ naam, veld, soort, bron, feed? }] }.
    Alleen met `Authorization: Bearer <CORRECTIES_TOKEN>`, een geheim van de Worker; de
    generator leest hetzelfde token uit een bestand in de interne repo. Wie het token
@@ -317,7 +317,7 @@ async function bewaarCorrecties(env, json) {
 /* De feed naast de live vloot, op naam gekoppeld zoals de kaart dat doet (metLiveVloot()
    in map/index.js). Twee lijsten:
    · `nieuw`: in de live vloot, nog niet in de feed. Alleen naam, brandstof en
-     versnellingsbak: de API geeft ook een exacte plek, maar die heeft hier niets te zoeken.
+     versnellingsbak: de API geeft ook een plek, maar die heeft hier niets te zoeken.
    · `nietMeerInVloot`: in de feed, niet meer in de live vloot — uit dienst, of hernoemd.
      De kaart toont die auto niet; zijn fouten in de bron verbeteren is dus geen werk dat
      voorgaat. */
@@ -336,14 +336,14 @@ export async function vergelijkVloot(env) {
   }));
   if (!Array.isArray(api) || !api.length) throw new Error("de vloot is leeg of geen lijst");
   const inFeed = new Set(((feed.data && feed.data.vehicles) || []).map((w) => String(w.naam)));
-  const live = api.map((v) => ({ v, naam: String((v && v.displayName) || "").trim() }))
+  const live = api.map((v) => ({ v, naam: String((v && v.name) || "").trim() }))
     .filter(({ naam }) => naam);
   const inVloot = new Set(live.map(({ naam }) => naam));
   const nieuw = live
     .filter(({ naam }) => !inFeed.has(naam))
     .map(({ v, naam }) => {
-      const info = (v && v.vehicleInformation) || {};
-      return { naam, brandstof: API_BRANDSTOF[info.fuelType] || "", bak: API_BAK[info.type] || "" };
+      const info = (v && v.vehicle) || {};
+      return { naam, brandstof: API_BRANDSTOF[info.fuelType] || "", bak: API_BAK[info.transmission] || "" };
     })
     .sort((a, b) => a.naam.localeCompare(b.naam, "nl"));
   return { nieuw, nietMeerInVloot: new Set([...inFeed].filter((n) => !inVloot.has(n))) };
