@@ -6,6 +6,23 @@
   "licentie": "MIT met naamsvermelding"
  },
  "modellen": {
+  "BYD|SEAL-U|2026": {
+   "km": [
+    360,
+    500
+   ],
+   "versie_bekend": false,
+   "jaar_gebruikt": true,
+   "varianten": [
+    "SEAL 61.4 kWh RWD Comfort",
+    "SEAL U 71.8 kWh Comfort",
+    "SEAL U 87 kWh Design",
+    "SEAL U 87 kWh Design 87kwh design",
+    "Seal 82.5 kWh AWD Excellence",
+    "Seal 82.5 kWh RWD Design"
+   ],
+   "bron": "open-ev-data"
+  },
   "Citroën|Berlingo|2017": {
    "km": [
     100,
@@ -56,19 +73,6 @@
    ],
    "bron": "open-ev-data"
   },
-  "Citroën|eC3|2024": {
-   "km": [
-    260,
-    260
-   ],
-   "versie_bekend": false,
-   "jaar_gebruikt": true,
-   "varianten": [
-    "e-C3",
-    "e-C3 Aircross"
-   ],
-   "bron": "open-ev-data"
-  },
   "Dacia|Spring Extreme Electric 65 - EcoSmart|2025": {
    "km": [
     160,
@@ -78,6 +82,35 @@
    "jaar_gebruikt": false,
    "varianten": [
     "electric"
+   ],
+   "bron": "open-ev-data"
+  },
+  "Dacia|Spring|2024": {
+   "km": [
+    160,
+    160
+   ],
+   "versie_bekend": false,
+   "jaar_gebruikt": true,
+   "varianten": [
+    "Spring Electric",
+    "Spring Electric 45",
+    "Spring Electric 65",
+    "Spring Electric 65 Extreme"
+   ],
+   "bron": "open-ev-data"
+  },
+  "Dacia|Spring|2025": {
+   "km": [
+    160,
+    160
+   ],
+   "versie_bekend": false,
+   "jaar_gebruikt": true,
+   "varianten": [
+    "Spring Electric 45",
+    "Spring Electric 65",
+    "Spring Electric 65 Extreme"
    ],
    "bron": "open-ev-data"
   },
@@ -91,6 +124,21 @@
    "varianten": [
     "Box 31.4 kWh",
     "Box 42.3 kWh"
+   ],
+   "bron": "open-ev-data"
+  },
+  "Hyundai|Kona Kauai|2020": {
+   "km": [
+    250,
+    410
+   ],
+   "versie_bekend": false,
+   "jaar_gebruikt": true,
+   "varianten": [
+    "Kona 39 kWh 11 kW-AC",
+    "Kona 39 kWh 7,2 kW-AC",
+    "Kona 64 kWh 11 kW-AC",
+    "Kona 64 kWh 7,2 kW-AC"
    ],
    "bron": "open-ev-data"
   },
@@ -207,6 +255,15 @@
    ],
    "bron": "open-ev-data"
   },
+  "Opel|Combo|2022": {
+   "km": [
+    205,
+    230
+   ],
+   "versie_bekend": true,
+   "bron": "handmatig",
+   "toelichting": "Combo-e (Life), 50 kWh (46,3 bruikbaar): de enige batterij. EV Database schat 205 km; dezelfde wagen als de e-Berlingo 50 kWh, die uit Open EV Data 230 km krijgt."
+  },
   "Opel|Corsa-e|2020": {
    "km": [
     290,
@@ -218,6 +275,15 @@
     "Corsa-e"
    ],
    "bron": "open-ev-data"
+  },
+  "Opel|e-Frontera 44.2 kWh GS|2025": {
+   "km": [
+    240,
+    240
+   ],
+   "versie_bekend": true,
+   "bron": "handmatig",
+   "toelichting": "Frontera Electric 44 kWh (43,8 bruikbaar), de versie uit de modelnaam. EV Database: 240 km bij gemengd gebruik (WLTP 305 km)."
   },
   "Peugeot E|208|2023": {
    "km": [
@@ -335,6 +401,24 @@
     "5 E-Tech 40kWh 120hp",
     "5 E-Tech 40kWh 95hp",
     "5 E-Tech 52kWh 150hp"
+   ],
+   "bron": "open-ev-data"
+  },
+  "Renault|Zoe|2014": {
+   "km": [
+    130,
+    250
+   ],
+   "versie_bekend": false,
+   "jaar_gebruikt": true,
+   "varianten": [
+    "Zoe Q 210",
+    "Zoe Q210",
+    "Zoe Q90",
+    "Zoe R 240",
+    "Zoe R240",
+    "Zoe R90",
+    "Zoe R90 Entry"
    ],
    "bron": "open-ev-data"
   },
@@ -458,6 +542,21 @@
    "bron": "open-ev-data"
   },
   "Renault|Zoé R110 41kWh (200-250km rijbereik, max 22Kw laden)|2019": {
+   "km": [
+    250,
+    250
+   ],
+   "versie_bekend": true,
+   "jaar_gebruikt": true,
+   "varianten": [
+    "Zoe Q90",
+    "Zoe R110",
+    "Zoe R110 ZE40",
+    "Zoe R90"
+   ],
+   "bron": "open-ev-data"
+  },
+  "Renault|zoë 44kWh|2020": {
    "km": [
     250,
     250
@@ -642,6 +741,18 @@
    ],
    "bron": "open-ev-data"
   },
+  "Toyota|bz4x|2024": {
+   "km": [
+    340,
+    340
+   ],
+   "versie_bekend": false,
+   "jaar_gebruikt": true,
+   "varianten": [
+    "bZ4X AWD"
+   ],
+   "bron": "open-ev-data"
+  },
   "Volkswagen|ID.3 Pro|2020": {
    "km": [
     270,
@@ -687,6 +798,30 @@
    "bron": "open-ev-data"
   },
   "Volkswagen|ID.3|2021": {
+   "km": [
+    270,
+    460
+   ],
+   "versie_bekend": false,
+   "jaar_gebruikt": true,
+   "varianten": [
+    "ID.3 1st",
+    "ID.3 45 kWh",
+    "ID.3 58 kWh",
+    "ID.3 77 kWh",
+    "ID.3 GTX",
+    "ID.3 GTX Performance",
+    "ID.3 Pro",
+    "ID.3 Pro Performance",
+    "ID.3 Pro S",
+    "ID.3 Pro S - 4 Seats",
+    "ID.3 Pro S - 5 Seats",
+    "ID.3 Pure",
+    "ID.3 Pure Performance"
+   ],
+   "bron": "open-ev-data"
+  },
+  "Volkswagen|ID.3|2023": {
    "km": [
     270,
     460
@@ -767,6 +902,23 @@
    ],
    "bron": "open-ev-data"
   },
+  "Volkswagen|ID4|2023": {
+   "km": [
+    290,
+    430
+   ],
+   "versie_bekend": false,
+   "jaar_gebruikt": true,
+   "varianten": [
+    "ID.4 1st",
+    "ID.4 GTX",
+    "ID.4 Pro 4MOTION",
+    "ID.4 Pro Performance",
+    "ID.4 Pure",
+    "ID.4 Pure Performance"
+   ],
+   "bron": "open-ev-data"
+  },
   "Volkswagen|id.4 77 kwh pro 1st 204 AT|2020": {
    "km": [
     400,
@@ -798,6 +950,24 @@
     "EX30 Twin Motor Performance"
    ],
    "bron": "open-ev-data"
+  },
+  "firefly|firefly|2025": {
+   "km": [
+    240,
+    240
+   ],
+   "versie_bekend": true,
+   "bron": "handmatig",
+   "toelichting": "Firefly (merk van NIO), één batterij: 42,1 kWh LFP, 41,2 bruikbaar. EV Database: 240 km bij gemengd gebruik (WLTP 330 km)."
+  },
+  "zoe|Intens|2018": {
+   "km": [
+    140,
+    250
+   ],
+   "versie_bekend": false,
+   "bron": "handmatig",
+   "toelichting": "Renault Zoe Intens van 2018: de batterij staat niet in de bron. Met de Z.E. 40 (41 kWh) haalt ze volgens EV Database 250 km; met de oudere 22 kWh rond 140 km, zoals de andere Zoe's van die jaren in dit bestand."
   }
  }
 }

@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-09-12",
+  "bijgewerkt": "2026-11-27",
   "bron": "Wikimedia Commons",
   "fotos": {
     "Alfa Romeo|Giulia": {
@@ -46,6 +46,28 @@
       "titel": "File:BMW 118d M-Sportpaket (F20) – Frontansicht, 21. April 2014, Düsseldorf.jpg",
       "verhouding": 1.936
     },
+    "BMW|i3 REX": {
+      "auteur": "Mariordo (Mario Roberto Durán Ortiz)",
+      "bestand": "bmw-i3-rex.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:BMW_i3_REx_CRI_06_2022_6715.jpg",
+      "categorieen": [],
+      "gezocht_op": "i3 REX",
+      "licentie": "CC BY-SA 4.0",
+      "titel": "File:BMW i3 REx CRI 06 2022 6715.jpg",
+      "verhouding": 1.5
+    },
+    "BYD|SEAL-U": {
+      "auteur": "Charles from Port Chester, New York",
+      "bestand": "byd-seal-u.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:BYD_Seal_U_DM-i_(2025)_(54534567618).jpg",
+      "categorieen": [
+        "Category:BYD Seal U DM-i"
+      ],
+      "gezocht_op": "SEAL-U",
+      "licentie": "CC BY 2.0",
+      "titel": "File:BYD Seal U DM-i (2025) (54534567618).jpg",
+      "verhouding": 1.5
+    },
     "Citroën|Berlingo": {
       "auteur": "M 93",
       "bestand": "citroen-berlingo.jpg",
@@ -79,19 +101,19 @@
       "verhouding": 1.696
     },
     "Citroën|Berlingo XL": {
-      "auteur": "Alexander Migl",
+      "auteur": "Alexander-93",
       "bestand": "citroen-berlingo-xl.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Citroen_e-Berlingo_Auto_Zuerich_2021_IMG_0097.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:2024_Citro%C3%ABn_Berlingo_III_XL_IMG_0448.jpg",
       "categorieen": [
-        "Category:Citroën at Auto Zürich 2021",
-        "Category:Citroën ë-Berlingo",
-        "Category:Fotoprojekt Auto Zürich Car Show 2021 (supported by Wikimedia Deutschland)",
-        "Category:Silver minivans"
+        "Category:Automobiles in Stuttgart",
+        "Category:Automobiles with license plates of Munich",
+        "Category:Black minivans",
+        "Category:Citroën Berlingo III"
       ],
-      "gezocht_op": "Berlingo",
+      "gezocht_op": "Berlingo XL",
       "licentie": "CC BY-SA 4.0",
-      "titel": "File:Citroen e-Berlingo Auto Zuerich 2021 IMG 0097.jpg",
-      "verhouding": 1.57
+      "titel": "File:2024 Citroën Berlingo III XL IMG 0448.jpg",
+      "verhouding": 1.37
     },
     "Citroën|C1": {
       "auteur": "M 93",
@@ -301,7 +323,7 @@
     "Citroën|E Berlingo": {
       "auteur": "Alexander Migl",
       "bestand": "citroen-e-berlingo.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Citroen_e-Berlingo_Auto_Zuerich_2021_IMG_0097.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Citroen_e-Berlingo_Auto_Zuerich_2021_IMG_0095.jpg",
       "categorieen": [
         "Category:Citroën at Auto Zürich 2021",
         "Category:Citroën ë-Berlingo",
@@ -310,8 +332,8 @@
       ],
       "gezocht_op": "E Berlingo",
       "licentie": "CC BY-SA 4.0",
-      "titel": "File:Citroen e-Berlingo Auto Zuerich 2021 IMG 0097.jpg",
-      "verhouding": 1.57
+      "titel": "File:Citroen e-Berlingo Auto Zuerich 2021 IMG 0095.jpg",
+      "verhouding": 1.333
     },
     "Citroën|Jumpy": {
       "auteur": "Cutlass",
@@ -385,7 +407,7 @@
     "Citroën|e-Berlingo": {
       "auteur": "Alexander Migl",
       "bestand": "citroen-e-berlingo.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Citroen_e-Berlingo_Auto_Zuerich_2021_IMG_0097.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Citroen_e-Berlingo_Auto_Zuerich_2021_IMG_0095.jpg",
       "categorieen": [
         "Category:Citroën at Auto Zürich 2021",
         "Category:Citroën ë-Berlingo",
@@ -394,8 +416,8 @@
       ],
       "gezocht_op": "e-Berlingo",
       "licentie": "CC BY-SA 4.0",
-      "titel": "File:Citroen e-Berlingo Auto Zuerich 2021 IMG 0097.jpg",
-      "verhouding": 1.57
+      "titel": "File:Citroen e-Berlingo Auto Zuerich 2021 IMG 0095.jpg",
+      "verhouding": 1.333
     },
     "Dacia|DUSTER": {
       "auteur": "M 93",
@@ -534,6 +556,25 @@
       "titel": "File:Dacia Sandero TCe 90 eco² Lauréate (II) – Frontansicht, 21. April 2013, Münster.jpg",
       "verhouding": 1.696
     },
+    "Dacia|Spring": {
+      "auteur": "Alexander Migl",
+      "bestand": "dacia-spring.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Dacia_Spring_IAA_2021_1X7A0215.jpg",
+      "categorieen": [
+        "Category:Automobiles at IAA Mobility 2021",
+        "Category:Automobiles with license plates of Munich",
+        "Category:Dacia Spring I",
+        "Category:Dacia at IAA 2021",
+        "Category:Fotoprojekt IAA 2021 (supported by Wikimedia Deutschland)",
+        "Category:IAA Summit 2021",
+        "Category:License plates of Bavaria with E suffix",
+        "Category:Silver Dacia SUVs"
+      ],
+      "gezocht_op": "Spring",
+      "licentie": "CC BY-SA 4.0",
+      "titel": "File:Dacia Spring IAA 2021 1X7A0215.jpg",
+      "verhouding": 1.658
+    },
     "Dacia|Spring Extreme Electric 65 - EcoSmart": {
       "auteur": "Alexander Migl",
       "bestand": "dacia-spring-extreme-electric-65-ecosmart.jpg",
@@ -632,6 +673,21 @@
       "licentie": "CC BY-SA 3.0 de",
       "titel": "File:Fiat 500L 1.4 16V Easy – Frontansicht, 17. November 2012, Heiligenhaus.jpg",
       "verhouding": 1.727
+    },
+    "Fiat|500X": {
+      "auteur": "Pava, Milano",
+      "bestand": "fiat-500x.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:%22_15_-_ITALY_-_Fiat_500X_front_views_red_cars.jpg",
+      "categorieen": [
+        "Category:Automobiles facing right",
+        "Category:Fiat 500X",
+        "Category:Front views of Fiat automobiles",
+        "Category:Red Fiat SUVs"
+      ],
+      "gezocht_op": "500X",
+      "licentie": "CC BY-SA 3.0 it",
+      "titel": "File:\" 15 - ITALY - Fiat 500X front views red cars.jpg",
+      "verhouding": 1.782
     },
     "Fiat|DOBLO EASY 1.4TJET CNG 120PK": {
       "auteur": "Vauxford",
@@ -733,21 +789,6 @@
       "titel": "File:Fiat Tipo 1.4 T-Jet Lounge (II) – Frontansicht, 24. Juni 2017, Düsseldorf.jpg",
       "verhouding": 1.889
     },
-    "Fiat|Tipo (break)": {
-      "auteur": "Raf24~commonswiki",
-      "bestand": "fiat-tipo-break.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Fiat_Tipo,_WAW,_front.jpg",
-      "categorieen": [
-        "Category:Automobiles in Warsaw",
-        "Category:Fiat Tipo Station Wagon",
-        "Category:Fiat automobiles in Poland",
-        "Category:Self-published work"
-      ],
-      "gezocht_op": "Fiat Tipo (type 356)",
-      "licentie": "CC BY-SA 4.0",
-      "titel": "File:Fiat Tipo, WAW, front.jpg",
-      "verhouding": 1.778
-    },
     "Fiat|doblo": {
       "auteur": "Vauxford",
       "bestand": "fiat-doblo.jpg",
@@ -789,16 +830,14 @@
       "verhouding": 1.661
     },
     "Ford|C max": {
-      "auteur": "Alexander Migl",
+      "auteur": "Retired electrician",
       "bestand": "ford-c-max.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Ford_C-Max_Energi_P4220631.jpg",
-      "categorieen": [
-        "Category:Ford C-Max Energi"
-      ],
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Moscow,_Ford_C-Max_(1st_gen)_red_Sept_2025_01.jpg",
+      "categorieen": [],
       "gezocht_op": "C max",
-      "licentie": "CC BY-SA 4.0",
-      "titel": "File:Ford C-Max Energi P4220631.jpg",
-      "verhouding": 1.336
+      "licentie": "CC0",
+      "titel": "File:Moscow, Ford C-Max (1st gen) red Sept 2025 01.jpg",
+      "verhouding": 1.517
     },
     "Ford|C-Max 1.6 Duratec 5-deur": {
       "auteur": "Vauxford",
@@ -815,16 +854,14 @@
       "verhouding": 1.744
     },
     "Ford|C-max": {
-      "auteur": "Alexander Migl",
+      "auteur": "Retired electrician",
       "bestand": "ford-c-max.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Ford_C-Max_Energi_P4220631.jpg",
-      "categorieen": [
-        "Category:Ford C-Max Energi"
-      ],
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Moscow,_Ford_C-Max_(1st_gen)_red_Sept_2025_01.jpg",
+      "categorieen": [],
       "gezocht_op": "C-max",
-      "licentie": "CC BY-SA 4.0",
-      "titel": "File:Ford C-Max Energi P4220631.jpg",
-      "verhouding": 1.336
+      "licentie": "CC0",
+      "titel": "File:Moscow, Ford C-Max (1st gen) red Sept 2025 01.jpg",
+      "verhouding": 1.517
     },
     "Ford|Fiesta": {
       "auteur": "Vauxford",
@@ -872,6 +909,21 @@
       "licentie": "CC0",
       "titel": "File:Ford Focus Mk III rear Poznan 2011.jpg",
       "verhouding": 1.347
+    },
+    "Ford|Focus MK3": {
+      "auteur": "KGC626",
+      "bestand": "ford-focus-mk3.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Ford_Focus_Mk3_Facelift_F.jpg",
+      "categorieen": [
+        "Category:Auto Expo Kragujevac 2016",
+        "Category:Brown Ford hatchbacks",
+        "Category:Ford Focus Mk III (Facelift)",
+        "Category:Ford automobiles in Serbia"
+      ],
+      "gezocht_op": "Focus MK3",
+      "licentie": "CC BY-SA 4.0",
+      "titel": "File:Ford Focus Mk3 Facelift F.jpg",
+      "verhouding": 1.778
     },
     "Ford|Galaxy": {
       "auteur": "DieselFordMondeo",
@@ -1051,22 +1103,6 @@
       "titel": "File:Hyundai Bayon Auto Zuerich 2021 IMG 0364.jpg",
       "verhouding": 1.585
     },
-    "Hyundai|H-1": {
-      "auteur": "Retired electrician",
-      "bestand": "hyundai-h-1.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Moscow,_Hyundai_H-1,_July_2026_01.jpg",
-      "categorieen": [
-        "Category:Automobiles in Moscow photographed in 2026",
-        "Category:Black Hyundai minivans",
-        "Category:Hyundai H-1 (TQ)",
-        "Category:Hyundai automobiles in Moscow",
-        "Category:Paveletskaya Square"
-      ],
-      "gezocht_op": "H-1",
-      "licentie": "CC0",
-      "titel": "File:Moscow, Hyundai H-1, July 2026 01.jpg",
-      "verhouding": 1.511
-    },
     "Hyundai|I 120": {
       "auteur": "Vauxford",
       "bestand": "hyundai-i-120.jpg",
@@ -1096,6 +1132,16 @@
       "licentie": "CC BY-SA 3.0 de",
       "titel": "File:Hyundai i10 1.2 Style (II) – Frontansicht, 26. Dezember 2013, Düsseldorf.jpg",
       "verhouding": 1.691
+    },
+    "Hyundai|I20 go!": {
+      "auteur": "Calreyn88",
+      "bestand": "hyundai-i20-go.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_i20_N_T-GDi_1.jpg",
+      "categorieen": [],
+      "gezocht_op": "I20",
+      "licentie": "CC BY-SA 4.0",
+      "titel": "File:2022 Hyundai i20 N T-GDi 1.jpg",
+      "verhouding": 1.43
     },
     "Hyundai|Kona": {
       "auteur": "© M 93",
@@ -1260,17 +1306,16 @@
       "verhouding": 1.829
     },
     "Kia|Cee’D": {
-      "auteur": "Johan.V. (Johan Viirok)",
+      "auteur": "Nacho from Oviedo, España",
       "bestand": "kia-cee-d.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Kia_cee%27d_xR.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:KIA_Cee%60d_(6354578595).jpg",
       "categorieen": [
-        "Category:Kia cee'd (ED, 2006)",
-        "Category:Yellow Kia hatchbacks"
+        "Category:Grey Kia hatchbacks"
       ],
       "gezocht_op": "Cee’D",
       "licentie": "CC BY 2.0",
-      "titel": "File:Kia cee'd xR.jpg",
-      "verhouding": 1.515
+      "titel": "File:KIA Cee`d (6354578595).jpg",
+      "verhouding": 1.333
     },
     "Kia|Rio": {
       "auteur": "M 93",
@@ -1341,6 +1386,21 @@
       "licentie": "CC BY-SA 4.0",
       "titel": "File:Kia Niro EV (2021) IMG 5313.jpg",
       "verhouding": 1.585
+    },
+    "Lancia|Ypsilon": {
+      "auteur": "先従隗始",
+      "bestand": "lancia-ypsilon.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Lancia_Ypsilon_TwinAir_(23110311342).jpg",
+      "categorieen": [
+        "Category:15th Hida Takayama Old Car Gathering",
+        "Category:Lancia Ypsilon (2011)",
+        "Category:Lancia automobiles in Japan",
+        "Category:Red Lancia hatchbacks"
+      ],
+      "gezocht_op": "Ypsilon",
+      "licentie": "CC0",
+      "titel": "File:Lancia Ypsilon TwinAir (23110311342).jpg",
+      "verhouding": 1.5
     },
     "MG|MG MG RX6 PLUGIN Hybride": {
       "auteur": "Rutger van der Maar",
@@ -1480,6 +1540,16 @@
       "titel": "File:2017 Mercedes-Benz Vito 111 CDi 1.6.jpg",
       "verhouding": 1.807
     },
+    "Mini|Mini 1.6i Cooper": {
+      "auteur": "Dietmar Rabich",
+      "bestand": "mini-mini-1-6i-cooper.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_BMW_Mini_--_2016_--_5065-71.jpg",
+      "categorieen": [],
+      "gezocht_op": "Mini",
+      "licentie": "CC BY-SA 4.0",
+      "titel": "File:Dülmen, Kirchspiel, BMW Mini -- 2016 -- 5065-71.jpg",
+      "verhouding": 1.5
+    },
     "Mitsubishi|Colt": {
       "auteur": "M 93",
       "bestand": "mitsubishi-colt.jpg",
@@ -1540,6 +1610,18 @@
       "licentie": "CC BY-SA 3.0 de",
       "titel": "File:Nissan Micra (K13, Facelift) – Frontansicht, 5. Juli 2014, Düsseldorf.jpg",
       "verhouding": 1.547
+    },
+    "Nissan|Micra Acetaat": {
+      "auteur": "James Harland from Maidstone, Kent, United Kingdom",
+      "bestand": "nissan-micra-acetaat.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:My_Car_Nissan_Micra_(1).jpg",
+      "categorieen": [
+        "Category:Nissan Micra (K11)"
+      ],
+      "gezocht_op": "Micra",
+      "licentie": "CC BY 2.0",
+      "titel": "File:My Car Nissan Micra (1).jpg",
+      "verhouding": 1.333
     },
     "Nissan|NV200": {
       "auteur": "Kārlis Dambrāns from Latvia",
@@ -1720,6 +1802,21 @@
       "titel": "File:2023 Opel Corsa-e IAA 2023 1X7A0385.jpg",
       "verhouding": 1.748
     },
+    "Opel|Crossland": {
+      "auteur": "Matti Blume",
+      "bestand": "opel-crossland.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Opel_Crossland_X,_IAA_2017,_Frankfurt_(1Y7A3376).jpg",
+      "categorieen": [
+        "Category:Automobiles at IAA 2017",
+        "Category:Fotoprojekt IAA 2017 (supported by Wikimedia Deutschland)",
+        "Category:Opel Crossland X",
+        "Category:Opel at IAA 2017"
+      ],
+      "gezocht_op": "Crossland",
+      "licentie": "CC BY-SA 4.0",
+      "titel": "File:Opel Crossland X, IAA 2017, Frankfurt (1Y7A3376).jpg",
+      "verhouding": 1.5
+    },
     "Opel|Crossland X": {
       "auteur": "Matti Blume",
       "bestand": "opel-crossland-x.jpg",
@@ -1813,6 +1910,16 @@
       "titel": "File:Opel Mokka 1.4 Turbo ecoFLEX Innovation – Frontansicht, 20. Oktober 2012, Heiligenhaus.jpg",
       "verhouding": 1.741
     },
+    "Opel|VIVARO 2900 COMBI MWB": {
+      "auteur": "Globetrotter19",
+      "bestand": "opel-vivaro-2900-combi-mwb.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Budapest_Airport_Ar%C3%A9na_Parkplatz,_PLER-Budapest_Opel_Vivaro,_2025_Mikl%C3%B3stelep.jpg",
+      "categorieen": [],
+      "gezocht_op": "VIVARO",
+      "licentie": "CC BY-SA 4.0",
+      "titel": "File:Budapest Airport Aréna Parkplatz, PLER-Budapest Opel Vivaro, 2025 Miklóstelep.jpg",
+      "verhouding": 1.333
+    },
     "Opel|Vivaro": {
       "auteur": "Alexander Migl",
       "bestand": "opel-vivaro.jpg",
@@ -1879,19 +1986,24 @@
       "titel": "File:Opel Zafira Tourer 1.4 Turbo ecoFLEX Edition (C) – Frontansicht, 15. September 2012, Düsseldorf.jpg",
       "verhouding": 1.98
     },
+    "Opel|e-Frontera 44.2 kWh GS": {
+      "auteur": "Alexander-93",
+      "bestand": "opel-e-frontera-44-2-kwh-gs.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Opel_Rocks-e_1X7A7069.jpg",
+      "categorieen": [],
+      "gezocht_op": "e",
+      "licentie": "CC BY-SA 4.0",
+      "titel": "File:Opel Rocks-e 1X7A7069.jpg",
+      "verhouding": 1.356
+    },
     "Peugeot E|208": {
       "auteur": "Alexander-93",
       "bestand": "peugeot-e-208.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Peugeot_e-208_facelift_Auto_Zuerich_2023_1X7A1209.jpg",
-      "categorieen": [
-        "Category:Fotoprojekt Auto Zürich Car Show 2023 (supported by Wikimedia Deutschland)",
-        "Category:Peugeot at Auto Zürich 2023",
-        "Category:Peugeot e-208 facelift",
-        "Category:Yellow Peugeot hatchbacks"
-      ],
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Peugeot_e-208_facelift_Auto_Zuerich_2023_1X7A1204.jpg",
+      "categorieen": [],
       "gezocht_op": "208",
       "licentie": "CC BY-SA 4.0",
-      "titel": "File:Peugeot e-208 facelift Auto Zuerich 2023 1X7A1209.jpg",
+      "titel": "File:Peugeot e-208 facelift Auto Zuerich 2023 1X7A1204.jpg",
       "verhouding": 1.499
     },
     "Peugeot|108": {
@@ -1975,6 +2087,20 @@
       "titel": "File:Peugeot 208 95 VTi Allure – Frontansicht, 1. Mai 2012, Ratingen.jpg",
       "verhouding": 1.645
     },
+    "Peugeot|208 1.2 Style": {
+      "auteur": "MoCars",
+      "bestand": "peugeot-208-1-2-style.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:2021_Peugeot_208_1.2_PureTech_100_Allure_(Front).jpg",
+      "categorieen": [
+        "Category:2021 Peugeot automobiles",
+        "Category:Peugeot 208 B",
+        "Category:Yellow Peugeot hatchbacks"
+      ],
+      "gezocht_op": "208 1.2",
+      "licentie": "CC0",
+      "titel": "File:2021 Peugeot 208 1.2 PureTech 100 Allure (Front).jpg",
+      "verhouding": 1.778
+    },
     "Peugeot|208 TDi": {
       "auteur": "M 93",
       "bestand": "peugeot-208-tdi.jpg",
@@ -2020,6 +2146,16 @@
       "titel": "File:2017 Peugeot 308 facelift Front.jpg",
       "verhouding": 1.632
     },
+    "Peugeot|308 SW": {
+      "auteur": "Alexander Migl",
+      "bestand": "peugeot-308-sw.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Peugeot_308_C_SW_Hybrid_Auto_Zuerich_2021_IMG_0452.jpg",
+      "categorieen": [],
+      "gezocht_op": "308 SW",
+      "licentie": "CC BY-SA 4.0",
+      "titel": "File:Peugeot 308 C SW Hybrid Auto Zuerich 2021 IMG 0452.jpg",
+      "verhouding": 1.923
+    },
     "Peugeot|308sw 1.5 hdi allure": {
       "auteur": "Ethan Llamas",
       "bestand": "peugeot-308sw-1-5-hdi-allure.jpg",
@@ -2051,22 +2187,6 @@
       "titel": "File:Peugeot 5008 PureTech 130 EAT6 Allure GT-Line (II) – Frontansicht, 24. Dezember 2017, Düsseldorf.jpg",
       "verhouding": 1.949
     },
-    "Peugeot|508": {
-      "auteur": "M 93",
-      "bestand": "peugeot-508.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Peugeot_508_SW_HDi_FAP_160_Allure_%E2%80%93_Frontansicht,_28._April_2012,_D%C3%BCsseldorf.jpg",
-      "categorieen": [
-        "Category:Black Peugeot station wagons",
-        "Category:Information field template with formatting",
-        "Category:Peugeot 508 A SW",
-        "Category:Self-published work",
-        "Category:Taken with Nikon Coolpix P7000"
-      ],
-      "gezocht_op": "Peugeot 508 A",
-      "licentie": "CC BY-SA 3.0 de",
-      "titel": "File:Peugeot 508 SW HDi FAP 160 Allure – Frontansicht, 28. April 2012, Düsseldorf.jpg",
-      "verhouding": 1.858
-    },
     "Peugeot|Bipper": {
       "auteur": "Nacho from Oviedo, España",
       "bestand": "peugeot-bipper.jpg",
@@ -2082,16 +2202,11 @@
     "Peugeot|E-208": {
       "auteur": "Alexander-93",
       "bestand": "peugeot-e-208.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Peugeot_e-208_facelift_Auto_Zuerich_2023_1X7A1209.jpg",
-      "categorieen": [
-        "Category:Fotoprojekt Auto Zürich Car Show 2023 (supported by Wikimedia Deutschland)",
-        "Category:Peugeot at Auto Zürich 2023",
-        "Category:Peugeot e-208 facelift",
-        "Category:Yellow Peugeot hatchbacks"
-      ],
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Peugeot_e-208_facelift_Auto_Zuerich_2023_1X7A1204.jpg",
+      "categorieen": [],
       "gezocht_op": "E-208",
       "licentie": "CC BY-SA 4.0",
-      "titel": "File:Peugeot e-208 facelift Auto Zuerich 2023 1X7A1209.jpg",
+      "titel": "File:Peugeot e-208 facelift Auto Zuerich 2023 1X7A1204.jpg",
       "verhouding": 1.499
     },
     "Peugeot|E208": {
@@ -2111,7 +2226,7 @@
     "Peugeot|Expert": {
       "auteur": "Retired electrician",
       "bestand": "peugeot-expert.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Moscow_car_show_2026-07-31_Peugeot_Expert_04.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Moscow_car_show_2026-07-31_Peugeot_Expert_03.jpg",
       "categorieen": [
         "Category:Peugeot Expert III",
         "Category:Peugeot automobiles in Moscow",
@@ -2119,7 +2234,7 @@
       ],
       "gezocht_op": "Expert",
       "licentie": "CC0",
-      "titel": "File:Moscow car show 2026-07-31 Peugeot Expert 04.jpg",
+      "titel": "File:Moscow car show 2026-07-31 Peugeot Expert 03.jpg",
       "verhouding": 1.499
     },
     "Peugeot|Expert L2H1": {
@@ -2317,22 +2432,20 @@
       "titel": "File:Guérande - 44350 - 2021.06.16 - Titi Floris - Renault Clio IV © Anthony Levrot.jpg",
       "verhouding": 1.333
     },
-    "Renault|Grand Scénic": {
-      "auteur": "Vauxford",
+    "Renault|Grand Scenic": {
+      "auteur": "Retired electrician",
       "bestand": "renault-grand-scenic.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:2017_Renault_Grand_Scenic_SIG_NAV_DCi_1.5_Front.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Moscow,_Renault_Grand_Sc%C3%A9nic_IV,_Apr_2026_01.jpg",
       "categorieen": [
-        "Category:2017 Renault automobiles",
-        "Category:Diesel-powered Renault automobiles",
-        "Category:Photographs by Vauxford — 2017",
+        "Category:Automobiles in Moscow photographed in 2026",
         "Category:Renault Grand Scénic IV",
-        "Category:Renault automobiles in the United Kingdom",
-        "Category:Self-published work"
+        "Category:Renault automobiles in Moscow",
+        "Category:Sadovnicheskaya Street"
       ],
-      "gezocht_op": "Renault Grand Scénic IV",
-      "licentie": "CC BY-SA 4.0",
-      "titel": "File:2017 Renault Grand Scenic SIG NAV DCi 1.5 Front.jpg",
-      "verhouding": 1.952
+      "gezocht_op": "Grand Scenic",
+      "licentie": "CC0",
+      "titel": "File:Moscow, Renault Grand Scénic IV, Apr 2026 01.jpg",
+      "verhouding": 1.409
     },
     "Renault|Kangoo": {
       "auteur": "M 93",
@@ -2352,21 +2465,6 @@
     "Renault|Kangoo 1.2 TCe Limited": {
       "auteur": "M 93",
       "bestand": "renault-kangoo-1-2-tce-limited.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Renault_Kangoo_Paris_105_(II,_Facelift)_%E2%80%93_Frontansicht,_10._August_2013,_Ratingen.jpg",
-      "categorieen": [
-        "Category:Information field template with formatting",
-        "Category:Renault Kangoo II",
-        "Category:Self-published work",
-        "Category:Taken with Nikon Coolpix P7000"
-      ],
-      "gezocht_op": "Renault Kangoo II",
-      "licentie": "CC BY-SA 3.0 de",
-      "titel": "File:Renault Kangoo Paris 105 (II, Facelift) – Frontansicht, 10. August 2013, Ratingen.jpg",
-      "verhouding": 1.681
-    },
-    "Renault|Kangoo TCe 115": {
-      "auteur": "M 93",
-      "bestand": "renault-kangoo-tce-115.jpg",
       "bronpagina": "https://commons.wikimedia.org/wiki/File:Renault_Kangoo_Paris_105_(II,_Facelift)_%E2%80%93_Frontansicht,_10._August_2013,_Ratingen.jpg",
       "categorieen": [
         "Category:Information field template with formatting",
@@ -2414,38 +2512,12 @@
     "Renault|Megane": {
       "auteur": "Retired electrician",
       "bestand": "renault-megane.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Renault_M%C3%A9gane_RS_(Moscow,_2024)_01_(DXO).jpg",
-      "categorieen": [
-        "Category:July 2024 in Moscow",
-        "Category:Renault Mégane III RS",
-        "Category:Renault automobiles in Moscow",
-        "Category:Yellow Renault hatchbacks",
-        "Category:Yellow automobiles in Russia"
-      ],
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Renault_M%C3%A9gane_RS_(Moscow,_2024)_03_(DXO).jpg",
+      "categorieen": [],
       "gezocht_op": "Megane",
       "licentie": "CC0",
-      "titel": "File:Renault Mégane RS (Moscow, 2024) 01 (DXO).jpg",
-      "verhouding": 1.499
-    },
-    "Renault|Megane Grandtour": {
-      "auteur": "MichGe",
-      "bestand": "renault-megane-grandtour.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Renault_M%C3%A9gane_III_Grandtour_front_-_GMS_2009.jpg",
-      "categorieen": [
-        "Category:2009 Renault automobiles",
-        "Category:Beige station wagons",
-        "Category:CC-BY-SA-4.0,3.0,2.5,2.0,1.0",
-        "Category:GFDL",
-        "Category:License migration redundant",
-        "Category:Renault Mégane III Wagon",
-        "Category:Self-published work",
-        "Category:TTM GMS MTG Gdańsk 2009",
-        "Category:Taken with Kodak EasyShare V1273"
-      ],
-      "gezocht_op": "Renault Mégane III Wagon",
-      "licentie": "CC BY-SA 4.0",
-      "titel": "File:Renault Mégane III Grandtour front - GMS 2009.jpg",
-      "verhouding": 1.333
+      "titel": "File:Renault Mégane RS (Moscow, 2024) 03 (DXO).jpg",
+      "verhouding": 1.5
     },
     "Renault|Megane Scenic": {
       "auteur": "M 93",
@@ -2476,18 +2548,14 @@
       "verhouding": 1.778
     },
     "Renault|Mégane E-tech": {
-      "auteur": "Harvey Bold",
+      "auteur": "Alexander Migl",
       "bestand": "renault-megane-e-tech.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:2022_Renault_Megane_E-Tech_Launch_Edition_-_60kWh_(220PS)_Electric_-_Shadow_Grey_-_05-2024,_Front.jpg",
-      "categorieen": [
-        "Category:Renault Mégane E-Tech",
-        "Category:Renault Mégane E-Tech with Enos rims",
-        "Category:Self-published work"
-      ],
-      "gezocht_op": "Renault Mégane E-Tech",
-      "licentie": "CC BY 4.0",
-      "titel": "File:2022 Renault Megane E-Tech Launch Edition - 60kWh (220PS) Electric - Shadow Grey - 05-2024, Front.jpg",
-      "verhouding": 1.77
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Renault_Megane_E-Tech_IAA_2021_1X7A0083.jpg",
+      "categorieen": [],
+      "gezocht_op": "Mégane E-tech",
+      "licentie": "CC BY-SA 4.0",
+      "titel": "File:Renault Megane E-Tech IAA 2021 1X7A0083.jpg",
+      "verhouding": 1.872
     },
     "Renault|R5": {
       "auteur": "Alexander Migl",
@@ -2592,6 +2660,30 @@
       "titel": "File:2018 Renault ZOE.jpg",
       "verhouding": 1.701
     },
+    "Renault|zoë 44kWh": {
+      "auteur": "Vauxford",
+      "bestand": "renault-zoe-44kwh.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:2018_Renault_ZOE.jpg",
+      "categorieen": [
+        "Category:2018 Renault automobiles",
+        "Category:Renault Zoe (2012)",
+        "Category:Renault automobiles in the United Kingdom"
+      ],
+      "gezocht_op": "zoë",
+      "licentie": "CC BY-SA 4.0",
+      "titel": "File:2018 Renault ZOE.jpg",
+      "verhouding": 1.701
+    },
+    "Seat|Alhambra": {
+      "auteur": "Interesting.cars.insta",
+      "bestand": "seat-alhambra.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:1996%E2%80%932000_Seat_Alhambra_01_Front.jpg",
+      "categorieen": [],
+      "gezocht_op": "Alhambra",
+      "licentie": "CC BY 4.0",
+      "titel": "File:1996–2000 Seat Alhambra 01 Front.jpg",
+      "verhouding": 1.381
+    },
     "Seat|Arona": {
       "auteur": "Alexander Migl",
       "bestand": "seat-arona.jpg",
@@ -2664,20 +2756,6 @@
       "licentie": "CC BY-SA 4.0",
       "titel": "File:Home Instead Seat Mii electric car at Tidworth Road carpark public charging point (20220521 175243 431c).jpg",
       "verhouding": 1.333
-    },
-    "Seat|alhambra": {
-      "auteur": "Vauxford",
-      "bestand": "seat-alhambra.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:2012_SEAT_Alhambra_SE_Ecomotive_CR_2.0_Front.jpg",
-      "categorieen": [
-        "Category:Photographs by Vauxford — 2012",
-        "Category:SEAT Alhambra Mk2",
-        "Category:Self-published work"
-      ],
-      "gezocht_op": "SEAT Alhambra Mk2",
-      "licentie": "CC BY-SA 4.0",
-      "titel": "File:2012 SEAT Alhambra SE Ecomotive CR 2.0 Front.jpg",
-      "verhouding": 1.84
     },
     "Skoda|Enyaq": {
       "auteur": "Alexander-93",
@@ -2770,22 +2848,20 @@
       "verhouding": 1.5
     },
     "Skoda|Octavia": {
-      "auteur": "Navigator84",
+      "auteur": "Charlie from United Kingdom",
       "bestand": "skoda-octavia.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Skoda_Octavia_III_01_2013-06-15.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:1998_Skoda_Octavia_GLX_1.9_TDi_(15622468551).jpg",
       "categorieen": [
-        "Category:2013 in road transport",
-        "Category:Advertisements on automobiles",
-        "Category:Self-published work",
-        "Category:Vehicles in Montélimar",
-        "Category:Škoda Octavia III",
-        "Category:Škoda advertisements",
-        "Category:Škoda automobiles in France"
+        "Category:Automobiles in the United Kingdom photographed in 2014",
+        "Category:Automobiles photographed in 2014",
+        "Category:Silver automobiles in the United Kingdom",
+        "Category:Škoda Octavia I",
+        "Category:Škoda automobiles in the United Kingdom"
       ],
-      "gezocht_op": "Škoda Octavia III",
-      "licentie": "CC BY-SA 3.0",
-      "titel": "File:Skoda Octavia III 01 2013-06-15.jpg",
-      "verhouding": 1.639
+      "gezocht_op": "Octavia",
+      "licentie": "CC BY 2.0",
+      "titel": "File:1998 Skoda Octavia GLX 1.9 TDi (15622468551).jpg",
+      "verhouding": 1.5
     },
     "Skoda|Octavia Break": {
       "auteur": "M 93",
@@ -2875,52 +2951,18 @@
       "titel": "File:Skoda Scala (48264787592).jpg",
       "verhouding": 1.738
     },
-    "Skoda|Superb": {
-      "auteur": "M 93",
-      "bestand": "skoda-superb.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Skoda_Superb_II_20090329_front.jpg",
-      "categorieen": [
-        "Category:PD-self",
-        "Category:Self-published work",
-        "Category:Taken with Casio Exilim EX-Z1080",
-        "Category:Škoda Superb II"
-      ],
-      "gezocht_op": "Škoda Superb II",
-      "licentie": "Public domain",
-      "titel": "File:Skoda Superb II 20090329 front.jpg",
-      "verhouding": 1.492
-    },
     "Skoda|Superb Combi 1.4TSI Style - 150kw": {
-      "auteur": "Peter Broster",
+      "auteur": "Vauxford",
       "bestand": "skoda-superb-combi-1-4tsi-style-150kw.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Skoda_Superb_2.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:2009_Skoda_Superb_Elegance_CRTDi_Automatic_2.0_Front.jpg",
       "categorieen": [
-        "Category:2021 Tour of Britain",
-        "Category:Škoda Superb III"
+        "Category:Hofmeister-Kink at BMW-cars",
+        "Category:Škoda Superb II"
       ],
       "gezocht_op": "Superb",
       "licentie": "CC BY-SA 4.0",
-      "titel": "File:Skoda Superb 2.jpg",
-      "verhouding": 1.502
-    },
-    "Suzuki|Alto": {
-      "auteur": "Mr.choppers",
-      "bestand": "suzuki-alto.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:2013_Suzuki_Alto_VP_5-dr_in_Superior_White_(HA25V),_front_right2.jpg",
-      "categorieen": [
-        "Category:2013 Suzuki automobiles",
-        "Category:Files with coordinates missing SDC location of creation",
-        "Category:GFDL",
-        "Category:License migration redundant",
-        "Category:Own work - files by User:Mr.choppers 2024",
-        "Category:Self-published work",
-        "Category:Suzuki Alto Van (7th generation)",
-        "Category:White Suzuki vans"
-      ],
-      "gezocht_op": "Suzuki Alto (7th generation)",
-      "licentie": "CC BY-SA 3.0",
-      "titel": "File:2013 Suzuki Alto VP 5-dr in Superior White (HA25V), front right2.jpg",
-      "verhouding": 1.494
+      "titel": "File:2009 Skoda Superb Elegance CRTDi Automatic 2.0 Front.jpg",
+      "verhouding": 1.999
     },
     "Suzuki|Ignis": {
       "auteur": "Globetrotter19",
@@ -2960,19 +3002,16 @@
       "verhouding": 1.555
     },
     "Tesla|Model 3": {
-      "auteur": "Alexander-93",
+      "auteur": "JustAnotherCarDesigner",
       "bestand": "tesla-model-3.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_Auto_Zuerich_2023_1X7A1313.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_facelift_002.jpg",
       "categorieen": [
-        "Category:Fotoprojekt Auto Zürich Car Show 2023 (supported by Wikimedia Deutschland)",
-        "Category:Tesla Model 3 (2023–)",
-        "Category:Tesla at Auto Zürich 2023",
-        "Category:White Tesla sedans"
+        "Category:Tesla Model 3 (2023–)"
       ],
       "gezocht_op": "Model 3",
-      "licentie": "CC BY-SA 4.0",
-      "titel": "File:Tesla Model 3 (2023) Auto Zuerich 2023 1X7A1313.jpg",
-      "verhouding": 1.69
+      "licentie": "CC0",
+      "titel": "File:Tesla Model 3 facelift 002.jpg",
+      "verhouding": 1.333
     },
     "Tesla|Model 3 SR+": {
       "auteur": "Kevauto",
@@ -3251,6 +3290,20 @@
       "titel": "File:Toyota YARIS 1.0 G (5BA-KSP210-AHXGK) front.jpg",
       "verhouding": 1.333
     },
+    "Toyota|bz4x": {
+      "auteur": "JustAnotherCarDesigner",
+      "bestand": "toyota-bz4x.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Toyota_bZ4X_001.jpg",
+      "categorieen": [
+        "Category:Silver Toyota SUVs",
+        "Category:Toyota at the Auto Shanghai 2021",
+        "Category:Toyota bZ4X Concept"
+      ],
+      "gezocht_op": "bz4x",
+      "licentie": "CC BY-SA 4.0",
+      "titel": "File:Toyota bZ4X 001.jpg",
+      "verhouding": 1.5
+    },
     "Toyota|prius +": {
       "auteur": "M 93",
       "bestand": "toyota-prius.jpg",
@@ -3453,6 +3506,21 @@
       "titel": "File:2020 Volkswagen ID.3 1st Front.jpg",
       "verhouding": 1.74
     },
+    "Volkswagen|ID4": {
+      "auteur": "User3204",
+      "bestand": "volkswagen-id4.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:2021_SAIC-Volkswagen_ID.4_Crozz_(front).jpg",
+      "categorieen": [
+        "Category:Automobiles in Zhuhai",
+        "Category:Volkswagen ID.4 Crozz",
+        "Category:Volkswagen automobiles in China",
+        "Category:White Volkswagen SUVs"
+      ],
+      "gezocht_op": "ID4",
+      "licentie": "CC BY-SA 4.0",
+      "titel": "File:2021 SAIC-Volkswagen ID.4 Crozz (front).jpg",
+      "verhouding": 1.651
+    },
     "Volkswagen|Passat": {
       "auteur": "Acgskup",
       "bestand": "volkswagen-passat.jpg",
@@ -3547,17 +3615,16 @@
     "Volkswagen|Touran": {
       "auteur": "Kahvilokki",
       "bestand": "volkswagen-touran.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:20200529_Volkswagen_Touran_Bluemotion_01.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:20200529_Volkswagen_Touran_Bluemotion_02.jpg",
       "categorieen": [
         "Category:Compressed natural gas-powered automobiles",
         "Category:May 2020 in Helsinki",
         "Category:Parked automobiles in Helsinki",
-        "Category:Volkswagen Touran I (2010)",
-        "Category:Volkswagen automobiles in Finland"
+        "Category:Volkswagen Touran I (2010)"
       ],
       "gezocht_op": "Touran",
       "licentie": "CC0",
-      "titel": "File:20200529 Volkswagen Touran Bluemotion 01.jpg",
+      "titel": "File:20200529 Volkswagen Touran Bluemotion 02.jpg",
       "verhouding": 1.778
     },
     "Volkswagen|Touran 1.6 TDi 115 Highline": {
@@ -3592,18 +3659,16 @@
       "verhouding": 1.583
     },
     "Volkswagen|caddy max": {
-      "auteur": "Matti Blume",
+      "auteur": "Thomas doerfer",
       "bestand": "volkswagen-caddy-max.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:VW_Caddy_California,_IAA_2024,_Hanover_(P1200089).jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:VW_Caddy.jpg",
       "categorieen": [
-        "Category:IAA Transportation 2024 (supported by WMDE)",
-        "Category:Volkswagen Caddy California",
-        "Category:Volkswagen at IAA Transportation 2024"
+        "Category:Volkswagen Caddy Typ 2K"
       ],
       "gezocht_op": "caddy",
-      "licentie": "CC BY-SA 4.0",
-      "titel": "File:VW Caddy California, IAA 2024, Hanover (P1200089).jpg",
-      "verhouding": 1.333
+      "licentie": "CC BY-SA 3.0",
+      "titel": "File:VW Caddy.jpg",
+      "verhouding": 1.406
     },
     "Volkswagen|id.4 77 kwh pro 1st 204 AT": {
       "auteur": "User3204",
@@ -3687,6 +3752,20 @@
       "titel": "File:Volvo V50 sea.jpg",
       "verhouding": 1.336
     },
+    "Volvo|V60": {
+      "auteur": "Alexander Migl",
+      "bestand": "volvo-v60.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Volvo_V60_(SPA)_1X7A0386.jpg",
+      "categorieen": [
+        "Category:Automobiles with license plates of Stuttgart",
+        "Category:Blue Volvo station wagons",
+        "Category:Volvo V60 (SPA)"
+      ],
+      "gezocht_op": "V60",
+      "licentie": "CC BY-SA 4.0",
+      "titel": "File:Volvo V60 (SPA) 1X7A0386.jpg",
+      "verhouding": 1.907
+    },
     "Volvo|V60 D2 Kinetic Eco": {
       "auteur": "Alexander Migl",
       "bestand": "volvo-v60-d2-kinetic-eco.jpg",
@@ -3700,6 +3779,19 @@
       "licentie": "CC BY-SA 4.0",
       "titel": "File:Volvo V60 Genf 2018.jpg",
       "verhouding": 1.497
+    },
+    "Volvo|xc40": {
+      "auteur": "Alexander-93",
+      "bestand": "volvo-xc40.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Volvo_XC40_Recharge_Facelift_IMG_8127.jpg",
+      "categorieen": [
+        "Category:Silver Volvo SUVs",
+        "Category:Volvo XC40 Recharge"
+      ],
+      "gezocht_op": "xc40",
+      "licentie": "CC BY-SA 4.0",
+      "titel": "File:Volvo XC40 Recharge Facelift IMG 8127.jpg",
+      "verhouding": 1.502
     },
     "firefly|firefly": {
       "auteur": "Ssu",
@@ -3838,7 +3930,6 @@
   ],
   "niet_gevonden": [
     "Citroën|New C3 MAX",
-    "Citroën|eC3",
     "Dacia|VP",
     "Huyndai|i20",
     "Kia|New Picanto",
@@ -3849,7 +3940,6 @@
     "Opel|Combo-D-Van",
     "Peugot|Rifter",
     "Renault|New Zoë",
-    "Skoda|Suberb Combi",
     "Toyoya|Aygo",
     "Volkswagen|DUBBELE CABINE*5PL*LICHTE VRACHT*2.0 TDI EU6 SCR BMT 1"
   ],
