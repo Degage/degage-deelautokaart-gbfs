@@ -30,7 +30,7 @@ Met GitHub praten ze allemaal via `github.js`.
 
 ### Eén GitHub App, twee rollen
 
-Alles met GitHub loopt via **één GitHub App** van de organisatie Degagemain. Er is
+Alles met GitHub loopt via **één GitHub App** van de organisatie Degage. Er is
 **geen aparte OAuth-app** nodig. De app heeft twee rollen, elk met een eigen sleutel:
 
 | | **De Worker als app** | **Een beheerder aanmelden** |
@@ -62,11 +62,11 @@ daarmee zelf, telkens opnieuw, een token aan die een uur geldig is. Er verloopt 
 nooit iets dat iemand moet vernieuwen, en de issues verschijnen op naam van de app
 (`<naam van de app>[bot]`) en niet op een persoonlijke naam.
 
-**De app aanmaken.** GitHub → organisatie **Degagemain** → *Settings* → *Developer
+**De app aanmaken.** GitHub → organisatie **Degage** → *Settings* → *Developer
 settings* → *GitHub Apps* → *New GitHub App*:
 
 - **GitHub App name:** bv. `Degage deelautokaart` (de naam moet uniek zijn op heel GitHub)
-- **Homepage URL:** `https://github.com/Degagemain/degage-deelautokaart-gbfs`
+- **Homepage URL:** `https://github.com/Degage/degage-deelautokaart-gbfs`
 - **Webhook:** vink *Active* **uit**
 - **Permissions → Repository permissions → Issues:** *Read and write*
   (*Metadata: Read-only* staat er vanzelf bij; dat is nodig voor de beheerpagina)
@@ -80,11 +80,11 @@ key*. Je browser downloadt een `.pem`-bestand. GitHub levert het in een vorm (PK
 die de Worker niet kan lezen. In stap 3 zet je het om en geef je het aan de Worker.
 
 **De app installeren.** Links op de pagina van de app: *Install App* → *Install* naast
-Degagemain → *Only select repositories* → `degage-deelautokaart-gbfs`. Op welke repo
+Degage → *Only select repositories* → `degage-deelautokaart-gbfs`. Op welke repo
 de app staat, zoekt de Worker zelf op.
 
 **Zonder GitHub App** kan het ook met een vaste token: een fine-grained personal access
-token met als *Resource owner* `Degagemain`, alleen deze repo, en *Issues: Read and
+token met als *Resource owner* `Degage`, alleen deze repo, en *Issues: Read and
 write*. Zet die met `npx wrangler secret put GITHUB_TOKEN`, en laat `GITHUB_APP_ID`
 leeg. Zo'n token verloopt wel; dan maakt de Worker geen issues meer aan tot iemand hem
 vernieuwt. Staat de app ingesteld, dan wordt `GITHUB_TOKEN` genegeerd.
@@ -96,7 +96,7 @@ Maak in de repo ook het label `feedback` aan (*Issues* → *Labels*, of
 
 Cloudflare-dashboard → **Turnstile** → *Add widget*:
 
-- **Hostnames:** `degagemain.github.io` (en `localhost` om lokaal te testen)
+- **Hostnames:** `degage.github.io` (en `localhost` om lokaal te testen)
 - **Widget mode:** *Managed*
 
 Je krijgt een **site key** (publiek, komt in `config.js`) en een **secret key**
@@ -208,7 +208,7 @@ toegang". Er is dus geen aparte lijst met beheerders: geef of ontneem iemand de 
 op de repo, en de pagina volgt vanzelf. De Worker kijkt dat bij elk bezoek opnieuw na.
 
 Dat aanmelden loopt via dezelfde GitHub App uit stap 1; een aparte OAuth-app is niet
-nodig. Op de pagina van de app (organisatie **Degagemain** → *Settings* → *Developer
+nodig. Op de pagina van de app (organisatie **Degage** → *Settings* → *Developer
 settings* → *GitHub Apps* → de app → *Edit*):
 
 - **Callback URL:** het adres van de Worker + `/beheer/terug`, bv.
@@ -405,7 +405,7 @@ Alle opdrachten vanuit deze map.
 
 Geen van deze geheimen verloopt vanzelf, en geen ervan hoeft bewaard te worden:
 wat je kwijt bent, maak je opnieuw aan. Bewaar wél de aanmeldgegevens van het
-Cloudflare-account en van een eigenaar van de organisatie Degagemain op GitHub: daarmee
+Cloudflare-account en van een eigenaar van de organisatie Degage op GitHub: daarmee
 kan alles opnieuw.
 
 **Als `/beheer` zegt "GitHub onbereikbaar"** en GitHub zelf werkt, dan kon de Worker zich

@@ -203,7 +203,7 @@ LICENSE_URL = "https://creativecommons.org/licenses/by/4.0/"
 # Basis-URL van de gepubliceerde feed. De feed woont op GitHub Pages onder de publieke
 # repo; de GBFS-bestanden staan daar in de submap `gbfs`. Komt er later een eigen domein,
 # dan wint een `CNAME` in de root hierop — of geef `--basis-url` mee.
-BASIS_URL_STANDAARD = "https://degagemain.github.io/degage-deelautokaart-gbfs/gbfs"
+BASIS_URL_STANDAARD = "https://degage.github.io/degage-deelautokaart-gbfs/gbfs"
 
 # `ttl` staat op de refreshcadans. De feed wordt dagelijks ververst, dus een korte ttl
 # liegt. 86400 = één dag: consumers mogen dagelijks pollen zonder valse belofte.

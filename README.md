@@ -133,7 +133,7 @@ GBFS v3.0; alles wat je moet weten staat op de instappagina en in de officiële
 [GBFS-specificatie](https://github.com/MobilityData/gbfs):
 
 ```
-https://degagemain.github.io/degage-deelautokaart-gbfs/gbfs/
+https://degage.github.io/degage-deelautokaart-gbfs/gbfs/
 ```
 
 Dat is precies het adres dat een partner overhoudt als hij het instapadres

@@ -5,11 +5,11 @@ compatibility_date = "2026-10-01"
 
 [vars]
 # Waar de issues terechtkomen: eigenaar/repo.
-GITHUB_REPO = "Degagemain/degage-deelautokaart-gbfs"
+GITHUB_REPO = "Degage/degage-deelautokaart-gbfs"
 # Van welke sites het formulier mag versturen, gescheiden door komma's. Zonder pad of
 # slash op het einde. localhost staat erbij om lokaal te kunnen testen; gebruik je een
 # andere poort dan 8000, pas die dan aan.
-TOEGESTANE_HERKOMST = "https://degagemain.github.io,http://localhost:8000"
+TOEGESTANE_HERKOMST = "https://degage.github.io,http://localhost:8000"
 # Het App ID van de GitHub App waarmee de Worker issues aanmaakt (niet geheim). Leeg: de
 # Worker gebruikt de vaste token GITHUB_TOKEN. Zie github.js en README.md, stap 1.
 GITHUB_APP_ID = "5236302"
@@ -18,10 +18,10 @@ GITHUB_APP_ID = "5236302"
 GITHUB_OAUTH_ID = "Iv23liGTSFxEhYMIMzXm"
 # Waar de kaart staat: de knop "Naar de kaart" op de beheerpagina wijst hierheen. Leeg:
 # geen knop.
-KAART_URL = "https://degagemain.github.io/degage-deelautokaart-gbfs/map/"
+KAART_URL = "https://degage.github.io/degage-deelautokaart-gbfs/map/"
 # De knop "GBFS" op de beheerpagina: de instappagina van de feed (gbfs/index.html). Leeg:
 # geen knop.
-GBFS_URL = "https://degagemain.github.io/degage-deelautokaart-gbfs/gbfs/"
+GBFS_URL = "https://degage.github.io/degage-deelautokaart-gbfs/gbfs/"
 # De knop "Cloudflare" op de beheerpagina: deze Worker in het dashboard. `:account` vult
 # Cloudflare zelf in met het account waarmee je aangemeld bent, zodat het account-ID hier
 # niet hoeft te staan. Hernoem je de Worker (`name` hierboven), pas dit dan mee aan. Leeg:
@@ -31,7 +31,7 @@ CLOUDFLARE_URL = "https://dash.cloudflare.com/?to=/:account/workers/services/vie
 # de kaart belooft dit getal (meldformulier.mailUitleg in map/taal/); verander ze samen.
 BEWAARTERMIJN_DAGEN = "30"
 # De feed die de Worker elke nacht nakijkt op datafouten (datafouten.js, /beheer/datafouten).
-FEED_URL = "https://degagemain.github.io/degage-deelautokaart-gbfs/gbfs/degage_vehicles.json"
+FEED_URL = "https://degage.github.io/degage-deelautokaart-gbfs/gbfs/degage_vehicles.json"
 # De live vloot, zoals de kaart ze leest (VLOOT_API in map/index.js): voor de lijst met
 # nieuwe auto's die nog niet in de feed staan, op /beheer/datafouten.
 VLOOT_URL = "https://degapp.be/api/v1/public/cars"

@@ -151,7 +151,7 @@ lezen.
 ## Basis-URL in de feed
 
 De feed woont op GitHub Pages; `gbfs.json` adverteert
-`https://degagemain.github.io/degage-deelautokaart-gbfs/gbfs/…`. Dat adres vindt de generator
+`https://degage.github.io/degage-deelautokaart-gbfs/gbfs/…`. Dat adres vindt de generator
 zelf terug uit de git-remote, dus bij een gewone run hoef je niets mee te geven.
 
 Komt er later een eigen domein, zet dat dan in een `CNAME` in de root — dat wint op het
@@ -177,7 +177,7 @@ via relatieve paden leest — als `file://` blokkeert de browser dat.
 **<https://degage-kaart-feedback.degage.workers.dev/beheer>**
 
 Het kale adres van de Worker (zonder `/beheer`) stuurt je hierheen, en ook `/admin` achter
-het adres van de kaart (<https://degagemain.github.io/degage-deelautokaart-gbfs/admin/>).
+het adres van de kaart (<https://degage.github.io/degage-deelautokaart-gbfs/admin/>).
 
 Op de kaart zelf staat voor beheerders een knop (een schildje onder de ⓘ) die hierheen
 leidt. Gewone bezoekers zien die niet: je zet hem per browser aan door de kaart te openen
