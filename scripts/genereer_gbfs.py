@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Bouw de publieke GBFS v3.0-feed van Dégage uit een lijst wagens.
 
-Schrijft zes bestanden naar `gbfs/`:
+Schrijft zeven bestanden naar `gbfs/`:
 
   gbfs.json · system_information.json · station_information.json ·
-  station_status.json · vehicle_types.json   -> GBFS v3.0, voor aggregatoren
+  station_status.json · vehicle_types.json ·
+  system_regions.json                        -> GBFS v3.0, voor aggregatoren
   degage_vehicles.json                       -> eigen detailbestand, enkel voor onze kaart
 
 en stuurt daarna naar de Worker wat het in de bron rechtzette (zie stuur_correcties()),
@@ -132,16 +133,31 @@ MAX_RANGE_METERS = {
     "electric": 100_000,  # 100 km — ondergrens voor de oudste kleine EV's in de vloot
 }
 
-# Aandrijving in mensentaal voor de typenaam. `combustion` is een verzamelbak
-# (benzine + CNG + LPG), dus die heet hier niet "benzine" maar "benzine of gas" —
-# anders belooft de naam iets wat voor de gaswagens niet klopt.
-PROPULSION_NL = {
-    "combustion": "benzine of gas",
-    "combustion_diesel": "diesel",
-    "electric": "elektrisch",
-    "hybrid": "hybride",
-    "plug_in_hybrid": "plug-in hybride",
+# De woorden voor de beschrijving van een voertuigtype, in elke taal van de feed.
+# `combustion` is een verzamelbak (benzine + CNG + LPG), dus die heet hier niet "benzine"
+# maar "benzine of gas" — anders belooft de tekst iets wat voor de gaswagens niet klopt.
+PROPULSIE_WOORD = {
+    "combustion": {"nl": "benzine of gas", "fr": "essence ou gaz", "en": "petrol or gas"},
+    "combustion_diesel": {"nl": "diesel", "fr": "diesel", "en": "diesel"},
+    "electric": {"nl": "elektrisch", "fr": "électrique", "en": "electric"},
+    "hybrid": {"nl": "hybride", "fr": "hybride", "en": "hybrid"},
+    "plug_in_hybrid": {"nl": "plug-in hybride", "fr": "hybride rechargeable",
+                       "en": "plug-in hybrid"},
 }
+CARROSSERIE_WOORD = {
+    "Personenwagen": {"nl": "Personenwagen", "fr": "Voiture", "en": "Passenger car"},
+    "Bestelwagen": {"nl": "Bestelwagen", "fr": "Camionnette", "en": "Van"},
+}
+ZITPLAATSEN_WOORD = {"nl": "{n} zitplaatsen", "fr": "{n} places", "en": "{n} seats"}
+BAK_WOORD = {
+    "manueel": {"nl": "manuele versnellingsbak", "fr": "boîte manuelle",
+                "en": "manual gearbox"},
+    "automatisch": {"nl": "automatische versnellingsbak", "fr": "boîte automatique",
+                    "en": "automatic gearbox"},
+}
+GPS_WOORD = {"nl": "met gps", "fr": "avec GPS", "en": "with GPS"}
+# De versnellingsbak en de gps hebben een eigen waarde in GBFS (`vehicle_accessories`).
+BAK_ACCESSOIRE = {"manueel": "manual", "automatisch": "automatic"}
 
 # Het voertuigtype in de GBFS-feed (vehicle_type_id) volgt de carrosserie uit de
 # handmatige lijst hieronder: de vorm van de wagen, en dat is wat een voertuigtype
@@ -191,13 +207,27 @@ DISTRICTEN_BESTAND = "districten.json"
 # `None` betekent: het veld blijft weg uit de feed, want een verzonnen URL is erger dan
 # een leeg veld.
 SYSTEM_ID = "degage"
-TAAL = "nl"
+# De talen van de feed: die van de kaart. Elke gelokaliseerde tekst draagt ze alle drie.
+# Een eigennaam (een autonaam, een merk, een district) is in elke taal dezelfde; wat te
+# vertalen valt (de typenamen), staat hieronder per taal.
+TALEN = ("nl", "fr", "en")
 NAAM = "Dégage"
 OPERATOR = "Dégage"
 SITE_URL = "https://www.degage.be/"
-# Nooit een persoonlijk adres.
+# Nooit een persoonlijk adres. Ook het adres dat de klantendienst leest (`email`): de
+# contactpagina van degage.be verwijst naar dit adres.
 FEED_CONTACT_EMAIL = "info@degage.be"
-PURCHASE_URL = None
+# Lid worden begint bij een infosessie: de link "lid worden" op degage.be wijst hierheen.
+PURCHASE_URL = "https://www.degage.be/infosessie/"
+# De privacyverklaring, met de datum die erop staat ("De laatste wijziging gebeurde op
+# 25/05/2018"). GBFS eist die datum bij de URL. Verandert de verklaring, pas dan beide aan.
+PRIVACY_URL = "https://www.degage.be/privacy/"
+PRIVACY_BIJGEWERKT = "2018-05-25"
+# Bewust NIET ingevuld, want er is niets op degage.be dat het draagt (10-12-2026):
+# terms_url (geen algemene voorwaarden online), rental_apps (geen app in de stores; leden
+# reserveren op degapp.be), start_date (geen oprichtingsdatum), phone_number (geen
+# algemeen nummer) en brand_assets (GBFS eist er een wijzigingsdatum van het logo bij die
+# nergens staat).
 # Licentie van de data: CC BY 4.0.
 LICENSE_URL = "https://creativecommons.org/licenses/by/4.0/"
 # Basis-URL van de gepubliceerde feed. De feed woont op GitHub Pages onder de publieke
@@ -363,8 +393,20 @@ def nl_getal(x: float | int, nd: int = 0) -> str:
 
 
 def tekst(s: str) -> list[dict[str, str]]:
-    """GBFS v3.0 wil een array van gelokaliseerde strings, geen platte string."""
-    return [{"text": s, "language": TAAL}]
+    """GBFS v3.0 wil een array van gelokaliseerde strings, geen platte string. Voor een
+    eigennaam: dezelfde tekst in elke taal."""
+    return [{"text": s, "language": taal} for taal in TALEN]
+
+
+def vertaald(per_taal: dict[str, str]) -> list[dict[str, str]]:
+    """Een gelokaliseerde string met een eigen tekst per taal; elke taal moet er zijn."""
+    return [{"text": per_taal[taal], "language": taal} for taal in TALEN]
+
+
+def slug(s: str) -> str:
+    """Een stuk van een id: kleine letters, cijfers en streepjes, zonder accenten."""
+    zonder = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"[^a-z0-9]+", "-", zonder.lower()).strip("-") or "x"
 
 
 def _variantsleutel(s: str) -> str:
@@ -806,7 +848,7 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
          carrosserie_pad: Path, districten_pad: Path, interactief: bool,
          correcties_uit: list[dict] | None = None, *,
          vervaag: Vervaging, onbekende_carrosserie_leeg: bool = False) -> dict[str, dict]:
-    """Bouw de zes payloads. Print elke keuze die de data aanraakt.
+    """Bouw de zeven payloads. Print elke keuze die de data aanraakt.
 
     Wat er per auto rechtgezet werd, komt in `correcties_uit` als de oproeper een lijst
     meegeeft (zie stuur_correcties()); het hoort niet in de feed."""
@@ -854,31 +896,77 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
     zeg()
 
     # --- vehicle_types ----------------------------------------------------------------
+    # Eén type per model zoals een lid het kiest: merk × model × aandrijving × carrosserie
+    # × zitplaatsen × versnellingsbak × gps. Zo draagt de feed merk, model, versnellingsbak
+    # en gps in de standaardvelden van GBFS (`make`, `model`, `vehicle_accessories`), en
+    # kan een aggregator ze tonen zonder ons eigen detailbestand te lezen. (Tot 12-2026:
+    # één type per aandrijving × carrosserie × zitplaatsen, zo'n 34 in totaal.)
+    # Het id is leesbaar en blijft gelijk zolang het model gelijk blijft:
+    # car-<aandrijving>[-<vorm>]-<zitplaatsen>-<merk>-<model>-<manual|automatic>[-nav]
+    schrijfwijzen: dict[str, Counter] = defaultdict(Counter)
     for r in vloot:
         r["propulsion"] = BRANDSTOF_NAAR_PROPULSION[r["brandstof"]]
         # None alleen met onbekende_carrosserie_leeg: dan een type zonder vorm.
         r["carrosserie"] = carrosserie.get(r["carrosserie_sleutel"])
+        r["gps"] = "gps" in r["toebehoren"]
+        merk, model = merk_map[r["merk"]], model_map[r["model"]]
         vorm = f"-{CARROSSERIE_SLUG[r['carrosserie']]}" if r["carrosserie"] else ""
-        r["vehicle_type_id"] = f"car-{r['propulsion']}{vorm}-{r['zitplaatsen']}"
+        tid = (f"car-{r['propulsion']}{vorm}-{r['zitplaatsen']}-{slug(merk)}-{slug(model)}"
+               f"-{BAK_ACCESSOIRE[r['versnellingsbak']]}{'-nav' if r['gps'] else ''}")
+        r["vehicle_type_id"] = tid
+        schrijfwijzen[tid][(merk, model)] += 1
+    # Hetzelfde model in twee schrijfwijzen ("Up!" en "Up", "e-208" en "e208") geeft
+    # hetzelfde id: dat is één model. Het type draagt de meest gebruikte schrijfwijze,
+    # bij gelijkstand de eerste in het alfabet; het detailbestand houdt die van elke wagen.
+    weergave = {tid: min(c, key=lambda mm: (-c[mm], mm)) for tid, c in schrijfwijzen.items()}
+    samengevoegd = {tid: c for tid, c in schrijfwijzen.items() if len(c) > 1}
+
+    def beschrijving(r: dict) -> list[dict[str, str]]:
+        delen = {}
+        for taal in TALEN:
+            stukken = []
+            if r["carrosserie"]:
+                stukken.append(CARROSSERIE_WOORD[r["carrosserie"]][taal])
+            stukken.append(PROPULSIE_WOORD[r["propulsion"]][taal])
+            stukken.append(ZITPLAATSEN_WOORD[taal].format(n=r["zitplaatsen"]))
+            stukken.append(BAK_WOORD[r["versnellingsbak"]][taal])
+            if r["gps"]:
+                stukken.append(GPS_WOORD[taal])
+            tekst_ = ", ".join(stukken)
+            delen[taal] = tekst_[0].upper() + tekst_[1:]
+        return vertaald(delen)
 
     types: dict[str, dict] = {}
     for r in vloot:
-        types.setdefault(
-            r["vehicle_type_id"],
-            {
-                "vehicle_type_id": r["vehicle_type_id"],
-                "form_factor": "car",
-                "propulsion_type": r["propulsion"],
-                "max_range_meters": MAX_RANGE_METERS[r["propulsion"]],
-                "name": tekst(
-                    (f"{r['carrosserie']}, {PROPULSION_NL[r['propulsion']]}"
-                     if r["carrosserie"] else PROPULSION_NL[r["propulsion"]].capitalize())
-                    + f", {r['zitplaatsen']} zitplaatsen"
-                ),
-                "rider_capacity": r["zitplaatsen"],
-            },
-        )
+        if r["vehicle_type_id"] in types:
+            continue
+        merk, model = weergave[r["vehicle_type_id"]]
+        accessoires = [BAK_ACCESSOIRE[r["versnellingsbak"]]]
+        if r["gps"]:
+            accessoires.append("navigation")
+        types[r["vehicle_type_id"]] = {
+            "vehicle_type_id": r["vehicle_type_id"],
+            "form_factor": "car",
+            "rider_capacity": r["zitplaatsen"],
+            "propulsion_type": r["propulsion"],
+            "max_range_meters": MAX_RANGE_METERS[r["propulsion"]],
+            "name": tekst(f"{merk} {model}"),
+            "vehicle_accessories": sorted(accessoires),
+            "make": tekst(merk),
+            "model": tekst(model),
+            "description": beschrijving(r),
+            "wheel_count": 4,
+            # Een deelauto van Dégage gaat terug naar zijn eigen standplaats.
+            "return_constraint": "roundtrip_station",
+        }
     vehicle_types = sorted(types.values(), key=lambda t: t["vehicle_type_id"])
+    zeg(f"vehicle_types — één per model, versnellingsbak en gps: {len(vehicle_types)} "
+        f"types voor {len(vloot)} wagens")
+    for tid, c in sorted(samengevoegd.items()):
+        zeg("  één model, verschillend geschreven: " + ", ".join(
+            f"{m} {mo!r}x{n}" for (m, mo), n in sorted(c.items()))
+            + f"  ->  {' '.join(weergave[tid])}")
+    zeg()
 
     zeg("max_range_meters — GEEN gemeten waarde, een conservatieve ondergrens")
     zeg("  het v3.0-schema eist dit veld bij élke propulsion_type behalve 'human', niet")
@@ -897,6 +985,20 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
     zeg("coördinaten vervagen (privacy — met de functie van de oproeper)")
     zeg()
 
+    # De districten — de lokale groepen van Dégage — worden de regio's van GBFS
+    # (system_regions.json), en elke standplaats krijgt het district van haar wagens. Het
+    # id is de districtsnaam als slug: leesbaar, en gelijk zolang de naam gelijk blijft.
+    regio_naam: dict[str, str] = {}
+    for r in vloot:
+        if r["district"] and r["district"].strip():
+            naam = r["district"].strip()
+            rid = slug(naam)
+            if regio_naam.setdefault(rid, naam) != naam:
+                raise SystemExit(f"FOUT: de districten {regio_naam[rid]!r} en {naam!r} krijgen "
+                                 f"hetzelfde region_id {rid!r}. Niets weggeschreven.")
+    regios = [{"region_id": rid, "name": tekst(naam)} for rid, naam in sorted(regio_naam.items())]
+    zonder_regio, gemengd = 0, []
+
     stations, statussen = [], []
     for punt, wagens in per_punt.items():
         wagens.sort(key=lambda r: r["naam"].strip())
@@ -907,7 +1009,7 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
         for r in wagens:
             r["station_id"] = sid
         naam = " + ".join(w["naam"].strip() for w in wagens)
-        stations.append({
+        station = {
             "station_id": sid,
             "name": tekst(naam),
             "lat": vaag_lat,
@@ -915,7 +1017,24 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
             "post_code": wagens[0]["postcode"],
             # Geen fysieke infrastructuur: de wagens staan gewoon op straat.
             "is_virtual_station": True,
-        })
+        }
+        # Het district van de wagens. Horen ze bij verschillende districten (zelden: twee
+        # wagens op één punt), dan het meest voorkomende, bij gelijkstand alfabetisch.
+        districten = Counter(w["district"].strip() for w in wagens
+                             if w["district"] and w["district"].strip())
+        if districten:
+            if len(districten) > 1:
+                gemengd.append(naam)
+            gekozen = min(districten, key=lambda d: (-districten[d], d))
+            station["region_id"] = slug(gekozen)
+        else:
+            zonder_regio += 1
+        # De wagens staan er altijd; het punt is hun vaste standplaats.
+        station["vehicle_types_capacity"] = [
+            {"vehicle_type_ids": [t], "count": n}
+            for t, n in sorted(Counter(w["vehicle_type_id"] for w in wagens).items())
+        ]
+        stations.append(station)
         per_type = Counter(w["vehicle_type_id"] for w in wagens)
         statussen.append({
             "station_id": sid,
@@ -951,6 +1070,10 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
         naam = next(x["name"][0]["text"] for x in stations if x["station_id"] == s["station_id"])
         zeg(f"    {s['station_id']}: {s['num_vehicles_available']} wagens — {naam}")
     zeg(f"  vehicle_types: {len(vehicle_types)}")
+    zeg()
+    zeg(f"regio's — de districten: {len(regios)}; standplaatsen zonder district: {zonder_regio}")
+    for naam in gemengd:
+        zeg(f"  meer dan één district op één standplaats, het meest voorkomende gekozen: {naam}")
     zeg()
 
     # --- eigen detailbestand ----------------------------------------------------------
@@ -1076,29 +1199,36 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
     gbfs = envelop({"feeds": [
         {"name": naam, "url": f"{basis}/{naam}.json"}
         for naam in ("gbfs", "system_information", "vehicle_types",
-                     "station_information", "station_status")
+                     "station_information", "station_status", "system_regions")
     ]})
 
     system = {
         "system_id": SYSTEM_ID,
-        "languages": [TAAL],
+        "languages": list(TALEN),
         "name": tekst(NAAM),
         "opening_hours": "24/7",
         "timezone": "Europe/Brussels",
         "feed_contact_email": FEED_CONTACT_EMAIL,
+        "email": FEED_CONTACT_EMAIL,
         "operator": tekst(OPERATOR),
         "url": SITE_URL,
     }
     if PURCHASE_URL:
         system["purchase_url"] = PURCHASE_URL
+    if PRIVACY_URL:
+        system["privacy_url"] = tekst(PRIVACY_URL)
+        system["privacy_last_updated"] = PRIVACY_BIJGEWERKT
     if LICENSE_URL:
         system["license_url"] = LICENSE_URL
+        # CC BY vraagt bronvermelding: zo weet een hergebruiker bij wie.
+        system["attribution_organization_name"] = tekst(OPERATOR)
+        system["attribution_url"] = SITE_URL
 
     eigen = {
         "last_updated": stempel,
         "ttl": TTL,
         "version": EIGEN_VERSIE,
-        "toelichting": tekst(
+        "toelichting": [{"language": "nl", "text": (
             "Eigen detailbestand van Dégage, geen GBFS. Aggregatoren mogen dit negeren. "
             "Let op bij het lezen van de feed: Dégage kent geen live beschikbaarheid — "
             "num_vehicles_available in station_status.json is het aantal wagens dat op die "
@@ -1106,7 +1236,7 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
             "ververst. De coördinaten in station_information.json zijn "
             "bewust vervaagd: elke standplaats staat een eindje opzij, zodat het "
             "coördinaat geen voordeur aanwijst."
-        ),
+        )}],
         "data": {"vehicles": vehicles},
     }
 
@@ -1124,6 +1254,7 @@ def bouw(vloot: list[dict], stempel: str, basis_url: str,
         "station_information": envelop({"stations": stations}),
         "station_status": envelop({"stations": statussen}),
         "vehicle_types": envelop({"vehicle_types": vehicle_types}),
+        "system_regions": envelop({"regions": regios}),
         "degage_vehicles": eigen,
     }
 
@@ -1137,6 +1268,7 @@ SCHEMA_VAN = {
     "station_information": "v3.0/station_information.json",
     "station_status": "v3.0/station_status.json",
     "vehicle_types": "v3.0/vehicle_types.json",
+    "system_regions": "v3.0/system_regions.json",
     "degage_vehicles": "degage_vehicles.json",  # eigen schema, geen MobilityData-schema
 }
 

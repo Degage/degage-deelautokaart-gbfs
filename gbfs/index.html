@@ -216,7 +216,7 @@
    getoonde adressen kloppen waar de site ook staat. */
 const FEED = new URL("./", location.href);
 
-/* De vijf GBFS-bestanden, in de volgorde waarin je ze leest. Alleen de uitleg staat hier
+/* De zes GBFS-bestanden, in de volgorde waarin je ze leest. Alleen de uitleg staat hier
    vast — dat is redactie, geen data.
 
    `degage_vehicles.json` staat er bewust NIET bij. Dat is ons eigen detailbestand voor de
@@ -226,13 +226,17 @@ const BESTANDEN = [
   ["gbfs",
    "De index: welke bestanden er zijn en waar ze staan. Hier begin je."],
   ["system_information",
-   "Wie Dégage is: systeemnaam, taal, tijdzone, contactadres en licentie."],
+   "Wie Dégage is: systeemnaam, talen, tijdzone, contactadres, lid worden, privacyverklaring en licentie."],
+  ["system_regions",
+   "De regio's: de lokale groepen (districten) van Dégage. Elke standplaats verwijst naar de hare."],
   ["station_information",
-   "De standplaatsen met hun coördinaten. Eén station is één uniek punt."],
+   "De standplaatsen met hun coördinaten, postcode en regio. Eén station is één uniek punt."],
   ["station_status",
    "Per standplaats hoeveel auto's er staan en van welk type. Let op de nuance hierboven."],
   ["vehicle_types",
-   "De autotypes waar de standplaatsen naar verwijzen: aandrijving en zitplaatsen."]
+   "De autotypes waar de standplaatsen naar verwijzen, één per model: merk, model, " +
+   "aandrijving, zitplaatsen, versnellingsbak en gps. Het rijbereik is een ondergrens " +
+   "per aandrijving, geen meting."]
 ];
 
 const $ = (id) => document.getElementById(id);
@@ -351,8 +355,8 @@ function toonBestanden(bestanden) {
              '</div><p class="bestand__uitleg">Niet gevonden.</p></div>';
     }
     const t = telling(b.payload);
-    // Geen versiemerk per bestand: ze zijn alle vijf GBFS v3.0, en dat staat één keer
-    // bovenaan bij het instapadres. Vijf keer hetzelfde label is ruis.
+    // Geen versiemerk per bestand: ze zijn alle zes GBFS v3.0, en dat staat één keer
+    // bovenaan bij het instapadres. Zes keer hetzelfde label is ruis.
     return '<div class="bestand">' +
              '<div class="bestand__kop">' +
                '<span class="bestand__naam">' + ontsnap(naam) + ".json</span>" +
@@ -372,12 +376,18 @@ function toonSysteem(system) {
     ["Systeem-id", d.system_id],
     ["Naam", tekst(d.name)],
     ["Beheerder", tekst(d.operator)],
-    ["Taal", (d.languages || []).join(", ")],
+    ["Talen", (d.languages || []).join(", ")],
     ["Tijdzone", d.timezone],
     ["Openingsuren", d.opening_hours],
     ["Contact", d.feed_contact_email
       ? '<a href="mailto:' + ontsnap(d.feed_contact_email) + '">' +
         ontsnap(d.feed_contact_email) + "</a>" : null],
+    ["Lid worden", d.purchase_url
+      ? '<a href="' + ontsnap(d.purchase_url) + '" target="_blank" rel="noopener">' +
+        ontsnap(d.purchase_url) + "</a>" : null],
+    ["Privacy", Array.isArray(d.privacy_url) && d.privacy_url.length
+      ? '<a href="' + ontsnap(d.privacy_url[0].text) + '" target="_blank" rel="noopener">' +
+        ontsnap(d.privacy_url[0].text) + "</a>" : null],
     ["Licentie", d.license_url
       ? '<a href="' + ontsnap(d.license_url) + '" target="_blank" rel="noopener">' +
         ontsnap(d.license_url) + "</a>" : null],
@@ -386,8 +396,9 @@ function toonSysteem(system) {
         ontsnap(d.url) + "</a>" : null]
   ].filter(([, waarde]) => waarde);
 
-  // Drie labels dragen al klaargemaakte HTML (een link); de rest is platte tekst.
-  const isLink = (label) => label === "Contact" || label === "Licentie" || label === "Website";
+  // Deze labels dragen al klaargemaakte HTML (een link); de rest is platte tekst.
+  const LINKS = new Set(["Contact", "Lid worden", "Privacy", "Licentie", "Website"]);
+  const isLink = (label) => LINKS.has(label);
   $("systeem").innerHTML =
     '<dl class="systeem">' +
     rijen.map(([label, waarde]) =>

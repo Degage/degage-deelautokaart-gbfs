@@ -84,6 +84,8 @@ UITVOER = [
     "gbfs/system_information.json",
     "gbfs/station_information.json",
     "gbfs/vehicle_types.json",
+    "gbfs/station_status.json",
+    "gbfs/system_regions.json",
     "gbfs/vehicle_status.json",
     "gbfs/degage_vehicles.json",
     "map/fotos/fotos.json",

@@ -84,9 +84,9 @@
                 "pattern": "^st-[a-z]{12}$"
               },
               "vehicle_type_id": {
-                "description": "Verwijst naar vehicle_types.json: aandrijving, carrosserie (passenger = personenwagen, van = bestelwagen; ontbreekt als ze nog niet bekend is) en zitplaatsen.",
+                "description": "Verwijst naar vehicle_types.json: aandrijving, carrosserie (passenger = personenwagen, van = bestelwagen; ontbreekt als ze nog niet bekend is), zitplaatsen, merk, model, versnellingsbak (manual of automatic) en -nav als er een gps is. Sinds 12-2026 een type per model.",
                 "type": "string",
-                "pattern": "^car-[a-z_]+(-(passenger|van))?-[0-9]+$"
+                "pattern": "^car-[a-z_]+(-(passenger|van))?-[0-9]+-[a-z0-9-]+-(manual|automatic)(-nav)?(-[0-9a-f]{6})?$"
               },
               "naam": {
                 "type": "string",

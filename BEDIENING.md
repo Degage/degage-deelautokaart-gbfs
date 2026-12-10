@@ -264,7 +264,7 @@ De feed wordt in twee helften gebouwd:
 
 - **`scripts/genereer_gbfs.py`** (deze repo) is de **bouwer**. Hij kent de bron niet:
   hij neemt een lijst wagens in een vast, neutraal formaat (zie `INVOERVELDEN` bovenaan het
-  script) en maakt daar de zes bestanden van. Normaliseren, vervagen, stations vormen,
+  script) en maakt daar de zeven bestanden van. Normaliseren, vervagen, stations vormen,
   valideren en de privacyscan gebeuren hier.
 - **`scripts/lees_api.py`** in de interne repo haalt de wagens op bij de API van Dégage,
   zet ze om naar dat formaat en roept de bouwer aan. `bijwerken.py` start dat script

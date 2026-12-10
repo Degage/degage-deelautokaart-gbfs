@@ -86,7 +86,7 @@ De kaart haalt **twee** bestanden op uit `../gbfs` (`GBFS_BASIS`, bovenaan `inde
   worden "Gentbrugge" en "Gent"); dat gebeurt in `plaatsnaam()` in de generator, die
   alleen hoofdletters verandert en nooit letters. De kaart toont wat de feed draagt.
 
-`station_status.json`, `vehicle_types.json`, `system_information.json` en `gbfs.json` horen
+`station_status.json`, `vehicle_types.json`, `system_information.json`, `system_regions.json` en `gbfs.json` horen
 bij de feed voor partners, maar **de kaart leest ze niet**. Verhuist de feed, dan is
 `GBFS_BASIS` het enige dat je aanpast; bij een absolute URL op een ander domein moet die
 server CORS toestaan.
