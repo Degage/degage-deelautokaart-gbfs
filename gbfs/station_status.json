@@ -9,7 +9,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-astra-manual-nav",
             "count": 1
           }
         ],
@@ -23,7 +23,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-toyota-auris-5-d-1-8-cvt-hsd-tc-comfort-pack-dynamic-lhd-automatic-nav",
             "count": 1
           }
         ],
@@ -37,7 +37,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-polo-manual",
             "count": 1
           }
         ],
@@ -51,7 +51,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-superb-combi-1-4tsi-style-150kw-automatic-nav",
             "count": 1
           }
         ],
@@ -65,7 +65,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-citroen-c4-spacetourer-manual-nav",
             "count": 1
           }
         ],
@@ -79,7 +79,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual-nav",
             "count": 1
           }
         ],
@@ -93,7 +93,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-seat-alhambra-manual-nav",
             "count": 1
           }
         ],
@@ -107,7 +107,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i30-manual-nav",
             "count": 1
           }
         ],
@@ -121,7 +121,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-alfa-romeo-giulia-automatic-nav",
             "count": 1
           }
         ],
@@ -135,7 +135,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-partner-manual",
             "count": 1
           }
         ],
@@ -149,7 +149,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-mazda-cx-3-automatic",
             "count": 1
           }
         ],
@@ -163,7 +163,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-peugeot-208-manual",
             "count": 1
           }
         ],
@@ -177,7 +177,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-citroen-c1-manual",
             "count": 1
           }
         ],
@@ -191,7 +191,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-seat-arona-automatic",
             "count": 1
           }
         ],
@@ -205,7 +205,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-go-manual",
             "count": 1
           }
         ],
@@ -219,7 +219,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-fiat-tipo-manual",
             "count": 1
           }
         ],
@@ -233,7 +233,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual",
             "count": 1
           }
         ],
@@ -247,7 +247,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-tiguan-automatic-nav",
             "count": 1
           }
         ],
@@ -261,7 +261,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-volkswagen-id4-automatic",
             "count": 1
           }
         ],
@@ -275,7 +275,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-logan-1-2-16v-manual-nav",
             "count": 1
           }
         ],
@@ -289,7 +289,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-7",
+            "vehicle_type_id": "car-combustion-van-7-volkswagen-caddy-maxi-manual-nav",
             "count": 1
           }
         ],
@@ -303,7 +303,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-astra-manual-nav",
             "count": 1
           }
         ],
@@ -317,7 +317,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-astr-sports-tourer-manual-nav",
             "count": 1
           }
         ],
@@ -331,7 +331,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-astra-manual",
             "count": 1
           }
         ],
@@ -345,7 +345,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-toyota-auris-touring-sports-automatic-nav",
             "count": 1
           }
         ],
@@ -359,7 +359,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-toyota-auris-touring-sports-manual-nav",
             "count": 1
           }
         ],
@@ -373,7 +373,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-honda-hr-v-manual",
             "count": 1
           }
         ],
@@ -387,7 +387,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-variant-break-automatic-nav",
             "count": 1
           }
         ],
@@ -401,7 +401,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-4-77-kwh-pro-1st-204-at-automatic-nav",
             "count": 1
           }
         ],
@@ -415,7 +415,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-toyota-aygo-manual",
             "count": 1
           }
         ],
@@ -429,7 +429,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-partner-manual-nav",
             "count": 1
           }
         ],
@@ -443,7 +443,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-van-5",
+            "vehicle_type_id": "car-electric-van-5-citroen-e-berlingo-automatic-nav",
             "count": 1
           }
         ],
@@ -457,7 +457,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-7",
+            "vehicle_type_id": "car-combustion_diesel-passenger-7-volkswagen-touran-manual-nav",
             "count": 1
           }
         ],
@@ -471,7 +471,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-volvo-v50-manual",
             "count": 1
           }
         ],
@@ -485,7 +485,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-citroen-c1-automatic",
             "count": 1
           }
         ],
@@ -499,7 +499,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual",
             "count": 1
           }
         ],
@@ -513,7 +513,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-touran-1-6-tdi-115-highline-automatic-nav",
             "count": 1
           }
         ],
@@ -527,7 +527,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-ford-fiesta-manual",
             "count": 1
           }
         ],
@@ -541,7 +541,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-5",
+            "vehicle_type_id": "car-hybrid-passenger-5-toyota-yaris-cross-automatic",
             "count": 1
           }
         ],
@@ -555,7 +555,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-5",
+            "vehicle_type_id": "car-hybrid-passenger-5-toyota-prius-automatic",
             "count": 1
           }
         ],
@@ -569,7 +569,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-opel-astra-sports-tourer-manual",
             "count": 1
           }
         ],
@@ -583,7 +583,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual-nav",
             "count": 1
           }
         ],
@@ -597,7 +597,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual-nav",
             "count": 1
           }
         ],
@@ -611,7 +611,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-citroen-berlingo-automatic-nav",
             "count": 1
           }
         ],
@@ -625,7 +625,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-3",
+            "vehicle_type_id": "car-combustion_diesel-van-3-citroen-berlingo-xl-manual-nav",
             "count": 1
           }
         ],
@@ -639,7 +639,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual",
             "count": 1
           }
         ],
@@ -653,7 +653,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-citroen-berlingo-manual-nav",
             "count": 1
           }
         ],
@@ -667,7 +667,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-manual",
             "count": 1
           }
         ],
@@ -681,7 +681,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-kia-ceed-manual",
             "count": 1
           }
         ],
@@ -695,7 +695,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-crossland-automatic",
             "count": 1
           }
         ],
@@ -709,7 +709,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-skoda-roomster-manual",
             "count": 1
           }
         ],
@@ -723,7 +723,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-partner-tepee-automatic",
             "count": 1
           }
         ],
@@ -737,7 +737,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-5",
+            "vehicle_type_id": "car-electric-5-jaecoo-5-ev-exclusive-automatic-nav",
             "count": 1
           }
         ],
@@ -751,7 +751,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-ford-fiesta-manual",
             "count": 1
           }
         ],
@@ -765,7 +765,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-2",
+            "vehicle_type_id": "car-combustion-van-2-dacia-dokker-manual",
             "count": 1
           }
         ],
@@ -779,7 +779,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-renault-kangoo-automatic",
             "count": 1
           }
         ],
@@ -793,7 +793,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-7",
+            "vehicle_type_id": "car-combustion_diesel-passenger-7-peugeot-5008-automatic-nav",
             "count": 1
           }
         ],
@@ -807,7 +807,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-citroen-c4-picasso-manual-nav",
             "count": 1
           }
         ],
@@ -821,7 +821,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-fiat-qubo-manual",
             "count": 1
           }
         ],
@@ -835,7 +835,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-8",
+            "vehicle_type_id": "car-combustion_diesel-passenger-8-opel-zafira-life-manual-nav",
             "count": 1
           }
         ],
@@ -849,7 +849,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-manual",
             "count": 1
           }
         ],
@@ -863,7 +863,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-5",
+            "vehicle_type_id": "car-hybrid-passenger-5-toyota-prius-automatic",
             "count": 1
           }
         ],
@@ -877,7 +877,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
             "count": 1
           }
         ],
@@ -891,7 +891,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-mitsubishi-colt-manual",
             "count": 1
           }
         ],
@@ -905,7 +905,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-6",
+            "vehicle_type_id": "car-combustion_diesel-van-6-renault-master-manual-nav",
             "count": 1
           }
         ],
@@ -919,7 +919,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-polo-manual",
             "count": 1
           }
         ],
@@ -933,7 +933,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-new-c3-max-manual-nav",
             "count": 1
           }
         ],
@@ -947,7 +947,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-bmw-116d-manual",
             "count": 1
           }
         ],
@@ -961,7 +961,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-plug_in_hybrid-passenger-4",
+            "vehicle_type_id": "car-plug_in_hybrid-passenger-4-bmw-i3-rex-automatic-nav",
             "count": 1
           }
         ],
@@ -975,7 +975,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-3-pro-automatic-nav",
             "count": 1
           }
         ],
@@ -989,7 +989,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-manual",
             "count": 1
           }
         ],
@@ -1003,7 +1003,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-5",
+            "vehicle_type_id": "car-hybrid-passenger-5-toyota-auris-automatic-nav",
             "count": 1
           }
         ],
@@ -1017,7 +1017,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-manual-nav",
             "count": 1
           }
         ],
@@ -1031,7 +1031,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual",
             "count": 1
           }
         ],
@@ -1045,7 +1045,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-plug_in_hybrid-passenger-5",
+            "vehicle_type_id": "car-plug_in_hybrid-passenger-5-volvo-v60-automatic-nav",
             "count": 1
           }
         ],
@@ -1059,7 +1059,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-dacia-dokker-manual-nav",
             "count": 1
           }
         ],
@@ -1073,7 +1073,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-bipper-manual",
             "count": 1
           }
         ],
@@ -1087,7 +1087,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-astra-5-deurs-manual",
             "count": 1
           }
         ],
@@ -1101,7 +1101,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c4-picasso-manual-nav",
             "count": 1
           }
         ],
@@ -1115,7 +1115,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-manual",
             "count": 1
           }
         ],
@@ -1129,7 +1129,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-combi-manual",
             "count": 1
           }
         ],
@@ -1143,7 +1143,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-peugeot-e-208-automatic",
             "count": 1
           }
         ],
@@ -1157,7 +1157,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
             "count": 1
           }
         ],
@@ -1171,7 +1171,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-ford-c-max-manual-nav",
             "count": 1
           }
         ],
@@ -1185,7 +1185,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-citroen-c3-manual",
             "count": 1
           }
         ],
@@ -1199,7 +1199,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-7",
+            "vehicle_type_id": "car-combustion_diesel-van-7-volkswagen-caddy-maxi-automatic-nav",
             "count": 1
           }
         ],
@@ -1213,7 +1213,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-7",
+            "vehicle_type_id": "car-combustion-van-7-volkswagen-caddy-maxi-manual-nav",
             "count": 1
           }
         ],
@@ -1227,7 +1227,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-7",
+            "vehicle_type_id": "car-combustion-van-7-volkswagen-caddy-maxi-manual",
             "count": 1
           }
         ],
@@ -1241,7 +1241,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-fiat-500x-manual",
             "count": 1
           }
         ],
@@ -1255,7 +1255,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-citroen-c1-manual-nav",
             "count": 1
           }
         ],
@@ -1269,7 +1269,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual",
             "count": 1
           }
         ],
@@ -1283,7 +1283,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-citroen-berlingo-automatic",
             "count": 1
           }
         ],
@@ -1297,7 +1297,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-zafira-manual",
             "count": 1
           }
         ],
@@ -1311,7 +1311,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-mazda-2-manual",
             "count": 1
           }
         ],
@@ -1325,7 +1325,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-citroen-c1-manual",
             "count": 1
           }
         ],
@@ -1339,7 +1339,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-manual-nav",
             "count": 1
           }
         ],
@@ -1353,7 +1353,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-manual",
             "count": 1
           }
         ],
@@ -1367,7 +1367,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c5-x-automatic-nav",
             "count": 1
           }
         ],
@@ -1381,7 +1381,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-exclusive-manual",
             "count": 1
           }
         ],
@@ -1395,7 +1395,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual",
             "count": 1
           }
         ],
@@ -1409,7 +1409,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-renault-clio-iv-manual-nav",
             "count": 1
           }
         ],
@@ -1423,7 +1423,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-renault-clio-manual-nav",
             "count": 1
           }
         ],
@@ -1437,7 +1437,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-ford-focus-clipper-manual-nav",
             "count": 1
           }
         ],
@@ -1451,7 +1451,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-kia-ceed-sportwagon-manual-nav",
             "count": 1
           }
         ],
@@ -1465,7 +1465,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-astra-sw-manual-nav",
             "count": 1
           }
         ],
@@ -1479,7 +1479,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-mitsubishi-colt-manual-nav",
             "count": 1
           }
         ],
@@ -1493,7 +1493,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-manual",
             "count": 1
           }
         ],
@@ -1507,7 +1507,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-meriva-manual",
             "count": 1
           }
         ],
@@ -1521,7 +1521,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-e-manual-nav",
             "count": 1
           }
         ],
@@ -1535,7 +1535,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-manual",
             "count": 1
           }
         ],
@@ -1549,7 +1549,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-manual",
             "count": 1
           }
         ],
@@ -1563,7 +1563,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-volkswagen-caddy-maxi-manual",
             "count": 1
           }
         ],
@@ -1577,7 +1577,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-logan-manual-nav",
             "count": 1
           }
         ],
@@ -1591,7 +1591,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-logan-mcv-manual",
             "count": 1
           }
         ],
@@ -1605,7 +1605,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-sandero-manual",
             "count": 1
           }
         ],
@@ -1619,7 +1619,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-break-1-4-tgi-manual-nav",
             "count": 1
           }
         ],
@@ -1633,7 +1633,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-lodgy-manual",
             "count": 1
           }
         ],
@@ -1647,7 +1647,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-sportsvan-1-2-tsi-trendline-manual",
             "count": 1
           }
         ],
@@ -1661,7 +1661,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual-nav",
             "count": 1
           }
         ],
@@ -1675,7 +1675,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-dacia-dokker-manual-nav",
             "count": 1
           }
         ],
@@ -1689,7 +1689,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-ford-tourneo-connect-manual",
             "count": 1
           }
         ],
@@ -1703,7 +1703,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-toyota-aygo-manual",
             "count": 1
           }
         ],
@@ -1717,7 +1717,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-manual-nav",
             "count": 1
           }
         ],
@@ -1731,7 +1731,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-rifter-manual",
             "count": 1
           }
         ],
@@ -1745,7 +1745,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-renault-modus-manual",
             "count": 1
           }
         ],
@@ -1759,7 +1759,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-sandero-manual-nav",
             "count": 1
           }
         ],
@@ -1773,7 +1773,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-partner-tepee-manual",
             "count": 1
           }
         ],
@@ -1787,7 +1787,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-opel-corsa-e-automatic-nav",
             "count": 1
           }
         ],
@@ -1801,7 +1801,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-manual",
             "count": 1
           }
         ],
@@ -1815,7 +1815,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-passat-stationwagen-manual",
             "count": 1
           }
         ],
@@ -1829,7 +1829,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-2",
+            "vehicle_type_id": "car-combustion-van-2-dacia-dokker-manual",
             "count": 1
           }
         ],
@@ -1843,7 +1843,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-astra-sports-tourer-ac-stationwagen-manual-nav",
             "count": 1
           }
         ],
@@ -1857,7 +1857,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-dacia-jogger-manual",
             "count": 1
           }
         ],
@@ -1871,7 +1871,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-citroen-c4-grand-picasso-manual-nav",
             "count": 1
           }
         ],
@@ -1885,7 +1885,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-2",
+            "vehicle_type_id": "car-combustion-van-2-peugeot-partner-manual",
             "count": 1
           }
         ],
@@ -1899,7 +1899,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-toyota-aygo-aygo-sd-1-0-vvti-smt-lhd-manual",
             "count": 1
           }
         ],
@@ -1913,7 +1913,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-picasso-manual",
             "count": 1
           }
         ],
@@ -1927,7 +1927,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-honda-jazz-manual-nav",
             "count": 1
           }
         ],
@@ -1941,7 +1941,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-renault-clio-0-9-tce-90-limited-manual-nav",
             "count": 1
           }
         ],
@@ -1955,7 +1955,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-mazda-3-manual-nav",
             "count": 1
           }
         ],
@@ -1969,7 +1969,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-logan-mcv-manual",
             "count": 1
           }
         ],
@@ -1983,7 +1983,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-ford-grand-c-max-manual",
             "count": 1
           }
         ],
@@ -1997,7 +1997,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-partner-tepee-manual-nav",
             "count": 1
           }
         ],
@@ -2011,7 +2011,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-2",
+            "vehicle_type_id": "car-combustion_diesel-van-2-fiat-doblo-cargo-maxi-lichte-vracht-manual-nav",
             "count": 1
           }
         ],
@@ -2025,7 +2025,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-8",
+            "vehicle_type_id": "car-combustion_diesel-van-8-mercedes-vito-automatic-nav",
             "count": 1
           }
         ],
@@ -2039,7 +2039,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual",
             "count": 1
           }
         ],
@@ -2053,7 +2053,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-9",
+            "vehicle_type_id": "car-combustion_diesel-passenger-9-peugeot-traveler-manual-nav",
             "count": 1
           }
         ],
@@ -2067,7 +2067,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-7",
+            "vehicle_type_id": "car-combustion_diesel-passenger-7-seat-alhambra-manual",
             "count": 1
           }
         ],
@@ -2081,7 +2081,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-2",
+            "vehicle_type_id": "car-combustion-van-2-fiat-doblo-cargo-manual",
             "count": 1
           }
         ],
@@ -2095,7 +2095,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-honda-hr-v-automatic",
             "count": 1
           }
         ],
@@ -2109,7 +2109,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-fiat-doblo-manual",
             "count": 1
           }
         ],
@@ -2123,7 +2123,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-2",
+            "vehicle_type_id": "car-combustion-van-2-fiat-doblo-manual-nav",
             "count": 1
           }
         ],
@@ -2137,7 +2137,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-fiat-doblo-manual",
             "count": 1
           }
         ],
@@ -2151,7 +2151,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-dacia-dokker-manual",
             "count": 1
           }
         ],
@@ -2165,7 +2165,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-4",
+            "vehicle_type_id": "car-combustion-van-4-dacia-dokker-manual",
             "count": 1
           }
         ],
@@ -2179,7 +2179,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-2",
+            "vehicle_type_id": "car-combustion_diesel-van-2-dacia-dokker-manual",
             "count": 1
           }
         ],
@@ -2193,7 +2193,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-toyota-verso-s-manual",
             "count": 1
           }
         ],
@@ -2207,7 +2207,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-4",
+            "vehicle_type_id": "car-combustion-van-4-citroen-nemo-manual",
             "count": 1
           }
         ],
@@ -2221,7 +2221,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-dacia-dokker-manual",
             "count": 1
           }
         ],
@@ -2235,7 +2235,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-3",
+            "vehicle_type_id": "car-combustion-van-3-citroen-berlingo-manual",
             "count": 1
           }
         ],
@@ -2249,7 +2249,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-manual-nav",
             "count": 1
           }
         ],
@@ -2263,7 +2263,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual-nav",
             "count": 1
           }
         ],
@@ -2277,7 +2277,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-van-5",
+            "vehicle_type_id": "car-electric-van-5-citroen-e-berlingo-automatic-nav",
             "count": 1
           }
         ],
@@ -2291,7 +2291,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-manual",
             "count": 1
           }
         ],
@@ -2305,7 +2305,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-partner-manual-nav",
             "count": 1
           }
         ],
@@ -2319,7 +2319,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-van-5",
+            "vehicle_type_id": "car-electric-van-5-citroen-e-berlingo-automatic",
             "count": 1
           }
         ],
@@ -2333,7 +2333,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-kia-e-niro-automatic",
             "count": 1
           }
         ],
@@ -2347,7 +2347,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-nissan-leaf-automatic",
             "count": 1
           }
         ],
@@ -2361,7 +2361,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-volkswagen-id3-automatic-nav",
             "count": 1
           }
         ],
@@ -2375,7 +2375,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic",
             "count": 1
           }
         ],
@@ -2389,7 +2389,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-ix20-manual-nav",
             "count": 1
           }
         ],
@@ -2403,7 +2403,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-renault-megane-scenic-manual",
             "count": 1
           }
         ],
@@ -2417,7 +2417,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-7",
+            "vehicle_type_id": "car-combustion_diesel-passenger-7-ford-grand-c-max-manual",
             "count": 1
           }
         ],
@@ -2431,7 +2431,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-peugeot-207-manual",
             "count": 1
           }
         ],
@@ -2445,7 +2445,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-ford-grand-c-max-manual",
             "count": 1
           }
         ],
@@ -2459,7 +2459,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-3",
+            "vehicle_type_id": "car-combustion_diesel-van-3-peugeot-expert-manual",
             "count": 1
           }
         ],
@@ -2473,7 +2473,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-skoda-enyaq-automatic-nav",
             "count": 1
           }
         ],
@@ -2487,7 +2487,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-ford-mondeo-manual-nav",
             "count": 1
           }
         ],
@@ -2501,7 +2501,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual",
             "count": 1
           }
         ],
@@ -2515,7 +2515,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-combi-manual",
             "count": 1
           }
         ],
@@ -2529,7 +2529,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-combi-manual-nav",
             "count": 1
           }
         ],
@@ -2543,7 +2543,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-manual-nav",
             "count": 1
           }
         ],
@@ -2557,7 +2557,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual",
             "count": 1
           }
         ],
@@ -2571,7 +2571,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
             "count": 1
           }
         ],
@@ -2585,7 +2585,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-sandero-manual",
             "count": 1
           }
         ],
@@ -2599,7 +2599,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-fiat-qubo-manual",
             "count": 1
           }
         ],
@@ -2613,7 +2613,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-4",
+            "vehicle_type_id": "car-hybrid-passenger-4-fiat-500-manual",
             "count": 1
           }
         ],
@@ -2627,7 +2627,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-3",
+            "vehicle_type_id": "car-combustion-passenger-3-ford-fiesta-manual",
             "count": 1
           }
         ],
@@ -2641,7 +2641,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-fiat-tipo-manual-nav",
             "count": 1
           }
         ],
@@ -2655,7 +2655,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-5",
+            "vehicle_type_id": "car-hybrid-passenger-5-honda-civic-hybride-automatic-nav",
             "count": 1
           }
         ],
@@ -2669,7 +2669,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-7",
+            "vehicle_type_id": "car-combustion_diesel-van-7-toyota-proace-verso-automatic-nav",
             "count": 1
           }
         ],
@@ -2683,7 +2683,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-combi-manual",
             "count": 1
           }
         ],
@@ -2697,7 +2697,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
             "count": 1
           }
         ],
@@ -2711,7 +2711,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-dubbele-cabine-5pl-lichte-vracht-2-0-tdi-eu6-scr-bmt-1-manual",
             "count": 1
           }
         ],
@@ -2725,7 +2725,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-sandero-manual",
             "count": 1
           }
         ],
@@ -2739,7 +2739,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-van-5",
+            "vehicle_type_id": "car-electric-van-5-opel-combo-automatic",
             "count": 1
           }
         ],
@@ -2753,7 +2753,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-nissan-note-manual",
             "count": 1
           }
         ],
@@ -2767,7 +2767,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-4",
+            "vehicle_type_id": "car-hybrid-passenger-4-toyota-yaris-automatic",
             "count": 1
           }
         ],
@@ -2781,7 +2781,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-ford-focus-manual",
             "count": 1
           }
         ],
@@ -2795,7 +2795,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-7",
+            "vehicle_type_id": "car-combustion_diesel-passenger-7-citroen-c4-grand-spacetourer-automatic-nav",
             "count": 1
           }
         ],
@@ -2809,7 +2809,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-ford-b-max-manual-nav",
             "count": 1
           }
         ],
@@ -2823,7 +2823,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual",
             "count": 1
           }
         ],
@@ -2837,7 +2837,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-variant-manual-nav",
             "count": 1
           }
         ],
@@ -2851,7 +2851,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-tesla-model-y-wit-automatic-nav",
             "count": 1
           }
         ],
@@ -2865,7 +2865,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-maxi-manual",
             "count": 1
           }
         ],
@@ -2879,7 +2879,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volvo-v40-manual-nav",
             "count": 1
           }
         ],
@@ -2893,7 +2893,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-ford-fiesta-manual",
             "count": 1
           }
         ],
@@ -2907,7 +2907,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-manual",
             "count": 1
           }
         ],
@@ -2921,7 +2921,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-renault-kangoo-manual",
             "count": 1
           }
         ],
@@ -2935,7 +2935,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-citroen-c3-picasso-manual",
             "count": 1
           }
         ],
@@ -2949,7 +2949,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-3",
+            "vehicle_type_id": "car-combustion-passenger-3-toyota-aygo-manual",
             "count": 1
           }
         ],
@@ -2963,7 +2963,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-nissan-micra-manual",
             "count": 1
           }
         ],
@@ -2977,7 +2977,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-mercedes-a-manual",
             "count": 1
           }
         ],
@@ -2991,7 +2991,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-renault-kangoo-manual",
             "count": 1
           }
         ],
@@ -3005,7 +3005,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-ford-fiesta-manual",
             "count": 1
           }
         ],
@@ -3019,7 +3019,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual",
             "count": 1
           }
         ],
@@ -3033,7 +3033,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-manual-nav",
             "count": 1
           }
         ],
@@ -3047,7 +3047,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-variant-manual-nav",
             "count": 1
           }
         ],
@@ -3061,7 +3061,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-sportsvan-manual",
             "count": 1
           }
         ],
@@ -3075,7 +3075,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-tesla-model-3-automatic",
             "count": 1
           }
         ],
@@ -3089,7 +3089,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-partner-tepee-manual-nav",
             "count": 1
           }
         ],
@@ -3103,7 +3103,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-4",
+            "vehicle_type_id": "car-electric-passenger-4-dacia-spring-extreme-electric-65-ecosmart-automatic",
             "count": 1
           }
         ],
@@ -3117,7 +3117,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-7",
+            "vehicle_type_id": "car-combustion_diesel-van-7-renault-trafic-manual-nav",
             "count": 1
           }
         ],
@@ -3131,7 +3131,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-r5-automatic-nav",
             "count": 1
           }
         ],
@@ -3145,7 +3145,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-5",
+            "vehicle_type_id": "car-hybrid-passenger-5-honda-jazz-automatic",
             "count": 1
           }
         ],
@@ -3159,7 +3159,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual",
             "count": 1
           }
         ],
@@ -3173,7 +3173,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
             "count": 1
           }
         ],
@@ -3187,7 +3187,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-dacia-dokker-manual-nav",
             "count": 1
           }
         ],
@@ -3201,7 +3201,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-peugeot-208-manual",
             "count": 1
           }
         ],
@@ -3215,7 +3215,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-agila-manual",
             "count": 1
           }
         ],
@@ -3229,7 +3229,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-hyundai-kona-kauai-automatic-nav",
             "count": 1
           }
         ],
@@ -3243,7 +3243,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-opel-combo-manual",
             "count": 1
           }
         ],
@@ -3257,7 +3257,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-renault-clio-bros-manual",
             "count": 1
           }
         ],
@@ -3271,7 +3271,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-ford-fiesta-manual",
             "count": 1
           }
         ],
@@ -3285,7 +3285,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-manual-nav",
             "count": 1
           }
         ],
@@ -3299,7 +3299,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-honda-jazz-automatic",
             "count": 1
           }
         ],
@@ -3313,7 +3313,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-logan-mcv-sce-75-manual",
             "count": 1
           }
         ],
@@ -3327,7 +3327,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-seat-ibiza-manual",
             "count": 1
           }
         ],
@@ -3341,7 +3341,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-manual-nav",
             "count": 1
           }
         ],
@@ -3355,7 +3355,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-3-automatic-nav",
             "count": 1
           }
         ],
@@ -3369,7 +3369,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
             "count": 1
           }
         ],
@@ -3383,7 +3383,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-rifter-manual-nav",
             "count": 1
           }
         ],
@@ -3397,7 +3397,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-10-1-0-limited-edition-66m5-manual",
             "count": 1
           }
         ],
@@ -3411,7 +3411,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-renault-clio-manual",
             "count": 1
           }
         ],
@@ -3425,7 +3425,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-rifter-manual",
             "count": 1
           }
         ],
@@ -3439,7 +3439,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual",
             "count": 1
           }
         ],
@@ -3453,7 +3453,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-new-sandero-manual",
             "count": 1
           }
         ],
@@ -3467,7 +3467,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-passat-manual",
             "count": 1
           }
         ],
@@ -3481,7 +3481,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-manual",
             "count": 1
           }
         ],
@@ -3495,7 +3495,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-8",
+            "vehicle_type_id": "car-combustion_diesel-passenger-8-renault-trafic-passenger-personenwagen-8-zitplaatsen-manual-nav",
             "count": 1
           }
         ],
@@ -3509,7 +3509,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-7",
+            "vehicle_type_id": "car-combustion-van-7-volkswagen-caddy-maxi-automatic",
             "count": 1
           }
         ],
@@ -3523,7 +3523,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-manual-nav",
             "count": 1
           }
         ],
@@ -3537,7 +3537,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-5",
+            "vehicle_type_id": "car-hybrid-passenger-5-toyota-yaris-hybride-automatic",
             "count": 1
           }
         ],
@@ -3551,7 +3551,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-roomster-manual",
             "count": 1
           }
         ],
@@ -3565,7 +3565,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual-nav",
             "count": 1
           }
         ],
@@ -3579,7 +3579,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-kia-eniro-automatic-nav",
             "count": 1
           }
         ],
@@ -3593,7 +3593,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-sandero-manual",
             "count": 1
           }
         ],
@@ -3607,7 +3607,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-3",
+            "vehicle_type_id": "car-combustion_diesel-van-3-citroen-jumpy-manual-nav",
             "count": 1
           }
         ],
@@ -3621,7 +3621,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-kamiq-manual",
             "count": 1
           }
         ],
@@ -3635,7 +3635,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual",
             "count": 1
           }
         ],
@@ -3649,7 +3649,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-manual",
             "count": 1
           }
         ],
@@ -3663,7 +3663,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-2",
+            "vehicle_type_id": "car-combustion-van-2-volkswagen-caddy-manual",
             "count": 1
           }
         ],
@@ -3677,7 +3677,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-4",
+            "vehicle_type_id": "car-electric-passenger-4-dacia-spring-automatic",
             "count": 1
           }
         ],
@@ -3691,7 +3691,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual-nav",
             "count": 1
           }
         ],
@@ -3705,7 +3705,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-sandero-stepway-manual-nav",
             "count": 1
           }
         ],
@@ -3719,7 +3719,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-automatic-nav",
             "count": 1
           }
         ],
@@ -3733,7 +3733,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-manual",
             "count": 1
           }
         ],
@@ -3747,7 +3747,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-2",
+            "vehicle_type_id": "car-combustion-passenger-2-mercedes-benz-a-170-manual",
             "count": 1
           }
         ],
@@ -3761,7 +3761,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-partner-tepee-manual",
             "count": 1
           }
         ],
@@ -3775,7 +3775,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-volvo-v60-d2-kinetic-eco-manual-nav",
             "count": 1
           }
         ],
@@ -3789,7 +3789,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volvo-v40-automatic",
             "count": 1
           }
         ],
@@ -3803,7 +3803,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-hyundai-i30-manual",
             "count": 1
           }
         ],
@@ -3817,7 +3817,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-kia-sportage-automatic-nav",
             "count": 1
           }
         ],
@@ -3831,7 +3831,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-kia-cee-d-sw-manual",
             "count": 1
           }
         ],
@@ -3845,7 +3845,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-kia-rio-manual",
             "count": 1
           }
         ],
@@ -3859,7 +3859,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-renault-grand-scenic-manual-nav",
             "count": 1
           }
         ],
@@ -3873,7 +3873,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-fiat500-fiat500-manual",
             "count": 1
           }
         ],
@@ -3887,7 +3887,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-polo-manual",
             "count": 1
           }
         ],
@@ -3901,7 +3901,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-bayon-automatic",
             "count": 1
           }
         ],
@@ -3915,7 +3915,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-citroen-berlingo-multispace-manual",
             "count": 1
           }
         ],
@@ -3929,7 +3929,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-7",
+            "vehicle_type_id": "car-hybrid-passenger-7-toyota-prius-automatic-nav",
             "count": 1
           }
         ],
@@ -3943,7 +3943,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-ix20-manual-nav",
             "count": 1
           }
         ],
@@ -3957,7 +3957,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-3-automatic-nav",
             "count": 1
           }
         ],
@@ -3971,7 +3971,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-renault-clio-grandtour-iv-manual-nav",
             "count": 1
           }
         ],
@@ -3985,7 +3985,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-lancia-ypsilon-manual",
             "count": 1
           }
         ],
@@ -3999,7 +3999,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-fiat-500l-trekking-beats-1-6-mjet-105-hp-manual",
             "count": 1
           }
         ],
@@ -4013,7 +4013,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-9",
+            "vehicle_type_id": "car-combustion_diesel-van-9-renault-trafic-manual-nav",
             "count": 1
           }
         ],
@@ -4027,7 +4027,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-4",
+            "vehicle_type_id": "car-electric-passenger-4-zoe-intens-automatic",
             "count": 1
           }
         ],
@@ -4041,7 +4041,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-nissan-leaf-40kwh-automatic-nav",
             "count": 1
           }
         ],
@@ -4055,7 +4055,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-touran-manual-nav",
             "count": 1
           }
         ],
@@ -4069,7 +4069,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-nissan-leaf-automatic",
             "count": 1
           }
         ],
@@ -4083,7 +4083,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-4",
+            "vehicle_type_id": "car-hybrid-passenger-4-fiat-500-312-manual",
             "count": 1
           }
         ],
@@ -4097,7 +4097,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-astra-ab-hatchback-manual",
             "count": 1
           }
         ],
@@ -4111,7 +4111,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-polo-manual",
             "count": 1
           }
         ],
@@ -4125,7 +4125,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
             "count": 1
           }
         ],
@@ -4139,7 +4139,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-astra-manual",
             "count": 1
           }
         ],
@@ -4153,7 +4153,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-ford-c-max-manual-nav",
             "count": 1
           }
         ],
@@ -4167,7 +4167,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-manual-nav",
             "count": 1
           }
         ],
@@ -4181,7 +4181,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-peugeot-108-manual-nav",
             "count": 1
           }
         ],
@@ -4195,7 +4195,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i-10-manual",
             "count": 1
           }
         ],
@@ -4209,7 +4209,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-3",
+            "vehicle_type_id": "car-combustion_diesel-van-3-peugeot-expert-l2h1-manual-nav",
             "count": 1
           }
         ],
@@ -4223,7 +4223,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i30-manual",
             "count": 1
           }
         ],
@@ -4237,7 +4237,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volvo-v40-manual",
             "count": 1
           }
         ],
@@ -4251,7 +4251,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-opel-zafira-tourer-2-0-cdti-cosmo-manual-nav",
             "count": 1
           }
         ],
@@ -4265,7 +4265,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual",
             "count": 1
           }
         ],
@@ -4279,7 +4279,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-astra-manual",
             "count": 1
           }
         ],
@@ -4293,7 +4293,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-seat-arona-manual-nav",
             "count": 1
           }
         ],
@@ -4307,7 +4307,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-manual-nav",
             "count": 1
           }
         ],
@@ -4321,7 +4321,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-renault-scenic-manual-nav",
             "count": 1
           }
         ],
@@ -4335,7 +4335,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-4-pro-150-automatic-nav",
             "count": 1
           }
         ],
@@ -4349,7 +4349,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-7",
+            "vehicle_type_id": "car-combustion-van-7-volkswagen-caddy-maxi-manual",
             "count": 1
           }
         ],
@@ -4363,7 +4363,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-mg-szs1-manual",
             "count": 1
           }
         ],
@@ -4377,7 +4377,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-nissan-micra-manual",
             "count": 1
           }
         ],
@@ -4391,7 +4391,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-opel-zafira-manual-nav",
             "count": 1
           }
         ],
@@ -4405,7 +4405,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-1-2-tsi-trendline-manual",
             "count": 1
           }
         ],
@@ -4419,7 +4419,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-dacia-lodgy-manual-nav",
             "count": 1
           }
         ],
@@ -4433,7 +4433,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-picasso-c3-manual",
             "count": 1
           }
         ],
@@ -4447,7 +4447,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-van-5",
+            "vehicle_type_id": "car-electric-van-5-peugeot-partner-full-electric-automatic",
             "count": 1
           }
         ],
@@ -4461,7 +4461,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-toyota-yaris-automatic",
             "count": 1
           }
         ],
@@ -4475,7 +4475,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i30-manual-nav",
             "count": 1
           }
         ],
@@ -4489,7 +4489,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-renault-kangoo-manual",
             "count": 1
           }
         ],
@@ -4503,7 +4503,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-ford-c-max-1-6-duratec-5-deur-manual",
             "count": 1
           }
         ],
@@ -4517,7 +4517,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-7",
+            "vehicle_type_id": "car-combustion-van-7-volkswagen-caddy-maxi-manual-nav",
             "count": 1
           }
         ],
@@ -4531,7 +4531,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-logan-mcv-manual-nav",
             "count": 1
           }
         ],
@@ -4545,7 +4545,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-kia-cee-d-manual-nav",
             "count": 1
           }
         ],
@@ -4559,7 +4559,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-5",
+            "vehicle_type_id": "car-hybrid-passenger-5-toyota-yaris-automatic-nav",
             "count": 1
           }
         ],
@@ -4573,7 +4573,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-meriva-manual",
             "count": 1
           }
         ],
@@ -4587,7 +4587,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-mg-mg5-automatic-nav",
             "count": 1
           }
         ],
@@ -4601,7 +4601,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-plug_in_hybrid-passenger-5",
+            "vehicle_type_id": "car-plug_in_hybrid-passenger-5-mg-mg-mg-rx6-plugin-hybride-automatic-nav",
             "count": 1
           }
         ],
@@ -4615,7 +4615,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-kia-ceed-manual",
             "count": 1
           }
         ],
@@ -4629,7 +4629,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-nissan-micra-acetaat-manual-nav",
             "count": 1
           }
         ],
@@ -4643,7 +4643,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-mercedes-a-150-manual",
             "count": 1
           }
         ],
@@ -4657,7 +4657,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-nissan-micra-manual",
             "count": 1
           }
         ],
@@ -4671,7 +4671,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-manual-nav",
             "count": 1
           }
         ],
@@ -4685,7 +4685,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-picasso-manual",
             "count": 1
           }
         ],
@@ -4699,7 +4699,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-renault-clio-manual-nav",
             "count": 1
           }
         ],
@@ -4713,7 +4713,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-ambition-manual",
             "count": 1
           }
         ],
@@ -4727,7 +4727,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c4-picasso-manual-nav",
             "count": 1
           }
         ],
@@ -4741,7 +4741,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-karoq-automatic-nav",
             "count": 1
           }
         ],
@@ -4755,7 +4755,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-scala-manual-nav",
             "count": 1
           }
         ],
@@ -4769,7 +4769,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-toyota-aygo-automatic",
             "count": 1
           }
         ],
@@ -4783,7 +4783,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-mini-mini-1-6i-cooper-manual",
             "count": 1
           }
         ],
@@ -4797,7 +4797,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i30-manual",
             "count": 1
           }
         ],
@@ -4811,7 +4811,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-renault-clio-manual",
             "count": 1
           }
         ],
@@ -4825,7 +4825,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-mokka-automatic-nav",
             "count": 1
           }
         ],
@@ -4839,7 +4839,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-6",
+            "vehicle_type_id": "car-combustion_diesel-van-6-opel-vivaro-manual",
             "count": 1
           }
         ],
@@ -4853,7 +4853,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-kona-kauai-manual-nav",
             "count": 1
           }
         ],
@@ -4867,7 +4867,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-3-automatic-nav",
             "count": 1
           }
         ],
@@ -4881,7 +4881,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-nissan-nv200-manual-nav",
             "count": 1
           }
         ],
@@ -4895,7 +4895,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-3-automatic-nav",
             "count": 1
           }
         ],
@@ -4909,7 +4909,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-volkswagen-up-manual",
             "count": 1
           }
         ],
@@ -4923,7 +4923,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-partner-manual",
             "count": 1
           }
         ],
@@ -4937,7 +4937,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual",
             "count": 1
           }
         ],
@@ -4951,7 +4951,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-volkswagen-polo-manual",
             "count": 1
           }
         ],
@@ -4965,7 +4965,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-kona-manual",
             "count": 1
           }
         ],
@@ -4979,7 +4979,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-4",
+            "vehicle_type_id": "car-electric-passenger-4-seat-mii-electric-plus-automatic",
             "count": 1
           }
         ],
@@ -4993,7 +4993,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-dacia-lodgy-manual-nav",
             "count": 1
           }
         ],
@@ -5007,7 +5007,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-3-automatic-nav",
             "count": 1
           }
         ],
@@ -5021,7 +5021,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-manual",
             "count": 1
           }
         ],
@@ -5035,7 +5035,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-toyota-aygo-automatic",
             "count": 1
           }
         ],
@@ -5049,7 +5049,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i10-1-0-manual",
             "count": 1
           }
         ],
@@ -5063,7 +5063,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-peugeot-208-manual",
             "count": 1
           }
         ],
@@ -5077,7 +5077,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-peugeot-208-manual",
             "count": 1
           }
         ],
@@ -5091,7 +5091,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-tesla-model-y-automatic-nav",
             "count": 1
           }
         ],
@@ -5105,7 +5105,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-sandero-manual",
             "count": 1
           }
         ],
@@ -5119,7 +5119,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-nissan-leaf-automatic-nav",
             "count": 1
           }
         ],
@@ -5133,7 +5133,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-5",
+            "vehicle_type_id": "car-combustion-5-opel-grandland-x-manual",
             "count": 1
           }
         ],
@@ -5147,7 +5147,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-seat-leon-manual",
             "count": 1
           }
         ],
@@ -5161,7 +5161,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-renault-megane-scenic-manual",
             "count": 1
           }
         ],
@@ -5175,7 +5175,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-break-manual-nav",
             "count": 1
           }
         ],
@@ -5189,7 +5189,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-nissan-note-manual-nav",
             "count": 1
           }
         ],
@@ -5203,7 +5203,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-automatic",
             "count": 1
           }
         ],
@@ -5217,7 +5217,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-skoda-octavia-automatic",
             "count": 1
           }
         ],
@@ -5231,7 +5231,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-automatic-nav",
             "count": 1
           }
         ],
@@ -5245,7 +5245,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-peugeot-308-sw-manual-nav",
             "count": 1
           }
         ],
@@ -5259,7 +5259,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-renault-clio-manual",
             "count": 1
           }
         ],
@@ -5273,7 +5273,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-tesla-model-3-automatic-nav",
             "count": 1
           }
         ],
@@ -5287,7 +5287,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-fiat-500l-manual-nav",
             "count": 1
           }
         ],
@@ -5301,7 +5301,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-nissan-townstar-manual",
             "count": 1
           }
         ],
@@ -5315,7 +5315,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-opel-zafira-tourer-manual",
             "count": 1
           }
         ],
@@ -5329,7 +5329,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-manual",
             "count": 1
           }
         ],
@@ -5343,7 +5343,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-astra-manual",
             "count": 1
           }
         ],
@@ -5357,7 +5357,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-opel-astra-manual",
             "count": 1
           }
         ],
@@ -5371,7 +5371,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-opel-combo-manual-nav",
             "count": 1
           }
         ],
@@ -5385,7 +5385,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-manual",
             "count": 1
           }
         ],
@@ -5399,7 +5399,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-opel-zafira-automatic",
             "count": 1
           }
         ],
@@ -5413,7 +5413,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-opel-meriva-automatic-diesel-automatic",
             "count": 1
           }
         ],
@@ -5427,7 +5427,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-opel-e-frontera-44-2-kwh-gs-automatic-nav",
             "count": 1
           }
         ],
@@ -5441,7 +5441,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-5",
+            "vehicle_type_id": "car-hybrid-passenger-5-toyota-auris-automatic-nav",
             "count": 1
           }
         ],
@@ -5455,7 +5455,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-manual",
             "count": 1
           }
         ],
@@ -5469,7 +5469,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-toyota-verso-manual-nav",
             "count": 1
           }
         ],
@@ -5483,7 +5483,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-crossland-x-innovation-automatic-nav",
             "count": 1
           }
         ],
@@ -5497,7 +5497,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-partner-manual",
             "count": 1
           }
         ],
@@ -5511,7 +5511,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c4-picasso-manual-nav",
             "count": 1
           }
         ],
@@ -5525,7 +5525,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-zafira-tourer-manual-nav",
             "count": 1
           }
         ],
@@ -5539,7 +5539,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-fiat-panda-manual",
             "count": 1
           }
         ],
@@ -5553,7 +5553,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-kia-rio-manual-nav",
             "count": 1
           }
         ],
@@ -5567,7 +5567,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-renault-kangoo-1-2-tce-limited-manual",
             "count": 1
           }
         ],
@@ -5581,7 +5581,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-peugeot-partner-tepee-manual",
             "count": 1
           }
         ],
@@ -5595,7 +5595,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-partner-manual",
             "count": 1
           }
         ],
@@ -5609,7 +5609,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-partner-tepee-manual",
             "count": 1
           }
         ],
@@ -5623,7 +5623,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-passat-manual-nav",
             "count": 1
           }
         ],
@@ -5637,7 +5637,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-partner-manual-nav",
             "count": 1
           }
         ],
@@ -5651,7 +5651,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-fiat-panda-manual",
             "count": 1
           }
         ],
@@ -5665,7 +5665,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual",
             "count": 1
           }
         ],
@@ -5679,7 +5679,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-vp-manual",
             "count": 1
           }
         ],
@@ -5693,7 +5693,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-manual",
             "count": 1
           }
         ],
@@ -5707,7 +5707,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-fiat-panda-manual",
             "count": 1
           }
         ],
@@ -5721,7 +5721,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-7",
+            "vehicle_type_id": "car-combustion_diesel-passenger-7-peugeot-5008-automatic-nav",
             "count": 1
           }
         ],
@@ -5735,7 +5735,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-peugeot-2008-active-pack-automatic-automatic-nav",
             "count": 1
           }
         ],
@@ -5749,7 +5749,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-peugeot-208-tdi-manual",
             "count": 1
           }
         ],
@@ -5763,7 +5763,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-peugeot-208-manual",
             "count": 1
           }
         ],
@@ -5777,7 +5777,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-peugeot-308sw-1-5-hdi-allure-manual-nav",
             "count": 1
           }
         ],
@@ -5791,7 +5791,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-rifter-manual",
             "count": 1
           }
         ],
@@ -5805,7 +5805,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-peugeot-partner-manual-nav",
             "count": 1
           }
         ],
@@ -5819,7 +5819,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-peugeot-208-1-2-style-manual",
             "count": 1
           }
         ],
@@ -5833,7 +5833,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-peugeot-207-manual",
             "count": 1
           }
         ],
@@ -5847,7 +5847,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-kia-new-picanto-manual",
             "count": 1
           }
         ],
@@ -5861,7 +5861,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c4-grand-picasso-1-6-manual",
             "count": 1
           }
         ],
@@ -5875,7 +5875,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-4",
+            "vehicle_type_id": "car-hybrid-passenger-4-toyota-prius-automatic",
             "count": 1
           }
         ],
@@ -5889,7 +5889,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-r110-41kwh-200-250km-rijbereik-max-22kw-laden-automatic-nav",
             "count": 1
           }
         ],
@@ -5903,7 +5903,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-new-zoe-automatic-nav",
             "count": 1
           }
         ],
@@ -5917,7 +5917,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-volkswagen-polo-manual",
             "count": 1
           }
         ],
@@ -5931,7 +5931,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-polo-manual",
             "count": 1
           }
         ],
@@ -5945,7 +5945,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-polo-manual",
             "count": 1
           }
         ],
@@ -5959,7 +5959,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-toyota-bz4x-automatic-nav",
             "count": 1
           }
         ],
@@ -5973,7 +5973,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-3",
+            "vehicle_type_id": "car-combustion-passenger-3-dacia-duster-manual-nav",
             "count": 1
           }
         ],
@@ -5987,7 +5987,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-7",
+            "vehicle_type_id": "car-combustion-van-7-volkswagen-caddy-max-manual",
             "count": 1
           }
         ],
@@ -6001,7 +6001,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-peugeot-partner-tepee-manual",
             "count": 1
           }
         ],
@@ -6015,7 +6015,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-citroen-berlingo-manual-nav",
             "count": 1
           }
         ],
@@ -6029,7 +6029,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c4-cactus-manual",
             "count": 1
           }
         ],
@@ -6043,7 +6043,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-dongfeng-box-automatic",
             "count": 1
           }
         ],
@@ -6057,7 +6057,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-peugeot-partner-manual",
             "count": 1
           }
         ],
@@ -6071,7 +6071,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-van-5",
+            "vehicle_type_id": "car-electric-van-5-citroen-berlingo-automatic-nav",
             "count": 1
           }
         ],
@@ -6085,11 +6085,11 @@
         "num_vehicles_available": 2,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-7",
+            "vehicle_type_id": "car-combustion_diesel-passenger-7-ford-galaxy-automatic-nav",
             "count": 1
           },
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-megane-e-tech-automatic",
             "count": 1
           }
         ],
@@ -6103,7 +6103,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-kia-e-niro-64-8-kwh-pure-automatic",
             "count": 1
           }
         ],
@@ -6117,7 +6117,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-audi-q2-manual-nav",
             "count": 1
           }
         ],
@@ -6131,7 +6131,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-manual-nav",
             "count": 1
           }
         ],
@@ -6145,7 +6145,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-huyndai-i20-manual",
             "count": 1
           }
         ],
@@ -6159,7 +6159,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-ford-focus-mk3-manual",
             "count": 1
           }
         ],
@@ -6173,7 +6173,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-suzuki-swift-manual",
             "count": 1
           }
         ],
@@ -6187,7 +6187,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-polo-trendline-1-0-manual",
             "count": 1
           }
         ],
@@ -6201,7 +6201,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-logan-mcv-manual-nav",
             "count": 1
           }
         ],
@@ -6215,7 +6215,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-renault-megane-manual",
             "count": 1
           }
         ],
@@ -6229,7 +6229,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-renault-captur-automatic-nav",
             "count": 1
           }
         ],
@@ -6243,7 +6243,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-peugot-rifter-automatic",
             "count": 1
           }
         ],
@@ -6257,7 +6257,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-variant-manual",
             "count": 1
           }
         ],
@@ -6271,11 +6271,11 @@
         "num_vehicles_available": 2,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-renault-clio-manual",
             "count": 1
           },
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual",
             "count": 1
           }
         ],
@@ -6289,7 +6289,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-kia-rio-manual-nav",
             "count": 1
           }
         ],
@@ -6303,7 +6303,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-kia-rio-manual",
             "count": 1
           }
         ],
@@ -6317,7 +6317,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-kia-e-niro-automatic",
             "count": 1
           }
         ],
@@ -6331,7 +6331,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-nissan-note-manual-nav",
             "count": 1
           }
         ],
@@ -6345,7 +6345,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-fiat-qubo-manual-nav",
             "count": 1
           }
         ],
@@ -6359,7 +6359,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-renault-kangoo-automatic",
             "count": 1
           }
         ],
@@ -6373,7 +6373,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-7",
+            "vehicle_type_id": "car-combustion-van-7-volkswagen-caddy-maxi-manual",
             "count": 1
           }
         ],
@@ -6387,7 +6387,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-suzuki-swift-manual",
             "count": 1
           }
         ],
@@ -6401,7 +6401,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-ford-fiesta-manual",
             "count": 1
           }
         ],
@@ -6415,7 +6415,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-3",
+            "vehicle_type_id": "car-combustion_diesel-van-3-citroen-berlingo-manual",
             "count": 1
           }
         ],
@@ -6429,7 +6429,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-volkswagen-caddy-maxi-manual-nav",
             "count": 1
           }
         ],
@@ -6443,7 +6443,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-44kwh-automatic-nav",
             "count": 1
           }
         ],
@@ -6457,7 +6457,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-toyota-auris-manual",
             "count": 1
           }
         ],
@@ -6471,7 +6471,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-peugeot-partner-manual",
             "count": 1
           }
         ],
@@ -6485,7 +6485,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-2",
+            "vehicle_type_id": "car-combustion-van-2-ford-transit-courier-manual-nav",
             "count": 1
           }
         ],
@@ -6499,7 +6499,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-sportsvan-automatic",
             "count": 1
           }
         ],
@@ -6513,7 +6513,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c4-cactus-manual",
             "count": 1
           }
         ],
@@ -6527,7 +6527,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual",
             "count": 1
           }
         ],
@@ -6541,7 +6541,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-sandero-manual-nav",
             "count": 1
           }
         ],
@@ -6555,7 +6555,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-1-2-puretech-83-s-s-bvm-live-manual-nav",
             "count": 1
           }
         ],
@@ -6569,7 +6569,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-max-tramper-manual",
             "count": 1
           }
         ],
@@ -6583,7 +6583,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-7",
+            "vehicle_type_id": "car-combustion-van-7-peugeot-rifter-active-long-7pl-automatic",
             "count": 1
           }
         ],
@@ -6597,7 +6597,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
             "count": 1
           }
         ],
@@ -6611,7 +6611,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-volkswagen-polo-manual-nav",
             "count": 1
           }
         ],
@@ -6625,7 +6625,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-seat-ibiza-manual-nav",
             "count": 1
           }
         ],
@@ -6639,7 +6639,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-5",
+            "vehicle_type_id": "car-hybrid-passenger-5-seat-leon-st-manual",
             "count": 1
           }
         ],
@@ -6653,7 +6653,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-firefly-firefly-automatic-nav",
             "count": 1
           }
         ],
@@ -6667,7 +6667,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-5",
+            "vehicle_type_id": "car-hybrid-passenger-5-toyota-corolla-automatic",
             "count": 1
           }
         ],
@@ -6681,7 +6681,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-dacia-jogger-manual",
             "count": 1
           }
         ],
@@ -6695,7 +6695,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-suzuki-swift-manual-nav",
             "count": 1
           }
         ],
@@ -6709,7 +6709,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-peugeot-e208-automatic",
             "count": 1
           }
         ],
@@ -6723,7 +6723,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-rapid-automatic",
             "count": 1
           }
         ],
@@ -6737,7 +6737,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-peugeot-e-208-automatic",
             "count": 1
           }
         ],
@@ -6751,7 +6751,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-renault-kangoo-automatic",
             "count": 1
           }
         ],
@@ -6765,7 +6765,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-peugeot-208-hatchback-5-deurs-manual",
             "count": 1
           }
         ],
@@ -6779,7 +6779,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-multispace-manual",
             "count": 1
           }
         ],
@@ -6793,7 +6793,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-manual-nav",
             "count": 1
           }
         ],
@@ -6807,7 +6807,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-peugeot-308-automatic-nav",
             "count": 1
           }
         ],
@@ -6821,7 +6821,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-dacia-spring-automatic",
             "count": 1
           }
         ],
@@ -6835,7 +6835,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-7",
+            "vehicle_type_id": "car-combustion_diesel-passenger-7-citroen-c4-spacetourer-automatic-nav",
             "count": 1
           }
         ],
@@ -6849,7 +6849,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-ford-fiesta-manual",
             "count": 1
           }
         ],
@@ -6863,7 +6863,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-kia-ceed-manual",
             "count": 1
           }
         ],
@@ -6877,7 +6877,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-ford-b-max-manual",
             "count": 1
           }
         ],
@@ -6891,7 +6891,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-manual-nav",
             "count": 1
           }
         ],
@@ -6905,7 +6905,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-tesla-model-3-sr-automatic-nav",
             "count": 1
           }
         ],
@@ -6919,7 +6919,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-automatic",
             "count": 1
           }
         ],
@@ -6933,7 +6933,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
             "count": 1
           }
         ],
@@ -6947,7 +6947,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-suzuki-ignis-automatic-nav",
             "count": 1
           }
         ],
@@ -6961,7 +6961,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-plug_in_hybrid-van-5",
+            "vehicle_type_id": "car-plug_in_hybrid-van-5-volkswagen-caddy-automatic",
             "count": 1
           }
         ],
@@ -6975,7 +6975,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-renault-talisman-break-manual-nav",
             "count": 1
           }
         ],
@@ -6989,7 +6989,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-7",
+            "vehicle_type_id": "car-combustion_diesel-van-7-opel-combo-automatic-nav",
             "count": 1
           }
         ],
@@ -7003,7 +7003,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-tesla-model-3-automatic-nav",
             "count": 1
           }
         ],
@@ -7017,7 +7017,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-tesla-model-y-automatic-nav",
             "count": 1
           }
         ],
@@ -7031,7 +7031,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-renault-kangoo-manual",
             "count": 1
           }
         ],
@@ -7045,7 +7045,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
             "count": 1
           }
         ],
@@ -7059,7 +7059,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-manual",
             "count": 1
           }
         ],
@@ -7073,7 +7073,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i10-manual",
             "count": 1
           }
         ],
@@ -7087,7 +7087,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-combi-automatic",
             "count": 1
           }
         ],
@@ -7101,7 +7101,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-meriva-manual-nav",
             "count": 1
           }
         ],
@@ -7115,7 +7115,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-fiat-qubo-manual",
             "count": 1
           }
         ],
@@ -7129,7 +7129,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-tiguan-manual",
             "count": 1
           }
         ],
@@ -7143,7 +7143,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-tiguan-manual-nav",
             "count": 1
           }
         ],
@@ -7157,7 +7157,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-coupe-comfort-t-gdi-100-manual-nav",
             "count": 1
           }
         ],
@@ -7171,7 +7171,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-partner-tepee-manual",
             "count": 1
           }
         ],
@@ -7185,7 +7185,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-renault-twingo-manual",
             "count": 1
           }
         ],
@@ -7199,7 +7199,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-toyota-corolla-manual",
             "count": 1
           }
         ],
@@ -7213,7 +7213,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-7",
+            "vehicle_type_id": "car-combustion_diesel-van-7-volkswagen-caddy-manual-nav",
             "count": 1
           }
         ],
@@ -7227,7 +7227,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-insignia-grand-sport-manual-nav",
             "count": 1
           }
         ],
@@ -7241,7 +7241,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-fiat-500x-automatic-nav",
             "count": 1
           }
         ],
@@ -7255,7 +7255,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-volkswagen-touran-manual-nav",
             "count": 1
           }
         ],
@@ -7269,7 +7269,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-touran-manual",
             "count": 1
           }
         ],
@@ -7283,7 +7283,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-toyota-yaris-automatic",
             "count": 1
           }
         ],
@@ -7297,7 +7297,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-toyota-verso-s-manual",
             "count": 1
           }
         ],
@@ -7311,7 +7311,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual",
             "count": 1
           }
         ],
@@ -7325,7 +7325,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-byd-seal-u-automatic-nav",
             "count": 1
           }
         ],
@@ -7339,7 +7339,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-peugeot-partner-manual",
             "count": 1
           }
         ],
@@ -7353,7 +7353,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-5",
+            "vehicle_type_id": "car-hybrid-passenger-5-toyota-auris-sports-touring-automatic",
             "count": 1
           }
         ],
@@ -7367,7 +7367,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-5",
+            "vehicle_type_id": "car-hybrid-passenger-5-toyota-auris-touring-hybride-automatic",
             "count": 1
           }
         ],
@@ -7381,7 +7381,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-aircross-manual",
             "count": 1
           }
         ],
@@ -7395,7 +7395,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i10-manual",
             "count": 1
           }
         ],
@@ -7409,7 +7409,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-3-automatic-nav",
             "count": 1
           }
         ],
@@ -7423,7 +7423,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-toyoya-aygo-manual",
             "count": 1
           }
         ],
@@ -7437,7 +7437,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-volkswagen-up-manual",
             "count": 1
           }
         ],
@@ -7451,7 +7451,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-volvo-v40-manual-nav",
             "count": 1
           }
         ],
@@ -7465,7 +7465,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-volvo-v50-manual-nav",
             "count": 1
           }
         ],
@@ -7479,7 +7479,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-sportsvan-manual",
             "count": 1
           }
         ],
@@ -7493,7 +7493,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual",
             "count": 1
           }
         ],
@@ -7507,7 +7507,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-golf-sportsvan-manual-nav",
             "count": 1
           }
         ],
@@ -7521,7 +7521,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-renault-scenic-scenic-manual-nav",
             "count": 1
           }
         ],
@@ -7535,7 +7535,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-peugeot-partner-manual",
             "count": 1
           }
         ],
@@ -7549,7 +7549,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-kombi-automatic",
             "count": 1
           }
         ],
@@ -7563,7 +7563,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-5",
+            "vehicle_type_id": "car-combustion_diesel-van-5-citroen-berlingo-manual-nav",
             "count": 1
           }
         ],
@@ -7577,7 +7577,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-peugeot-308-manual-nav",
             "count": 1
           }
         ],
@@ -7591,7 +7591,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-opel-zafira-manual-nav",
             "count": 1
           }
         ],
@@ -7605,7 +7605,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-hyundai-i-120-manual",
             "count": 1
           }
         ],
@@ -7619,7 +7619,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-volkswagen-up-manual",
             "count": 1
           }
         ],
@@ -7633,7 +7633,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-volvo-v40-cross-country-manual-nav",
             "count": 1
           }
         ],
@@ -7647,7 +7647,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volvo-xc40-automatic-nav",
             "count": 1
           }
         ],
@@ -7661,7 +7661,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-2",
+            "vehicle_type_id": "car-combustion-van-2-fiat-doblo-maxi-manual",
             "count": 1
           }
         ],
@@ -7675,7 +7675,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-manual-nav",
             "count": 1
           }
         ],
@@ -7689,7 +7689,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-volvo-ex30-automatic-nav",
             "count": 1
           }
         ],
@@ -7703,7 +7703,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-mercedes-a-160-cdi-manual",
             "count": 1
           }
         ],
@@ -7717,7 +7717,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-tesla-model-y-automatic-nav",
             "count": 1
           }
         ],
@@ -7731,7 +7731,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-passat-manual",
             "count": 1
           }
         ],
@@ -7745,7 +7745,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-volkswagen-touran-automatic-nav",
             "count": 1
           }
         ],
@@ -7759,7 +7759,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-break-manual",
             "count": 1
           }
         ],
@@ -7773,7 +7773,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-8",
+            "vehicle_type_id": "car-combustion_diesel-van-8-citroen-spacetourer-manual",
             "count": 1
           }
         ],
@@ -7787,7 +7787,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-skoda-roomster-manual-nav",
             "count": 1
           }
         ],
@@ -7801,7 +7801,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-2",
+            "vehicle_type_id": "car-combustion-van-2-opel-combo-d-van-manual",
             "count": 1
           }
         ],
@@ -7815,7 +7815,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-7",
+            "vehicle_type_id": "car-combustion-van-7-opel-combo-life-7pl-manual-nav",
             "count": 1
           }
         ],
@@ -7829,7 +7829,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-4",
+            "vehicle_type_id": "car-electric-passenger-4-renault-zoe-automatic",
             "count": 1
           }
         ],
@@ -7843,7 +7843,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-7",
+            "vehicle_type_id": "car-combustion_diesel-passenger-7-peugeot-5008-manual-nav",
             "count": 1
           }
         ],
@@ -7857,7 +7857,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-crossland-x-manual",
             "count": 1
           }
         ],
@@ -7871,7 +7871,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-manual-nav",
             "count": 1
           }
         ],
@@ -7885,7 +7885,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-toyota-iq-manual",
             "count": 1
           }
         ],
@@ -7899,7 +7899,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-3",
+            "vehicle_type_id": "car-combustion_diesel-van-3-peugeot-expert-manual-nav",
             "count": 1
           }
         ],
@@ -7913,7 +7913,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-van-2",
+            "vehicle_type_id": "car-electric-van-2-renault-kangoo-ze-automatic",
             "count": 1
           }
         ],
@@ -7927,7 +7927,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-4",
+            "vehicle_type_id": "car-combustion-passenger-4-hyundai-i20-3deurs-manual",
             "count": 1
           }
         ],
@@ -7941,7 +7941,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-fiat-doblo-easy-1-4tjet-cng-120pk-manual",
             "count": 1
           }
         ],
@@ -7955,7 +7955,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-nissan-primera-manual",
             "count": 1
           }
         ],
@@ -7969,7 +7969,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-toyota-yaris-manual",
             "count": 1
           }
         ],
@@ -7983,7 +7983,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-skoda-roomster-manual",
             "count": 1
           }
         ],
@@ -7997,7 +7997,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-opel-zafira-manual-nav",
             "count": 1
           }
         ],
@@ -8011,7 +8011,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-renault-clio-manual",
             "count": 1
           }
         ],
@@ -8025,7 +8025,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-citroen-nemo-multispace-manual",
             "count": 1
           }
         ],
@@ -8039,7 +8039,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-van-7",
+            "vehicle_type_id": "car-combustion_diesel-van-7-citroen-berlingo-manual",
             "count": 1
           }
         ],
@@ -8053,7 +8053,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-3",
+            "vehicle_type_id": "car-combustion_diesel-passenger-3-opel-vivaro-2900-combi-mwb-manual",
             "count": 1
           }
         ],
@@ -8067,7 +8067,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-polo-manual-nav",
             "count": 1
           }
         ],
@@ -8081,7 +8081,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-peugeot-208-manual-nav",
             "count": 1
           }
         ],
@@ -8095,7 +8095,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-van-5",
+            "vehicle_type_id": "car-combustion-van-5-opel-combo-life-innovation-manual-nav",
             "count": 1
           }
         ],
@@ -8109,7 +8109,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-tesla-model-3-automatic-nav",
             "count": 1
           }
         ],
@@ -8123,7 +8123,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-manual",
             "count": 1
           }
         ],
@@ -8137,7 +8137,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-7",
+            "vehicle_type_id": "car-combustion-passenger-7-ford-grand-c-max-1-5i-ecoboost-grand-a6-150hp-titanium-automatic-nav",
             "count": 1
           }
         ],
@@ -8151,7 +8151,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
             "count": 1
           }
         ],
@@ -8165,7 +8165,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic",
             "count": 1
           }
         ],
@@ -8179,7 +8179,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic",
             "count": 1
           }
         ],
@@ -8193,7 +8193,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic",
             "count": 1
           }
         ],
@@ -8207,7 +8207,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-passenger-5",
+            "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
             "count": 1
           }
         ],
@@ -8221,7 +8221,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion_diesel-passenger-5",
+            "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-touran-manual",
             "count": 1
           }
         ],
@@ -8235,7 +8235,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-passenger-5",
+            "vehicle_type_id": "car-combustion-passenger-5-volkswagen-polo-manual",
             "count": 1
           }
         ],
@@ -8249,7 +8249,7 @@
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-hybrid-passenger-5",
+            "vehicle_type_id": "car-hybrid-passenger-5-toyota-auris-automatic-nav",
             "count": 1
           }
         ],

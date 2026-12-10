@@ -1,0 +1,604 @@
+{
+  "last_updated": "2026-12-10T00:00:00+01:00",
+  "ttl": 86400,
+  "version": "3.0",
+  "data": {
+    "regions": [
+      {
+        "region_id": "beveren",
+        "name": [
+          {
+            "text": "Beveren",
+            "language": "nl"
+          },
+          {
+            "text": "Beveren",
+            "language": "fr"
+          },
+          {
+            "text": "Beveren",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "brugge-oostkamp",
+        "name": [
+          {
+            "text": "Brugge-Oostkamp",
+            "language": "nl"
+          },
+          {
+            "text": "Brugge-Oostkamp",
+            "language": "fr"
+          },
+          {
+            "text": "Brugge-Oostkamp",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "brussel",
+        "name": [
+          {
+            "text": "Brussel",
+            "language": "nl"
+          },
+          {
+            "text": "Brussel",
+            "language": "fr"
+          },
+          {
+            "text": "Brussel",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "degage-antwerpen",
+        "name": [
+          {
+            "text": "Dégage Antwerpen",
+            "language": "nl"
+          },
+          {
+            "text": "Dégage Antwerpen",
+            "language": "fr"
+          },
+          {
+            "text": "Dégage Antwerpen",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "degage-dampoort",
+        "name": [
+          {
+            "text": "Dégage - Dampoort",
+            "language": "nl"
+          },
+          {
+            "text": "Dégage - Dampoort",
+            "language": "fr"
+          },
+          {
+            "text": "Dégage - Dampoort",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "degage-sint-amandsberg",
+        "name": [
+          {
+            "text": "Dégage Sint-Amandsberg",
+            "language": "nl"
+          },
+          {
+            "text": "Dégage Sint-Amandsberg",
+            "language": "fr"
+          },
+          {
+            "text": "Dégage Sint-Amandsberg",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "deinze",
+        "name": [
+          {
+            "text": "Deinze",
+            "language": "nl"
+          },
+          {
+            "text": "Deinze",
+            "language": "fr"
+          },
+          {
+            "text": "Deinze",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "gent-binnenstad",
+        "name": [
+          {
+            "text": "Gent - Binnenstad",
+            "language": "nl"
+          },
+          {
+            "text": "Gent - Binnenstad",
+            "language": "fr"
+          },
+          {
+            "text": "Gent - Binnenstad",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "gent-brugse-poort",
+        "name": [
+          {
+            "text": "Gent - Brugse Poort",
+            "language": "nl"
+          },
+          {
+            "text": "Gent - Brugse Poort",
+            "language": "fr"
+          },
+          {
+            "text": "Gent - Brugse Poort",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "gent-drongen",
+        "name": [
+          {
+            "text": "Gent - Drongen",
+            "language": "nl"
+          },
+          {
+            "text": "Gent - Drongen",
+            "language": "fr"
+          },
+          {
+            "text": "Gent - Drongen",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "gent-gentbrugge",
+        "name": [
+          {
+            "text": "Gent - Gentbrugge",
+            "language": "nl"
+          },
+          {
+            "text": "Gent - Gentbrugge",
+            "language": "fr"
+          },
+          {
+            "text": "Gent - Gentbrugge",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "gent-ledeberg",
+        "name": [
+          {
+            "text": "Gent - Ledeberg",
+            "language": "nl"
+          },
+          {
+            "text": "Gent - Ledeberg",
+            "language": "fr"
+          },
+          {
+            "text": "Gent - Ledeberg",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "gent-mariakerke",
+        "name": [
+          {
+            "text": "Gent - Mariakerke",
+            "language": "nl"
+          },
+          {
+            "text": "Gent - Mariakerke",
+            "language": "fr"
+          },
+          {
+            "text": "Gent - Mariakerke",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "gent-moscou-vogelhoek",
+        "name": [
+          {
+            "text": "Gent - Moscou-Vogelhoek",
+            "language": "nl"
+          },
+          {
+            "text": "Gent - Moscou-Vogelhoek",
+            "language": "fr"
+          },
+          {
+            "text": "Gent - Moscou-Vogelhoek",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "gent-oostakker",
+        "name": [
+          {
+            "text": "Gent - Oostakker",
+            "language": "nl"
+          },
+          {
+            "text": "Gent - Oostakker",
+            "language": "fr"
+          },
+          {
+            "text": "Gent - Oostakker",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "gent-oud-gentbrugge",
+        "name": [
+          {
+            "text": "Gent - Oud-Gentbrugge",
+            "language": "nl"
+          },
+          {
+            "text": "Gent - Oud-Gentbrugge",
+            "language": "fr"
+          },
+          {
+            "text": "Gent - Oud-Gentbrugge",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "gent-rabot",
+        "name": [
+          {
+            "text": "Gent - Rabot",
+            "language": "nl"
+          },
+          {
+            "text": "Gent - Rabot",
+            "language": "fr"
+          },
+          {
+            "text": "Gent - Rabot",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "gent-stationsbuurt-sterre-strop",
+        "name": [
+          {
+            "text": "Gent - Stationsbuurt-Sterre-Strop",
+            "language": "nl"
+          },
+          {
+            "text": "Gent - Stationsbuurt-Sterre-Strop",
+            "language": "fr"
+          },
+          {
+            "text": "Gent - Stationsbuurt-Sterre-Strop",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "gent-watersportbaan-ekkergem",
+        "name": [
+          {
+            "text": "Gent - Watersportbaan Ekkergem",
+            "language": "nl"
+          },
+          {
+            "text": "Gent - Watersportbaan Ekkergem",
+            "language": "fr"
+          },
+          {
+            "text": "Gent - Watersportbaan Ekkergem",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "gent-wondelgem",
+        "name": [
+          {
+            "text": "Gent - Wondelgem",
+            "language": "nl"
+          },
+          {
+            "text": "Gent - Wondelgem",
+            "language": "fr"
+          },
+          {
+            "text": "Gent - Wondelgem",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "halle",
+        "name": [
+          {
+            "text": "Halle",
+            "language": "nl"
+          },
+          {
+            "text": "Halle",
+            "language": "fr"
+          },
+          {
+            "text": "Halle",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "kaprijke",
+        "name": [
+          {
+            "text": "Kaprijke",
+            "language": "nl"
+          },
+          {
+            "text": "Kaprijke",
+            "language": "fr"
+          },
+          {
+            "text": "Kaprijke",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "kortrijk",
+        "name": [
+          {
+            "text": "Kortrijk",
+            "language": "nl"
+          },
+          {
+            "text": "Kortrijk",
+            "language": "fr"
+          },
+          {
+            "text": "Kortrijk",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "leuven",
+        "name": [
+          {
+            "text": "Leuven",
+            "language": "nl"
+          },
+          {
+            "text": "Leuven",
+            "language": "fr"
+          },
+          {
+            "text": "Leuven",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "lokeren",
+        "name": [
+          {
+            "text": "Lokeren",
+            "language": "nl"
+          },
+          {
+            "text": "Lokeren",
+            "language": "fr"
+          },
+          {
+            "text": "Lokeren",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "mechelen",
+        "name": [
+          {
+            "text": "Mechelen",
+            "language": "nl"
+          },
+          {
+            "text": "Mechelen",
+            "language": "fr"
+          },
+          {
+            "text": "Mechelen",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "merelbeke",
+        "name": [
+          {
+            "text": "Merelbeke",
+            "language": "nl"
+          },
+          {
+            "text": "Merelbeke",
+            "language": "fr"
+          },
+          {
+            "text": "Merelbeke",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "mortsel",
+        "name": [
+          {
+            "text": "Mortsel",
+            "language": "nl"
+          },
+          {
+            "text": "Mortsel",
+            "language": "fr"
+          },
+          {
+            "text": "Mortsel",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "nevele",
+        "name": [
+          {
+            "text": "Nevele",
+            "language": "nl"
+          },
+          {
+            "text": "Nevele",
+            "language": "fr"
+          },
+          {
+            "text": "Nevele",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "oostende",
+        "name": [
+          {
+            "text": "Oostende",
+            "language": "nl"
+          },
+          {
+            "text": "Oostende",
+            "language": "fr"
+          },
+          {
+            "text": "Oostende",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "poperinge",
+        "name": [
+          {
+            "text": "Poperinge",
+            "language": "nl"
+          },
+          {
+            "text": "Poperinge",
+            "language": "fr"
+          },
+          {
+            "text": "Poperinge",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "roeselare",
+        "name": [
+          {
+            "text": "Roeselare",
+            "language": "nl"
+          },
+          {
+            "text": "Roeselare",
+            "language": "fr"
+          },
+          {
+            "text": "Roeselare",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "sint-niklaas",
+        "name": [
+          {
+            "text": "Sint-Niklaas",
+            "language": "nl"
+          },
+          {
+            "text": "Sint-Niklaas",
+            "language": "fr"
+          },
+          {
+            "text": "Sint-Niklaas",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "vlaamse-ardennen",
+        "name": [
+          {
+            "text": "Vlaamse Ardennen",
+            "language": "nl"
+          },
+          {
+            "text": "Vlaamse Ardennen",
+            "language": "fr"
+          },
+          {
+            "text": "Vlaamse Ardennen",
+            "language": "en"
+          }
+        ]
+      },
+      {
+        "region_id": "wetteren",
+        "name": [
+          {
+            "text": "Wetteren",
+            "language": "nl"
+          },
+          {
+            "text": "Wetteren",
+            "language": "fr"
+          },
+          {
+            "text": "Wetteren",
+            "language": "en"
+          }
+        ]
+      }
+    ]
+  }
+}

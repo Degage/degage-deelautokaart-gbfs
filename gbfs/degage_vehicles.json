@@ -4,15 +4,15 @@
   "version": "1.0",
   "toelichting": [
     {
-      "text": "Eigen detailbestand van Dégage, geen GBFS. Aggregatoren mogen dit negeren. Let op bij het lezen van de feed: Dégage kent geen live beschikbaarheid — num_vehicles_available in station_status.json is het aantal wagens dat op die standplaats staat, niet het aantal dat nu vrij is. De feed wordt dagelijks ververst. De coördinaten in station_information.json zijn bewust vervaagd: elke standplaats staat een eindje opzij, zodat het coördinaat geen voordeur aanwijst.",
-      "language": "nl"
+      "language": "nl",
+      "text": "Eigen detailbestand van Dégage, geen GBFS. Aggregatoren mogen dit negeren. Let op bij het lezen van de feed: Dégage kent geen live beschikbaarheid — num_vehicles_available in station_status.json is het aantal wagens dat op die standplaats staat, niet het aantal dat nu vrij is. De feed wordt dagelijks ververst. De coördinaten in station_information.json zijn bewust vervaagd: elke standplaats staat een eindje opzij, zodat het coördinaat geen voordeur aanwijst."
     }
   ],
   "data": {
     "vehicles": [
       {
         "station_id": "st-xzgvckkrnufh",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-astra-manual-nav",
         "naam": "2BAB",
         "merk": "Opel",
         "model": "Astra",
@@ -35,7 +35,7 @@
       },
       {
         "station_id": "st-kmdhoxrvjzlt",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-toyota-auris-5-d-1-8-cvt-hsd-tc-comfort-pack-dynamic-lhd-automatic-nav",
         "naam": "Aaron",
         "merk": "Toyota",
         "model": "AURIS 5 d. 1.8 CVT HSD TC Comfort & Pack Dynamic LHD",
@@ -57,7 +57,7 @@
       },
       {
         "station_id": "st-kwvhafwrhuac",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-polo-manual",
         "naam": "Adhemar",
         "merk": "Volkswagen",
         "model": "Polo",
@@ -78,7 +78,7 @@
       },
       {
         "station_id": "st-ofapcuostneg",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-superb-combi-1-4tsi-style-150kw-automatic-nav",
         "naam": "Agassi",
         "merk": "Skoda",
         "model": "Superb Combi 1.4TSI Style - 150kw",
@@ -99,7 +99,7 @@
       },
       {
         "station_id": "st-nngocmwasrjo",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-citroen-c4-spacetourer-manual-nav",
         "naam": "Albus",
         "merk": "Citroën",
         "model": "C4 Spacetourer",
@@ -123,7 +123,7 @@
       },
       {
         "station_id": "st-btrhuoyuqoka",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual-nav",
         "naam": "Alfie",
         "merk": "Renault",
         "model": "Kangoo",
@@ -145,7 +145,7 @@
       },
       {
         "station_id": "st-ealnshqoraph",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-seat-alhambra-manual-nav",
         "naam": "AlhambraGrotekar",
         "merk": "Seat",
         "model": "Alhambra",
@@ -168,7 +168,7 @@
       },
       {
         "station_id": "st-vtmzudhjklnu",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i30-manual-nav",
         "naam": "Allemansotto",
         "merk": "Hyundai",
         "model": "i30",
@@ -190,7 +190,7 @@
       },
       {
         "station_id": "st-twgoiuhmjqzi",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-alfa-romeo-giulia-automatic-nav",
         "naam": "Alpina",
         "merk": "Alfa Romeo",
         "model": "Giulia",
@@ -212,7 +212,7 @@
       },
       {
         "station_id": "st-fvcysmoltffz",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-partner-manual",
         "naam": "Andy",
         "merk": "Peugeot",
         "model": "Partner",
@@ -233,7 +233,7 @@
       },
       {
         "station_id": "st-yomztbjvadqo",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-mazda-cx-3-automatic",
         "naam": "Angel",
         "merk": "Mazda",
         "model": "CX-3",
@@ -252,7 +252,7 @@
       },
       {
         "station_id": "st-wunaxakbijbg",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-peugeot-208-manual",
         "naam": "Annabelle",
         "merk": "Peugeot",
         "model": "208",
@@ -271,7 +271,7 @@
       },
       {
         "station_id": "st-ntkqjtnictuj",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-citroen-c1-manual",
         "naam": "Annie",
         "merk": "Citroën",
         "model": "C1",
@@ -292,7 +292,7 @@
       },
       {
         "station_id": "st-qrknwahtopkh",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-seat-arona-automatic",
         "naam": "Antoine",
         "merk": "Seat",
         "model": "Arona",
@@ -311,7 +311,7 @@
       },
       {
         "station_id": "st-defroyqozhyg",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-go-manual",
         "naam": "Appa",
         "merk": "Hyundai",
         "model": "I20 go!",
@@ -329,7 +329,7 @@
       },
       {
         "station_id": "st-cpuhrfbhaxtr",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-fiat-tipo-manual",
         "naam": "Archer",
         "merk": "Fiat",
         "model": "Tipo",
@@ -348,7 +348,7 @@
       },
       {
         "station_id": "st-dfyuxzgamtuo",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual",
         "naam": "Arend",
         "merk": "Skoda",
         "model": "Fabia",
@@ -367,7 +367,7 @@
       },
       {
         "station_id": "st-fcagemfjjxlw",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-tiguan-automatic-nav",
         "naam": "ArFre",
         "merk": "Volkswagen",
         "model": "Tiguan",
@@ -390,7 +390,7 @@
       },
       {
         "station_id": "st-ktjnyoiurbtj",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-volkswagen-id4-automatic",
         "naam": "Arion",
         "merk": "Volkswagen",
         "model": "ID4",
@@ -408,7 +408,7 @@
       },
       {
         "station_id": "st-mixnsoeuzuec",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-logan-1-2-16v-manual-nav",
         "naam": "Arthur",
         "merk": "Dacia Logan",
         "model": "1.2 16V",
@@ -429,7 +429,7 @@
       },
       {
         "station_id": "st-zpzkrubnhnrh",
-        "vehicle_type_id": "car-combustion-van-7",
+        "vehicle_type_id": "car-combustion-van-7-volkswagen-caddy-maxi-manual-nav",
         "naam": "Arvo",
         "merk": "Volkswagen",
         "model": "Caddy Maxi",
@@ -451,7 +451,7 @@
       },
       {
         "station_id": "st-dihwymrwvuev",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-astra-manual-nav",
         "naam": "AstraBreakGentbrugge",
         "merk": "Opel",
         "model": "Astra",
@@ -473,7 +473,7 @@
       },
       {
         "station_id": "st-cpnbbojkmehp",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-astr-sports-tourer-manual-nav",
         "naam": "AstraMimosa",
         "merk": "Opel",
         "model": "Astr sports Tourer",
@@ -495,7 +495,7 @@
       },
       {
         "station_id": "st-ptpblszgvmzf",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-astra-manual",
         "naam": "AstrAnne",
         "merk": "Opel",
         "model": "Astra",
@@ -514,7 +514,7 @@
       },
       {
         "station_id": "st-cabfjxifuqmk",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-toyota-auris-touring-sports-automatic-nav",
         "naam": "Au-tomaat",
         "merk": "Toyota",
         "model": "Auris Touring Sports",
@@ -538,7 +538,7 @@
       },
       {
         "station_id": "st-wdvuimsxwmzp",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-toyota-auris-touring-sports-manual-nav",
         "naam": "Auris",
         "merk": "Toyota",
         "model": "Auris Touring Sports",
@@ -560,7 +560,7 @@
       },
       {
         "station_id": "st-flhlwrnuiheq",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-honda-hr-v-manual",
         "naam": "AutoDo",
         "merk": "Honda",
         "model": "HR-V",
@@ -579,7 +579,7 @@
       },
       {
         "station_id": "st-aqxtfblwuonq",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-variant-break-automatic-nav",
         "naam": "autoNEST",
         "merk": "Volkswagen",
         "model": "Golf Variant Break",
@@ -601,7 +601,7 @@
       },
       {
         "station_id": "st-ikjqpyywitfv",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-4-77-kwh-pro-1st-204-at-automatic-nav",
         "naam": "AutoSauvage",
         "merk": "Volkswagen",
         "model": "id.4 77 kwh pro 1st 204 AT",
@@ -623,7 +623,7 @@
       },
       {
         "station_id": "st-pldrmfmsndwq",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-toyota-aygo-manual",
         "naam": "AygoBert",
         "merk": "Toyota",
         "model": "Aygo",
@@ -642,7 +642,7 @@
       },
       {
         "station_id": "st-chiphgylezrw",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-partner-manual-nav",
         "naam": "Babette",
         "merk": "Peugeot",
         "model": "Partner",
@@ -663,7 +663,7 @@
       },
       {
         "station_id": "st-gcmpbsgilxzd",
-        "vehicle_type_id": "car-electric-van-5",
+        "vehicle_type_id": "car-electric-van-5-citroen-e-berlingo-automatic-nav",
         "naam": "BabylonBerlingo",
         "merk": "Citroën",
         "model": "E Berlingo",
@@ -683,7 +683,7 @@
       },
       {
         "station_id": "st-nsfrdsdwptha",
-        "vehicle_type_id": "car-combustion_diesel-passenger-7",
+        "vehicle_type_id": "car-combustion_diesel-passenger-7-volkswagen-touran-manual-nav",
         "naam": "Babytouran",
         "merk": "Volkswagen",
         "model": "Touran",
@@ -707,7 +707,7 @@
       },
       {
         "station_id": "st-kzxxzvkjkfmj",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-volvo-v50-manual",
         "naam": "BaHaMa",
         "merk": "Volvo",
         "model": "V50",
@@ -729,7 +729,7 @@
       },
       {
         "station_id": "st-vawdwffahftf",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-citroen-c1-automatic",
         "naam": "Bakkie",
         "merk": "Citroën",
         "model": "C1",
@@ -751,7 +751,7 @@
       },
       {
         "station_id": "st-stzcmezmvces",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual",
         "naam": "Balisto",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -770,7 +770,7 @@
       },
       {
         "station_id": "st-slxspwjtyjxb",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-touran-1-6-tdi-115-highline-automatic-nav",
         "naam": "BartsTouran",
         "merk": "Volkswagen",
         "model": "Touran 1.6 TDi 115 Highline",
@@ -791,7 +791,7 @@
       },
       {
         "station_id": "st-rxslcdeoxulx",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-ford-fiesta-manual",
         "naam": "Basiel",
         "merk": "Ford",
         "model": "Fiesta",
@@ -813,7 +813,7 @@
       },
       {
         "station_id": "st-adffqdgqhtjb",
-        "vehicle_type_id": "car-hybrid-passenger-5",
+        "vehicle_type_id": "car-hybrid-passenger-5-toyota-yaris-cross-automatic",
         "naam": "Baudelaire",
         "merk": "Toyota",
         "model": "Yaris Cross",
@@ -834,7 +834,7 @@
       },
       {
         "station_id": "st-nsbdmunlbhjj",
-        "vehicle_type_id": "car-hybrid-passenger-5",
+        "vehicle_type_id": "car-hybrid-passenger-5-toyota-prius-automatic",
         "naam": "Beagle",
         "merk": "Toyota",
         "model": "Prius",
@@ -857,7 +857,7 @@
       },
       {
         "station_id": "st-hzdcmbfaowcc",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-opel-astra-sports-tourer-manual",
         "naam": "BegijnOpel193",
         "merk": "Opel",
         "model": "Astra Sports Tourer",
@@ -876,7 +876,7 @@
       },
       {
         "station_id": "st-mrimuqcafuwp",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual-nav",
         "naam": "Belleke",
         "merk": "Skoda",
         "model": "Fabia",
@@ -898,7 +898,7 @@
       },
       {
         "station_id": "st-kylvijbabtua",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual-nav",
         "naam": "Berlindo",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -921,7 +921,7 @@
       },
       {
         "station_id": "st-tsuglkyjcgii",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-citroen-berlingo-automatic-nav",
         "naam": "Berlingala",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -942,7 +942,7 @@
       },
       {
         "station_id": "st-korbzcnonigc",
-        "vehicle_type_id": "car-combustion_diesel-van-3",
+        "vehicle_type_id": "car-combustion_diesel-van-3-citroen-berlingo-xl-manual-nav",
         "naam": "BerlingoXL",
         "merk": "Citroën",
         "model": "Berlingo XL",
@@ -964,7 +964,7 @@
       },
       {
         "station_id": "st-costmxlocykk",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual",
         "naam": "Berrie",
         "merk": "Skoda",
         "model": "Fabia",
@@ -985,7 +985,7 @@
       },
       {
         "station_id": "st-qznaydrfhhvf",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-citroen-berlingo-manual-nav",
         "naam": "Berry",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -1007,7 +1007,7 @@
       },
       {
         "station_id": "st-rblptqksvwjy",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-manual",
         "naam": "BigBerry",
         "merk": "Volkswagen",
         "model": "Caddy",
@@ -1026,7 +1026,7 @@
       },
       {
         "station_id": "st-snwynrybpvpu",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-kia-ceed-manual",
         "naam": "Biloba",
         "merk": "Kia",
         "model": "Cee’D",
@@ -1045,7 +1045,7 @@
       },
       {
         "station_id": "st-tdtiprdxnmbn",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-crossland-automatic",
         "naam": "Birdy",
         "merk": "Opel",
         "model": "Crossland",
@@ -1064,7 +1064,7 @@
       },
       {
         "station_id": "st-vmaexjsgahoo",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-skoda-roomster-manual",
         "naam": "BlackBird",
         "merk": "Skoda",
         "model": "Roomster",
@@ -1086,7 +1086,7 @@
       },
       {
         "station_id": "st-spnojeehpgaf",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-partner-tepee-automatic",
         "naam": "Blackie",
         "merk": "Peugeot",
         "model": "Partner Tepee",
@@ -1105,7 +1105,7 @@
       },
       {
         "station_id": "st-bnmgvgxdbgxz",
-        "vehicle_type_id": "car-electric-5",
+        "vehicle_type_id": "car-electric-5-jaecoo-5-ev-exclusive-automatic-nav",
         "naam": "BlackJack",
         "merk": "Jaecoo",
         "model": "5 EV Exclusive",
@@ -1125,7 +1125,7 @@
       },
       {
         "station_id": "st-mivbrhdwfdbg",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-ford-fiesta-manual",
         "naam": "Blauwblitz",
         "merk": "Ford",
         "model": "Fiesta",
@@ -1146,7 +1146,7 @@
       },
       {
         "station_id": "st-xsiznopaiqoj",
-        "vehicle_type_id": "car-combustion-van-2",
+        "vehicle_type_id": "car-combustion-van-2-dacia-dokker-manual",
         "naam": "BlauweDacia",
         "merk": "Dacia",
         "model": "Dokker",
@@ -1165,7 +1165,7 @@
       },
       {
         "station_id": "st-gputuqnsqpzc",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-renault-kangoo-automatic",
         "naam": "BlauweKangoeroe",
         "merk": "Renault",
         "model": "Kangoo",
@@ -1188,7 +1188,7 @@
       },
       {
         "station_id": "st-bispuktspjqo",
-        "vehicle_type_id": "car-combustion_diesel-passenger-7",
+        "vehicle_type_id": "car-combustion_diesel-passenger-7-peugeot-5008-automatic-nav",
         "naam": "BlauweP5008",
         "merk": "Peugeot",
         "model": "5008",
@@ -1210,7 +1210,7 @@
       },
       {
         "station_id": "st-qoxjusrpdgsk",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-citroen-c4-picasso-manual-nav",
         "naam": "BlauwePicasso9050",
         "merk": "Citroën",
         "model": "C4 Picasso",
@@ -1234,7 +1234,7 @@
       },
       {
         "station_id": "st-ossazlxwhses",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-fiat-qubo-manual",
         "naam": "BlauweQ-bus",
         "merk": "Fiat",
         "model": "Qubo",
@@ -1256,7 +1256,7 @@
       },
       {
         "station_id": "st-aigmgypwjxei",
-        "vehicle_type_id": "car-combustion_diesel-passenger-8",
+        "vehicle_type_id": "car-combustion_diesel-passenger-8-opel-zafira-life-manual-nav",
         "naam": "BlauweZafi",
         "merk": "Opel",
         "model": "Zafira Life",
@@ -1279,7 +1279,7 @@
       },
       {
         "station_id": "st-ijtfbjhjerye",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-manual",
         "naam": "BlauwTuuteke",
         "merk": "Hyundai",
         "model": "i20",
@@ -1297,7 +1297,7 @@
       },
       {
         "station_id": "st-zjhzmspikhhf",
-        "vehicle_type_id": "car-hybrid-passenger-5",
+        "vehicle_type_id": "car-hybrid-passenger-5-toyota-prius-automatic",
         "naam": "Bliksemschicht",
         "merk": "Toyota",
         "model": "Prius",
@@ -1318,7 +1318,7 @@
       },
       {
         "station_id": "st-vfucqcbrbgxq",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
         "naam": "Blueberry",
         "merk": "Renault",
         "model": "Zoe",
@@ -1340,7 +1340,7 @@
       },
       {
         "station_id": "st-xzuechfrqitx",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-mitsubishi-colt-manual",
         "naam": "Bluebuf",
         "merk": "Mitsubishi",
         "model": "Colt",
@@ -1359,7 +1359,7 @@
       },
       {
         "station_id": "st-ujswffunteoi",
-        "vehicle_type_id": "car-combustion_diesel-van-6",
+        "vehicle_type_id": "car-combustion_diesel-van-6-renault-master-manual-nav",
         "naam": "BluePoema",
         "merk": "Renault",
         "model": "Master",
@@ -1381,7 +1381,7 @@
       },
       {
         "station_id": "st-nrmclbwwguay",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-polo-manual",
         "naam": "Bluesette",
         "merk": "Volkswagen",
         "model": "Polo",
@@ -1399,7 +1399,7 @@
       },
       {
         "station_id": "st-vsfjwaxojstz",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-new-c3-max-manual-nav",
         "naam": "Bluey",
         "merk": "Citroën",
         "model": "New C3 MAX",
@@ -1423,7 +1423,7 @@
       },
       {
         "station_id": "st-wdbiwghftqrs",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-bmw-116d-manual",
         "naam": "BMW116d",
         "merk": "BMW",
         "model": "116d",
@@ -1442,7 +1442,7 @@
       },
       {
         "station_id": "st-ogrpytialvno",
-        "vehicle_type_id": "car-plug_in_hybrid-passenger-4",
+        "vehicle_type_id": "car-plug_in_hybrid-passenger-4-bmw-i3-rex-automatic-nav",
         "naam": "BMWi3Platinum",
         "merk": "BMW",
         "model": "i3 REX",
@@ -1464,7 +1464,7 @@
       },
       {
         "station_id": "st-riawrvtmcekt",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-3-pro-automatic-nav",
         "naam": "Bobb-E",
         "merk": "Volkswagen",
         "model": "ID.3 Pro",
@@ -1485,7 +1485,7 @@
       },
       {
         "station_id": "st-tasvjnwdmoig",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-manual",
         "naam": "Boeleke",
         "merk": "Citroën",
         "model": "C3",
@@ -1506,7 +1506,7 @@
       },
       {
         "station_id": "st-lnujbosgonyj",
-        "vehicle_type_id": "car-hybrid-passenger-5",
+        "vehicle_type_id": "car-hybrid-passenger-5-toyota-auris-automatic-nav",
         "naam": "Boemerang",
         "merk": "Toyota",
         "model": "Auris",
@@ -1528,7 +1528,7 @@
       },
       {
         "station_id": "st-coryyltxgxah",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-manual-nav",
         "naam": "Bolleke",
         "merk": "Opel",
         "model": "Corsa",
@@ -1550,7 +1550,7 @@
       },
       {
         "station_id": "st-trkjmagpknyd",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual",
         "naam": "Bollie",
         "merk": "Renault",
         "model": "Kangoo",
@@ -1571,7 +1571,7 @@
       },
       {
         "station_id": "st-qtgmulviemyt",
-        "vehicle_type_id": "car-plug_in_hybrid-passenger-5",
+        "vehicle_type_id": "car-plug_in_hybrid-passenger-5-volvo-v60-automatic-nav",
         "naam": "Bolvo",
         "merk": "Volvo",
         "model": "V60",
@@ -1593,7 +1593,7 @@
       },
       {
         "station_id": "st-kmehxwwvhuea",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-dacia-dokker-manual-nav",
         "naam": "Bonavontuur",
         "merk": "Dacia",
         "model": "Dokker",
@@ -1615,7 +1615,7 @@
       },
       {
         "station_id": "st-igxwtfwlnqrh",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-bipper-manual",
         "naam": "Bordooke",
         "merk": "Peugeot",
         "model": "Bipper",
@@ -1634,7 +1634,7 @@
       },
       {
         "station_id": "st-purlnghtsqcl",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-astra-5-deurs-manual",
         "naam": "Boris",
         "merk": "Opel",
         "model": "Astra 5 deurs",
@@ -1655,7 +1655,7 @@
       },
       {
         "station_id": "st-trfiiuvwcifv",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c4-picasso-manual-nav",
         "naam": "Brenda",
         "merk": "Citroën",
         "model": "C4 Picasso",
@@ -1677,7 +1677,7 @@
       },
       {
         "station_id": "st-axybuhltjmgj",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-manual",
         "naam": "Bubbles",
         "merk": "Citroën",
         "model": "C3",
@@ -1698,7 +1698,7 @@
       },
       {
         "station_id": "st-apsllhxlwpzd",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-combi-manual",
         "naam": "Bucky",
         "merk": "Skoda",
         "model": "Fabia Combi",
@@ -1717,7 +1717,7 @@
       },
       {
         "station_id": "st-najqtnoabgvd",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-peugeot-e-208-automatic",
         "naam": "Bumble-Bee",
         "merk": "Peugeot",
         "model": "E-208",
@@ -1739,7 +1739,7 @@
       },
       {
         "station_id": "st-ndfppaoccuvn",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
         "naam": "BuzzLightgear",
         "merk": "Renault",
         "model": "Zoe",
@@ -1761,7 +1761,7 @@
       },
       {
         "station_id": "st-ozacithvfgte",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-ford-c-max-manual-nav",
         "naam": "C-maxie",
         "merk": "Ford",
         "model": "C max",
@@ -1783,7 +1783,7 @@
       },
       {
         "station_id": "st-mlvcdonkqevm",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-citroen-c3-manual",
         "naam": "C3LEZ",
         "merk": "Citroën",
         "model": "C3",
@@ -1802,7 +1802,7 @@
       },
       {
         "station_id": "st-uqwndvseqvqb",
-        "vehicle_type_id": "car-combustion_diesel-van-7",
+        "vehicle_type_id": "car-combustion_diesel-van-7-volkswagen-caddy-maxi-automatic-nav",
         "naam": "CaddyCassis",
         "merk": "Volkswagen",
         "model": "Caddy Maxi",
@@ -1824,7 +1824,7 @@
       },
       {
         "station_id": "st-obbjwpbzntiv",
-        "vehicle_type_id": "car-combustion-van-7",
+        "vehicle_type_id": "car-combustion-van-7-volkswagen-caddy-maxi-manual-nav",
         "naam": "Caddylac",
         "merk": "Volkswagen",
         "model": "Caddy Maxi",
@@ -1847,7 +1847,7 @@
       },
       {
         "station_id": "st-fbyglrlsnqmg",
-        "vehicle_type_id": "car-combustion-van-7",
+        "vehicle_type_id": "car-combustion-van-7-volkswagen-caddy-maxi-manual",
         "naam": "CaddyMaxi",
         "merk": "Volkswagen",
         "model": "Caddy Maxi",
@@ -1868,7 +1868,7 @@
       },
       {
         "station_id": "st-jzhtumymfrab",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-fiat-500x-manual",
         "naam": "Calimero",
         "merk": "Fiat",
         "model": "500X",
@@ -1889,7 +1889,7 @@
       },
       {
         "station_id": "st-wbpdlpcvvkci",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-citroen-c1-manual-nav",
         "naam": "Carla",
         "merk": "Citroën",
         "model": "C1",
@@ -1911,7 +1911,7 @@
       },
       {
         "station_id": "st-tvjjtefjptch",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual",
         "naam": "Chatooke",
         "merk": "Renault",
         "model": "Kangoo",
@@ -1930,7 +1930,7 @@
       },
       {
         "station_id": "st-srojyyvqtvzx",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-citroen-berlingo-automatic",
         "naam": "Choco",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -1951,7 +1951,7 @@
       },
       {
         "station_id": "st-myuolpvtwflt",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-zafira-manual",
         "naam": "Chocolat",
         "merk": "Opel",
         "model": "Zafira",
@@ -1970,7 +1970,7 @@
       },
       {
         "station_id": "st-cywwszekptxn",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-mazda-2-manual",
         "naam": "Christine",
         "merk": "Mazda",
         "model": "2",
@@ -1992,7 +1992,7 @@
       },
       {
         "station_id": "st-zpftwjewedow",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-citroen-c1-manual",
         "naam": "CitroenC1Vijfdeurs",
         "merk": "Citroën",
         "model": "C1",
@@ -2014,7 +2014,7 @@
       },
       {
         "station_id": "st-potaeeaiknvi",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-manual-nav",
         "naam": "CitroenC3",
         "merk": "Citroën",
         "model": "C3",
@@ -2036,7 +2036,7 @@
       },
       {
         "station_id": "st-pkvpaxfvwwfi",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-manual",
         "naam": "Citroencitroen",
         "merk": "Citroën",
         "model": "C3",
@@ -2055,7 +2055,7 @@
       },
       {
         "station_id": "st-hoyiahatajlu",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c5-x-automatic-nav",
         "naam": "CitroenDeinze",
         "merk": "Citroën",
         "model": "C5 X",
@@ -2077,7 +2077,7 @@
       },
       {
         "station_id": "st-gasqjpkpgqpe",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-exclusive-manual",
         "naam": "Citroentje",
         "merk": "Citroën",
         "model": "C3 Exclusive",
@@ -2096,7 +2096,7 @@
       },
       {
         "station_id": "st-edovvudjxzhv",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual",
         "naam": "ClaraBerlingo",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -2115,7 +2115,7 @@
       },
       {
         "station_id": "st-qdofgsomfbhz",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-renault-clio-iv-manual-nav",
         "naam": "Cliootje",
         "merk": "Renault",
         "model": "Clio IV",
@@ -2137,7 +2137,7 @@
       },
       {
         "station_id": "st-fvqeiiaplkpg",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-renault-clio-manual-nav",
         "naam": "Cliopatra",
         "merk": "Renault",
         "model": "Clio",
@@ -2158,7 +2158,7 @@
       },
       {
         "station_id": "st-clcxxhibcqdl",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-ford-focus-clipper-manual-nav",
         "naam": "Clipper",
         "merk": "Ford",
         "model": "Focus Clipper",
@@ -2180,7 +2180,7 @@
       },
       {
         "station_id": "st-jckqjtxrwret",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-kia-ceed-sportwagon-manual-nav",
         "naam": "Clyde",
         "merk": "Kia",
         "model": "Ceed sportwagon",
@@ -2201,7 +2201,7 @@
       },
       {
         "station_id": "st-lhduzrpyyjth",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-astra-sw-manual-nav",
         "naam": "CoconutBrown",
         "merk": "Opel",
         "model": "Astra SW",
@@ -2223,7 +2223,7 @@
       },
       {
         "station_id": "st-hjppyhkxpdtu",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-mitsubishi-colt-manual-nav",
         "naam": "Colette",
         "merk": "Mitsubishi",
         "model": "Colt",
@@ -2244,7 +2244,7 @@
       },
       {
         "station_id": "st-tqioxerduqls",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-manual",
         "naam": "Conscience",
         "merk": "Hyundai",
         "model": "i20",
@@ -2265,7 +2265,7 @@
       },
       {
         "station_id": "st-koptdonabmtf",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-meriva-manual",
         "naam": "Constantina",
         "merk": "Opel",
         "model": "Meriva",
@@ -2287,7 +2287,7 @@
       },
       {
         "station_id": "st-nsjkvhpdzdhx",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-e-manual-nav",
         "naam": "Corsa",
         "merk": "Opel",
         "model": "Corsa-e",
@@ -2308,7 +2308,7 @@
       },
       {
         "station_id": "st-zliivhwyhktu",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-manual",
         "naam": "CorsaLedeberg",
         "merk": "Opel",
         "model": "Corsa",
@@ -2330,7 +2330,7 @@
       },
       {
         "station_id": "st-sdrsxuusdnyg",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-manual",
         "naam": "CorsaRica",
         "merk": "Opel",
         "model": "Corsa",
@@ -2349,7 +2349,7 @@
       },
       {
         "station_id": "st-ddgqvmwoijnj",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-volkswagen-caddy-maxi-manual",
         "naam": "CosyMaxi",
         "merk": "Volkswagen",
         "model": "Caddy Maxi",
@@ -2373,7 +2373,7 @@
       },
       {
         "station_id": "st-agouivpldgoh",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-logan-manual-nav",
         "naam": "DaciaHeemstraat",
         "merk": "Dacia",
         "model": "Logan",
@@ -2398,7 +2398,7 @@
       },
       {
         "station_id": "st-knlrevycqiqs",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-logan-mcv-manual",
         "naam": "DaciaLogan",
         "merk": "Dacia",
         "model": "Logan MCV",
@@ -2417,7 +2417,7 @@
       },
       {
         "station_id": "st-kuutbwklrmxi",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-sandero-manual",
         "naam": "DaciaTolhuis",
         "merk": "Dacia",
         "model": "Sandero",
@@ -2440,7 +2440,7 @@
       },
       {
         "station_id": "st-hcyigrihuapq",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-break-1-4-tgi-manual-nav",
         "naam": "Danni",
         "merk": "Volkswagen Golf Break",
         "model": "1.4 TGI",
@@ -2461,7 +2461,7 @@
       },
       {
         "station_id": "st-kboklqazcjnq",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-lodgy-manual",
         "naam": "Darknstormy",
         "merk": "Dacia",
         "model": "Lodgy",
@@ -2482,7 +2482,7 @@
       },
       {
         "station_id": "st-fuphpkunwyqh",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-sportsvan-1-2-tsi-trendline-manual",
         "naam": "DasAuto",
         "merk": "Volkswagen",
         "model": "Sportsvan 1.2 TSi Trendline",
@@ -2503,7 +2503,7 @@
       },
       {
         "station_id": "st-jnydwjehikqv",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual-nav",
         "naam": "DasMobiel",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -2525,7 +2525,7 @@
       },
       {
         "station_id": "st-baiahuvvqvre",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-dacia-dokker-manual-nav",
         "naam": "DDokker",
         "merk": "Dacia",
         "model": "Dokker",
@@ -2548,7 +2548,7 @@
       },
       {
         "station_id": "st-ohyluvpuevmw",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-ford-tourneo-connect-manual",
         "naam": "DeBerouwto",
         "merk": "Ford",
         "model": "Tourneo Connect",
@@ -2570,7 +2570,7 @@
       },
       {
         "station_id": "st-yycmnursxlzt",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-toyota-aygo-manual",
         "naam": "deCola",
         "merk": "Toyota",
         "model": "Aygo",
@@ -2591,7 +2591,7 @@
       },
       {
         "station_id": "st-sagaeeeufexy",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-manual-nav",
         "naam": "DeCorsa",
         "merk": "Opel",
         "model": "Corsa",
@@ -2612,7 +2612,7 @@
       },
       {
         "station_id": "st-tisyqlldmcid",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-rifter-manual",
         "naam": "DeepBlue",
         "merk": "Peugeot",
         "model": "Rifter",
@@ -2631,7 +2631,7 @@
       },
       {
         "station_id": "st-nxtpzhccybih",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-renault-modus-manual",
         "naam": "DeGrijzeModus",
         "merk": "Renault",
         "model": "Modus",
@@ -2653,7 +2653,7 @@
       },
       {
         "station_id": "st-gzvznlbrpyjs",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-sandero-manual-nav",
         "naam": "DeGroeneOtto",
         "merk": "Dacia",
         "model": "Sandero",
@@ -2676,7 +2676,7 @@
       },
       {
         "station_id": "st-tyfrzchmeemi",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-partner-tepee-manual",
         "naam": "DeIdealePartner",
         "merk": "Peugeot",
         "model": "Partner Tepee",
@@ -2697,7 +2697,7 @@
       },
       {
         "station_id": "st-cbbobqfjlffb",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-opel-corsa-e-automatic-nav",
         "naam": "DeLorean",
         "merk": "Opel",
         "model": "Corsa-e",
@@ -2717,7 +2717,7 @@
       },
       {
         "station_id": "st-nfctbutlqjjc",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-manual",
         "naam": "DeMokkaMaster",
         "merk": "Hyundai",
         "model": "i20",
@@ -2736,7 +2736,7 @@
       },
       {
         "station_id": "st-rdyhqoyuglpe",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-passat-stationwagen-manual",
         "naam": "DenAuto",
         "merk": "Volkswagen",
         "model": "Passat Stationwagen",
@@ -2758,7 +2758,7 @@
       },
       {
         "station_id": "st-xcfwrmeyjiuv",
-        "vehicle_type_id": "car-combustion-van-2",
+        "vehicle_type_id": "car-combustion-van-2-dacia-dokker-manual",
         "naam": "DenBoulevard",
         "merk": "Dacia",
         "model": "Dokker",
@@ -2780,7 +2780,7 @@
       },
       {
         "station_id": "st-gglidrsrkwnd",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-astra-sports-tourer-ac-stationwagen-manual-nav",
         "naam": "DenDanny",
         "merk": "opel astra sports tourer +",
         "model": "AC stationwagen",
@@ -2802,7 +2802,7 @@
       },
       {
         "station_id": "st-fmumjdsuxkgd",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-dacia-jogger-manual",
         "naam": "DenJogger",
         "merk": "Dacia",
         "model": "Jogger",
@@ -2823,7 +2823,7 @@
       },
       {
         "station_id": "st-tlhvagiitfvy",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-citroen-c4-grand-picasso-manual-nav",
         "naam": "DeOoievaar",
         "merk": "Citroën",
         "model": "C4 grand Picasso",
@@ -2844,7 +2844,7 @@
       },
       {
         "station_id": "st-goxacbdjoaud",
-        "vehicle_type_id": "car-combustion-van-2",
+        "vehicle_type_id": "car-combustion-van-2-peugeot-partner-manual",
         "naam": "DePartner",
         "merk": "Peugeot",
         "model": "Partner",
@@ -2863,7 +2863,7 @@
       },
       {
         "station_id": "st-tcswfsurtrag",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-toyota-aygo-aygo-sd-1-0-vvti-smt-lhd-manual",
         "naam": "DePauwThe",
         "merk": "Toyota Aygo",
         "model": "AYGO SD 1,0 VVTI SMT+ LHD",
@@ -2882,7 +2882,7 @@
       },
       {
         "station_id": "st-yarfiyhnnlfm",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-picasso-manual",
         "naam": "DePicasso",
         "merk": "Citroën",
         "model": "C3 Picasso",
@@ -2901,7 +2901,7 @@
       },
       {
         "station_id": "st-ciubrozjhmjk",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-honda-jazz-manual-nav",
         "naam": "DeReu",
         "merk": "Honda",
         "model": "Jazz",
@@ -2922,7 +2922,7 @@
       },
       {
         "station_id": "st-dqfqmxrkabpq",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-renault-clio-0-9-tce-90-limited-manual-nav",
         "naam": "DeRodeRidder",
         "merk": "Renault",
         "model": "Clio 0.9 TCe 90 Limited",
@@ -2944,7 +2944,7 @@
       },
       {
         "station_id": "st-pamlouktfmlm",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-mazda-3-manual-nav",
         "naam": "Desdamona",
         "merk": "Mazda",
         "model": "3",
@@ -2967,7 +2967,7 @@
       },
       {
         "station_id": "st-omqeijlocflv",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-logan-mcv-manual",
         "naam": "DeSequoia",
         "merk": "Dacia",
         "model": "Logan MCV",
@@ -2989,7 +2989,7 @@
       },
       {
         "station_id": "st-iaaepwygobrx",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-ford-grand-c-max-manual",
         "naam": "Destel",
         "merk": "Ford",
         "model": "Grand C max",
@@ -3010,7 +3010,7 @@
       },
       {
         "station_id": "st-msicszswriyz",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-partner-tepee-manual-nav",
         "naam": "DeTipi",
         "merk": "Peugeot",
         "model": "Partner Tepee",
@@ -3033,7 +3033,7 @@
       },
       {
         "station_id": "st-penyuxofgzfq",
-        "vehicle_type_id": "car-combustion_diesel-van-2",
+        "vehicle_type_id": "car-combustion_diesel-van-2-fiat-doblo-cargo-maxi-lichte-vracht-manual-nav",
         "naam": "DeVerhuismobiel",
         "merk": "Fiat",
         "model": "Doblo Cargo Maxi - Lichte vracht",
@@ -3056,7 +3056,7 @@
       },
       {
         "station_id": "st-frjxmhpfoibi",
-        "vehicle_type_id": "car-combustion_diesel-van-8",
+        "vehicle_type_id": "car-combustion_diesel-van-8-mercedes-vito-automatic-nav",
         "naam": "DeWetterseReus",
         "merk": "Mercedes",
         "model": "VITO",
@@ -3082,7 +3082,7 @@
       },
       {
         "station_id": "st-rijekshdkzuw",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual",
         "naam": "DeZwartePanter",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -3103,7 +3103,7 @@
       },
       {
         "station_id": "st-alnjfwuojxye",
-        "vehicle_type_id": "car-combustion_diesel-passenger-9",
+        "vehicle_type_id": "car-combustion_diesel-passenger-9-peugeot-traveler-manual-nav",
         "naam": "DeZwarteReiziger",
         "merk": "Peugeot",
         "model": "traveler",
@@ -3125,7 +3125,7 @@
       },
       {
         "station_id": "st-oxqsbmbuatwv",
-        "vehicle_type_id": "car-combustion_diesel-passenger-7",
+        "vehicle_type_id": "car-combustion_diesel-passenger-7-seat-alhambra-manual",
         "naam": "Dixie",
         "merk": "Seat",
         "model": "Alhambra",
@@ -3144,7 +3144,7 @@
       },
       {
         "station_id": "st-cvnoqzolagfj",
-        "vehicle_type_id": "car-combustion-van-2",
+        "vehicle_type_id": "car-combustion-van-2-fiat-doblo-cargo-manual",
         "naam": "Dobbel",
         "merk": "Fiat",
         "model": "Doblo Cargo",
@@ -3165,7 +3165,7 @@
       },
       {
         "station_id": "st-bfdwspfyxjaa",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-honda-hr-v-automatic",
         "naam": "Dobbie",
         "merk": "Honda",
         "model": "HR-V",
@@ -3187,7 +3187,7 @@
       },
       {
         "station_id": "st-puiikcgpcvxm",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-fiat-doblo-manual",
         "naam": "Doblo",
         "merk": "Fiat",
         "model": "doblo",
@@ -3209,7 +3209,7 @@
       },
       {
         "station_id": "st-bsbalbkhfnxi",
-        "vehicle_type_id": "car-combustion-van-2",
+        "vehicle_type_id": "car-combustion-van-2-fiat-doblo-manual-nav",
         "naam": "DobLokeren",
         "merk": "Fiat",
         "model": "doblo",
@@ -3233,7 +3233,7 @@
       },
       {
         "station_id": "st-cdpvginqbsoq",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-fiat-doblo-manual",
         "naam": "DoeMaar",
         "merk": "Fiat",
         "model": "doblo",
@@ -3254,7 +3254,7 @@
       },
       {
         "station_id": "st-hwloqssrcisd",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-dacia-dokker-manual",
         "naam": "DokkerBernadette",
         "merk": "Dacia",
         "model": "Dokker",
@@ -3275,7 +3275,7 @@
       },
       {
         "station_id": "st-pldhifbuzbai",
-        "vehicle_type_id": "car-combustion-van-4",
+        "vehicle_type_id": "car-combustion-van-4-dacia-dokker-manual",
         "naam": "Dokkerrood",
         "merk": "Dacia",
         "model": "Dokker",
@@ -3298,7 +3298,7 @@
       },
       {
         "station_id": "st-aohecnbjpquh",
-        "vehicle_type_id": "car-combustion_diesel-van-2",
+        "vehicle_type_id": "car-combustion_diesel-van-2-dacia-dokker-manual",
         "naam": "Dokky",
         "merk": "Dacia",
         "model": "Dokker",
@@ -3320,7 +3320,7 @@
       },
       {
         "station_id": "st-tvqhyrkzppaa",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-toyota-verso-s-manual",
         "naam": "Donky",
         "merk": "Toyota",
         "model": "Verso S",
@@ -3339,7 +3339,7 @@
       },
       {
         "station_id": "st-ocmdwnopvktb",
-        "vehicle_type_id": "car-combustion-van-4",
+        "vehicle_type_id": "car-combustion-van-4-citroen-nemo-manual",
         "naam": "Dory",
         "merk": "Citroën",
         "model": "Nemo",
@@ -3361,7 +3361,7 @@
       },
       {
         "station_id": "st-tawgxlxxodoh",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-dacia-dokker-manual",
         "naam": "Dre",
         "merk": "Dacia",
         "model": "Dokker",
@@ -3382,7 +3382,7 @@
       },
       {
         "station_id": "st-erpmohkdfcsi",
-        "vehicle_type_id": "car-combustion-van-3",
+        "vehicle_type_id": "car-combustion-van-3-citroen-berlingo-manual",
         "naam": "DriezitCargo",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -3406,7 +3406,7 @@
       },
       {
         "station_id": "st-jybpfulggucv",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-manual-nav",
         "naam": "Drunne",
         "merk": "Opel",
         "model": "Corsa",
@@ -3428,7 +3428,7 @@
       },
       {
         "station_id": "st-edauormviolz",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual-nav",
         "naam": "Duplo",
         "merk": "Renault",
         "model": "Kangoo",
@@ -3449,7 +3449,7 @@
       },
       {
         "station_id": "st-cjbifngxwxyz",
-        "vehicle_type_id": "car-electric-van-5",
+        "vehicle_type_id": "car-electric-van-5-citroen-e-berlingo-automatic-nav",
         "naam": "E-DidiBerli",
         "merk": "Citroën",
         "model": "e-Berlingo",
@@ -3473,7 +3473,7 @@
       },
       {
         "station_id": "st-kgexfemjupwx",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-manual",
         "naam": "EddyDeCaddy",
         "merk": "Volkswagen",
         "model": "Caddy",
@@ -3494,7 +3494,7 @@
       },
       {
         "station_id": "st-zxysnclxwkmz",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-partner-manual-nav",
         "naam": "Edmond",
         "merk": "Peugeot",
         "model": "Partner",
@@ -3516,7 +3516,7 @@
       },
       {
         "station_id": "st-ucqwfncrvevx",
-        "vehicle_type_id": "car-electric-van-5",
+        "vehicle_type_id": "car-electric-van-5-citroen-e-berlingo-automatic",
         "naam": "Eisbaer",
         "merk": "Citroën",
         "model": "e-Berlingo",
@@ -3536,7 +3536,7 @@
       },
       {
         "station_id": "st-cwdapfaayppe",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-kia-e-niro-automatic",
         "naam": "eKia",
         "merk": "Kia",
         "model": "e-Niro",
@@ -3555,7 +3555,7 @@
       },
       {
         "station_id": "st-hmkonpvoefjw",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-nissan-leaf-automatic",
         "naam": "ElektrischBlaadje",
         "merk": "Nissan",
         "model": "Leaf",
@@ -3573,7 +3573,7 @@
       },
       {
         "station_id": "st-ldjhtwawmevq",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-volkswagen-id3-automatic-nav",
         "naam": "Elektrixie",
         "merk": "Volkswagen",
         "model": "ID3",
@@ -3595,7 +3595,7 @@
       },
       {
         "station_id": "st-bgmhpriyitcv",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic",
         "naam": "Elektron",
         "merk": "Renault",
         "model": "Zoe",
@@ -3614,7 +3614,7 @@
       },
       {
         "station_id": "st-ktmzoipzzdkc",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-ix20-manual-nav",
         "naam": "Elix",
         "merk": "Hyundai",
         "model": "iX20",
@@ -3636,7 +3636,7 @@
       },
       {
         "station_id": "st-pdtxmprobrmz",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-renault-megane-scenic-manual",
         "naam": "ElsRoelof",
         "merk": "Renault",
         "model": "Megane Scenic",
@@ -3655,7 +3655,7 @@
       },
       {
         "station_id": "st-orjbglqgsfyt",
-        "vehicle_type_id": "car-combustion_diesel-passenger-7",
+        "vehicle_type_id": "car-combustion_diesel-passenger-7-ford-grand-c-max-manual",
         "naam": "ElVergatario",
         "merk": "Ford",
         "model": "Grand C-MAX",
@@ -3676,7 +3676,7 @@
       },
       {
         "station_id": "st-znotcqryxjqu",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-peugeot-207-manual",
         "naam": "Elza",
         "merk": "Peugeot",
         "model": "207",
@@ -3695,7 +3695,7 @@
       },
       {
         "station_id": "st-vkuomasguoqv",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-ford-grand-c-max-manual",
         "naam": "Emiel",
         "merk": "Ford",
         "model": "Grand C-MAX",
@@ -3717,7 +3717,7 @@
       },
       {
         "station_id": "st-ezxqcdjxbspu",
-        "vehicle_type_id": "car-combustion_diesel-van-3",
+        "vehicle_type_id": "car-combustion_diesel-van-3-peugeot-expert-manual",
         "naam": "Ems2.0",
         "merk": "Peugeot",
         "model": "Expert",
@@ -3736,7 +3736,7 @@
       },
       {
         "station_id": "st-ywpauwqfnwsh",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-skoda-enyaq-automatic-nav",
         "naam": "Enyatriek",
         "merk": "Skoda",
         "model": "Enyaq",
@@ -3758,7 +3758,7 @@
       },
       {
         "station_id": "st-wailpywfoarp",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-ford-mondeo-manual-nav",
         "naam": "Etienne",
         "merk": "Ford",
         "model": "Mondeo",
@@ -3779,7 +3779,7 @@
       },
       {
         "station_id": "st-ddinhonptgei",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual",
         "naam": "Fabia",
         "merk": "Skoda",
         "model": "Fabia",
@@ -3801,7 +3801,7 @@
       },
       {
         "station_id": "st-mvonawwgnpyw",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-combi-manual",
         "naam": "Fabienne",
         "merk": "Skoda",
         "model": "Fabia Combi",
@@ -3822,7 +3822,7 @@
       },
       {
         "station_id": "st-xqtojzeqehxt",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-combi-manual-nav",
         "naam": "Fabio",
         "merk": "Skoda",
         "model": "Fabia Combi",
@@ -3847,7 +3847,7 @@
       },
       {
         "station_id": "st-ugvzcbbnpqtn",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-manual-nav",
         "naam": "Felice",
         "merk": "Volkswagen",
         "model": "Golf",
@@ -3869,7 +3869,7 @@
       },
       {
         "station_id": "st-ncspqdcusmtt",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual",
         "naam": "Felipe2",
         "merk": "Skoda",
         "model": "Fabia",
@@ -3890,7 +3890,7 @@
       },
       {
         "station_id": "st-jztjngjftuye",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
         "naam": "Felix",
         "merk": "Renault",
         "model": "Zoe",
@@ -3910,7 +3910,7 @@
       },
       {
         "station_id": "st-gssmutrpjyji",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-sandero-manual",
         "naam": "Fertotta",
         "merk": "Dacia",
         "model": "Sandero",
@@ -3931,7 +3931,7 @@
       },
       {
         "station_id": "st-fpnzmnjumkse",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-fiat-qubo-manual",
         "naam": "Fialux",
         "merk": "Fiat",
         "model": "Qubo",
@@ -3950,7 +3950,7 @@
       },
       {
         "station_id": "st-ekhchjhxgmmw",
-        "vehicle_type_id": "car-hybrid-passenger-4",
+        "vehicle_type_id": "car-hybrid-passenger-4-fiat-500-manual",
         "naam": "Fiatiny",
         "merk": "Fiat",
         "model": "500",
@@ -3969,7 +3969,7 @@
       },
       {
         "station_id": "st-gcbkeoltqebo",
-        "vehicle_type_id": "car-combustion-passenger-3",
+        "vehicle_type_id": "car-combustion-passenger-3-ford-fiesta-manual",
         "naam": "FiestaEva",
         "merk": "Ford",
         "model": "Fiesta",
@@ -3988,7 +3988,7 @@
       },
       {
         "station_id": "st-gqtwknxhdtvq",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-fiat-tipo-manual-nav",
         "naam": "FifiJunior",
         "merk": "Fiat",
         "model": "Tipo",
@@ -4009,7 +4009,7 @@
       },
       {
         "station_id": "st-tvanuqmenzga",
-        "vehicle_type_id": "car-hybrid-passenger-5",
+        "vehicle_type_id": "car-hybrid-passenger-5-honda-civic-hybride-automatic-nav",
         "naam": "Fillemon",
         "merk": "Honda",
         "model": "Civic Hybride",
@@ -4030,7 +4030,7 @@
       },
       {
         "station_id": "st-evavcdofhvod",
-        "vehicle_type_id": "car-combustion_diesel-van-7",
+        "vehicle_type_id": "car-combustion_diesel-van-7-toyota-proace-verso-automatic-nav",
         "naam": "Fillmore",
         "merk": "Toyota",
         "model": "ProAce verso",
@@ -4054,7 +4054,7 @@
       },
       {
         "station_id": "st-yqshnhqdhtoa",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-combi-manual",
         "naam": "Firebird",
         "merk": "Skoda",
         "model": "Octavia Combi",
@@ -4075,7 +4075,7 @@
       },
       {
         "station_id": "st-gdomfrmfbkmy",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
         "naam": "Flashke",
         "merk": "Renault",
         "model": "Zoe",
@@ -4097,7 +4097,7 @@
       },
       {
         "station_id": "st-pqynmussvfxl",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-dubbele-cabine-5pl-lichte-vracht-2-0-tdi-eu6-scr-bmt-1-manual",
         "naam": "Flexi",
         "merk": "Volkswagen",
         "model": "DUBBELE CABINE*5PL*LICHTE VRACHT*2.0 TDI EU6 SCR BMT 1",
@@ -4118,7 +4118,7 @@
       },
       {
         "station_id": "st-ejplbiyidlgo",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-sandero-manual",
         "naam": "Flo",
         "merk": "Dacia",
         "model": "Sandero",
@@ -4139,7 +4139,7 @@
       },
       {
         "station_id": "st-voblmojsitjp",
-        "vehicle_type_id": "car-electric-van-5",
+        "vehicle_type_id": "car-electric-van-5-opel-combo-automatic",
         "naam": "Floor",
         "merk": "Opel",
         "model": "Combo",
@@ -4157,7 +4157,7 @@
       },
       {
         "station_id": "st-poqckigwhfqr",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-nissan-note-manual",
         "naam": "Florastje",
         "merk": "Nissan",
         "model": "Note",
@@ -4178,7 +4178,7 @@
       },
       {
         "station_id": "st-pkhfvscdsvad",
-        "vehicle_type_id": "car-hybrid-passenger-4",
+        "vehicle_type_id": "car-hybrid-passenger-4-toyota-yaris-automatic",
         "naam": "Florentina",
         "merk": "Toyota",
         "model": "Yaris",
@@ -4197,7 +4197,7 @@
       },
       {
         "station_id": "st-mvaocdbqqqwb",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-ford-focus-manual",
         "naam": "Focus",
         "merk": "Ford",
         "model": "Focus",
@@ -4216,7 +4216,7 @@
       },
       {
         "station_id": "st-sbdffawhadar",
-        "vehicle_type_id": "car-combustion_diesel-passenger-7",
+        "vehicle_type_id": "car-combustion_diesel-passenger-7-citroen-c4-grand-spacetourer-automatic-nav",
         "naam": "Fonzie",
         "merk": "Citroën",
         "model": "C4 grand spacetourer",
@@ -4240,7 +4240,7 @@
       },
       {
         "station_id": "st-lkakmzyqqugh",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-ford-b-max-manual-nav",
         "naam": "FordDeMax",
         "merk": "Ford",
         "model": "B-max",
@@ -4264,7 +4264,7 @@
       },
       {
         "station_id": "st-uytvzxraccxs",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual",
         "naam": "Framboiseke",
         "merk": "Renault",
         "model": "Kangoo",
@@ -4285,7 +4285,7 @@
       },
       {
         "station_id": "st-myfbqdaiphmd",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-variant-manual-nav",
         "naam": "FrankyXL",
         "merk": "Volkswagen",
         "model": "Golf Variant",
@@ -4308,7 +4308,7 @@
       },
       {
         "station_id": "st-iqedovmhkkeg",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-tesla-model-y-wit-automatic-nav",
         "naam": "FreddieStarman",
         "merk": "Tesla",
         "model": "Model Y (wit)",
@@ -4328,7 +4328,7 @@
       },
       {
         "station_id": "st-owfrtbhkhjxl",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-maxi-manual",
         "naam": "FreddyDeKeddy",
         "merk": "Volkswagen",
         "model": "Caddy Maxi",
@@ -4350,7 +4350,7 @@
       },
       {
         "station_id": "st-ieeizomgijkh",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volvo-v40-manual-nav",
         "naam": "Frihet",
         "merk": "Volvo",
         "model": "V40",
@@ -4372,7 +4372,7 @@
       },
       {
         "station_id": "st-exeoaxlsvbqk",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-ford-fiesta-manual",
         "naam": "FrostyFiesta",
         "merk": "Ford",
         "model": "Fiesta",
@@ -4391,7 +4391,7 @@
       },
       {
         "station_id": "st-fytocpdalbtt",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-manual",
         "naam": "FuHyundai",
         "merk": "Hyundai",
         "model": "i20",
@@ -4409,7 +4409,7 @@
       },
       {
         "station_id": "st-nuytakyzcdgr",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-renault-kangoo-manual",
         "naam": "Gangurru",
         "merk": "Renault",
         "model": "Kangoo",
@@ -4434,7 +4434,7 @@
       },
       {
         "station_id": "st-ndpdkzmogbej",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-citroen-c3-picasso-manual",
         "naam": "Gec",
         "merk": "Citroën",
         "model": "C3 Picasso",
@@ -4455,7 +4455,7 @@
       },
       {
         "station_id": "st-rheceyznuyqi",
-        "vehicle_type_id": "car-combustion-passenger-3",
+        "vehicle_type_id": "car-combustion-passenger-3-toyota-aygo-manual",
         "naam": "Gecko",
         "merk": "Toyota",
         "model": "Aygo",
@@ -4474,7 +4474,7 @@
       },
       {
         "station_id": "st-fmsvhzjgnuah",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-nissan-micra-manual",
         "naam": "Gertruud",
         "merk": "Nissan",
         "model": "Micra",
@@ -4495,7 +4495,7 @@
       },
       {
         "station_id": "st-evhvzvbqfprb",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-mercedes-a-manual",
         "naam": "Gina",
         "merk": "Mercedes",
         "model": "A",
@@ -4513,7 +4513,7 @@
       },
       {
         "station_id": "st-cqvzgnttkcvu",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-renault-kangoo-manual",
         "naam": "Gladiool",
         "merk": "Renault",
         "model": "Kangoo",
@@ -4532,7 +4532,7 @@
       },
       {
         "station_id": "st-xqloqpqogikh",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-ford-fiesta-manual",
         "naam": "Glarry",
         "merk": "Ford",
         "model": "Fiesta",
@@ -4554,7 +4554,7 @@
       },
       {
         "station_id": "st-venujyzectxr",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual",
         "naam": "GOCAR",
         "merk": "Renault",
         "model": "Kangoo",
@@ -4573,7 +4573,7 @@
       },
       {
         "station_id": "st-aorwwipglwpu",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-manual-nav",
         "naam": "Golfkar",
         "merk": "Volkswagen",
         "model": "Golf",
@@ -4595,7 +4595,7 @@
       },
       {
         "station_id": "st-fkwtbdujfmwv",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-variant-manual-nav",
         "naam": "GolfkarXL",
         "merk": "Volkswagen",
         "model": "Golf Variant",
@@ -4617,7 +4617,7 @@
       },
       {
         "station_id": "st-lfhaizwbjxuk",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-sportsvan-manual",
         "naam": "GolfMuinkpark",
         "merk": "Volkswagen",
         "model": "Golf Sportsvan",
@@ -4638,7 +4638,7 @@
       },
       {
         "station_id": "st-olqfidenjfwf",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-tesla-model-3-automatic",
         "naam": "Gorki",
         "merk": "Tesla",
         "model": "Model 3",
@@ -4656,7 +4656,7 @@
       },
       {
         "station_id": "st-eghtwbisirpc",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-partner-tepee-manual-nav",
         "naam": "Gorpie",
         "merk": "Peugeot",
         "model": "Partner Tepee",
@@ -4677,7 +4677,7 @@
       },
       {
         "station_id": "st-iphudshkobor",
-        "vehicle_type_id": "car-electric-passenger-4",
+        "vehicle_type_id": "car-electric-passenger-4-dacia-spring-extreme-electric-65-ecosmart-automatic",
         "naam": "Gran-eSmith",
         "merk": "Dacia",
         "model": "Spring Extreme Electric 65 - EcoSmart",
@@ -4695,7 +4695,7 @@
       },
       {
         "station_id": "st-gnjrzmxpzeyv",
-        "vehicle_type_id": "car-combustion_diesel-van-7",
+        "vehicle_type_id": "car-combustion_diesel-van-7-renault-trafic-manual-nav",
         "naam": "GrijzeTrafibus",
         "merk": "Renault",
         "model": "Trafic",
@@ -4717,7 +4717,7 @@
       },
       {
         "station_id": "st-nrlrxvljqmih",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-r5-automatic-nav",
         "naam": "GroeneMichel",
         "merk": "Renault",
         "model": "R5",
@@ -4740,7 +4740,7 @@
       },
       {
         "station_id": "st-yjeidhzsqnbo",
-        "vehicle_type_id": "car-hybrid-passenger-5",
+        "vehicle_type_id": "car-hybrid-passenger-5-honda-jazz-automatic",
         "naam": "GroenJazzke",
         "merk": "Honda",
         "model": "Jazz",
@@ -4761,7 +4761,7 @@
       },
       {
         "station_id": "st-ldsvsthashsy",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual",
         "naam": "GroteSmurf",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -4783,7 +4783,7 @@
       },
       {
         "station_id": "st-ggsjbcalnusn",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
         "naam": "GuitigeAubergine",
         "merk": "Renault",
         "model": "Zoe",
@@ -4804,7 +4804,7 @@
       },
       {
         "station_id": "st-uwqfcqeqqujn",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-dacia-dokker-manual-nav",
         "naam": "Gustavo",
         "merk": "Dacia",
         "model": "Dokker",
@@ -4828,7 +4828,7 @@
       },
       {
         "station_id": "st-ufzasocialff",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-peugeot-208-manual",
         "naam": "Gwydo",
         "merk": "Peugeot",
         "model": "208",
@@ -4847,7 +4847,7 @@
       },
       {
         "station_id": "st-advxmwkucyte",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-agila-manual",
         "naam": "Habibi",
         "merk": "Opel",
         "model": "Agila",
@@ -4870,7 +4870,7 @@
       },
       {
         "station_id": "st-eyygptfvekqw",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-hyundai-kona-kauai-automatic-nav",
         "naam": "HaKonaWattata",
         "merk": "Hyundai",
         "model": "Kona Kauai",
@@ -4893,7 +4893,7 @@
       },
       {
         "station_id": "st-vwghibyamtze",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-opel-combo-manual",
         "naam": "Hati",
         "merk": "Opel",
         "model": "Combo",
@@ -4917,7 +4917,7 @@
       },
       {
         "station_id": "st-emhzmdrbyota",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-renault-clio-bros-manual",
         "naam": "Havre8",
         "merk": "Renault",
         "model": "Clio Bros",
@@ -4938,7 +4938,7 @@
       },
       {
         "station_id": "st-qnbqxdytnbcz",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-ford-fiesta-manual",
         "naam": "HetNarrenschip",
         "merk": "Ford",
         "model": "Fiesta",
@@ -4957,7 +4957,7 @@
       },
       {
         "station_id": "st-jgpujnnadybp",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-manual-nav",
         "naam": "HeyYouDaar",
         "merk": "Hyundai",
         "model": "i20",
@@ -4978,7 +4978,7 @@
       },
       {
         "station_id": "st-ngktpmxpuras",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-honda-jazz-automatic",
         "naam": "HondJazz",
         "merk": "Honda",
         "model": "Jazz",
@@ -5001,7 +5001,7 @@
       },
       {
         "station_id": "st-asjdgvzkzqui",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-logan-mcv-sce-75-manual",
         "naam": "Hupmet",
         "merk": "Dacia",
         "model": "Logan MCV SCe 75",
@@ -5020,7 +5020,7 @@
       },
       {
         "station_id": "st-pfbdgwdborqb",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-seat-ibiza-manual",
         "naam": "Hygge",
         "merk": "Seat",
         "model": "Ibiza",
@@ -5039,7 +5039,7 @@
       },
       {
         "station_id": "st-ejwbrwjpjrfe",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-manual-nav",
         "naam": "Hyundaii20",
         "merk": "Hyundai",
         "model": "i20",
@@ -5061,7 +5061,7 @@
       },
       {
         "station_id": "st-qkfngrdewztd",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-3-automatic-nav",
         "naam": "ID-Voerman",
         "merk": "Volkswagen",
         "model": "ID.3",
@@ -5084,7 +5084,7 @@
       },
       {
         "station_id": "st-gsgsmvucxhte",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
         "naam": "IpioZoe",
         "merk": "Renault",
         "model": "Zoe",
@@ -5107,7 +5107,7 @@
       },
       {
         "station_id": "st-wtoaznkqlvnr",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-rifter-manual-nav",
         "naam": "Isidoor",
         "merk": "Peugeot",
         "model": "Rifter",
@@ -5129,7 +5129,7 @@
       },
       {
         "station_id": "st-vemexeqadaba",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-10-1-0-limited-edition-66m5-manual",
         "naam": "Itientje",
         "merk": "Hyundai",
         "model": "10 1.0 limited edition 66M5",
@@ -5148,7 +5148,7 @@
       },
       {
         "station_id": "st-fzroqrxiejvp",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-renault-clio-manual",
         "naam": "Janice",
         "merk": "Renault",
         "model": "Clio",
@@ -5170,7 +5170,7 @@
       },
       {
         "station_id": "st-goppgsotfrod",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-rifter-manual",
         "naam": "Javeve",
         "merk": "Peugeot",
         "model": "Rifter",
@@ -5194,7 +5194,7 @@
       },
       {
         "station_id": "st-bsuurbgchurf",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual",
         "naam": "Jean",
         "merk": "Skoda",
         "model": "Fabia",
@@ -5216,7 +5216,7 @@
       },
       {
         "station_id": "st-mtptqbxeoovz",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-new-sandero-manual",
         "naam": "Jef74",
         "merk": "Dacia",
         "model": "New Sandero",
@@ -5237,7 +5237,7 @@
       },
       {
         "station_id": "st-bhvaczqzpcqe",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-passat-manual",
         "naam": "Jerom",
         "merk": "Volkswagen",
         "model": "Passat",
@@ -5256,7 +5256,7 @@
       },
       {
         "station_id": "st-vlodhszyygyn",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-manual",
         "naam": "Jimmy",
         "merk": "Hyundai",
         "model": "i20",
@@ -5275,7 +5275,7 @@
       },
       {
         "station_id": "st-vsgjfddrpywc",
-        "vehicle_type_id": "car-combustion_diesel-passenger-8",
+        "vehicle_type_id": "car-combustion_diesel-passenger-8-renault-trafic-passenger-personenwagen-8-zitplaatsen-manual-nav",
         "naam": "Johanna",
         "merk": "Renault Trafic Passenger",
         "model": "Personenwagen (8 zitplaatsen)",
@@ -5296,7 +5296,7 @@
       },
       {
         "station_id": "st-lzvglilxjxpl",
-        "vehicle_type_id": "car-combustion-van-7",
+        "vehicle_type_id": "car-combustion-van-7-volkswagen-caddy-maxi-automatic",
         "naam": "Josie",
         "merk": "Volkswagen",
         "model": "Caddy Maxi",
@@ -5315,7 +5315,7 @@
       },
       {
         "station_id": "st-bvlkbewrltrx",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-manual-nav",
         "naam": "Joske",
         "merk": "Skoda",
         "model": "Octavia",
@@ -5338,7 +5338,7 @@
       },
       {
         "station_id": "st-jjeamwilhtxe",
-        "vehicle_type_id": "car-hybrid-passenger-5",
+        "vehicle_type_id": "car-hybrid-passenger-5-toyota-yaris-hybride-automatic",
         "naam": "JoyNButterflies",
         "merk": "Toyota",
         "model": "Yaris hybride",
@@ -5360,7 +5360,7 @@
       },
       {
         "station_id": "st-ecykugconimo",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-roomster-manual",
         "naam": "JPSkodaRoomster",
         "merk": "Skoda",
         "model": "Roomster",
@@ -5382,7 +5382,7 @@
       },
       {
         "station_id": "st-wpadhinomyaa",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual-nav",
         "naam": "Jubel",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -5405,7 +5405,7 @@
       },
       {
         "station_id": "st-gijpflkfcwpu",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-kia-eniro-automatic-nav",
         "naam": "JudoKia",
         "merk": "Kia",
         "model": "eNiro",
@@ -5429,7 +5429,7 @@
       },
       {
         "station_id": "st-efeoaqsmaede",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-sandero-manual",
         "naam": "Julio",
         "merk": "Dacia",
         "model": "Sandero",
@@ -5450,7 +5450,7 @@
       },
       {
         "station_id": "st-bjsanptgajjx",
-        "vehicle_type_id": "car-combustion_diesel-van-3",
+        "vehicle_type_id": "car-combustion_diesel-van-3-citroen-jumpy-manual-nav",
         "naam": "Jumpy",
         "merk": "Citroën",
         "model": "Jumpy",
@@ -5471,7 +5471,7 @@
       },
       {
         "station_id": "st-ojinctmirivg",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-kamiq-manual",
         "naam": "K-Kamiq",
         "merk": "Skoda",
         "model": "Kamiq",
@@ -5492,7 +5492,7 @@
       },
       {
         "station_id": "st-nijpjajtzbyf",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual",
         "naam": "Kafka",
         "merk": "Skoda",
         "model": "Fabia",
@@ -5513,7 +5513,7 @@
       },
       {
         "station_id": "st-hbpdmrhbacyw",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-manual",
         "naam": "Kameleon",
         "merk": "Volkswagen",
         "model": "Caddy",
@@ -5532,7 +5532,7 @@
       },
       {
         "station_id": "st-nrwvfvxtmvjs",
-        "vehicle_type_id": "car-combustion-van-2",
+        "vehicle_type_id": "car-combustion-van-2-volkswagen-caddy-manual",
         "naam": "KamielCaddy",
         "merk": "Volkswagen",
         "model": "Caddy",
@@ -5553,7 +5553,7 @@
       },
       {
         "station_id": "st-bxdrxrojsjhe",
-        "vehicle_type_id": "car-electric-passenger-4",
+        "vehicle_type_id": "car-electric-passenger-4-dacia-spring-automatic",
         "naam": "Kaneli",
         "merk": "Dacia",
         "model": "Spring",
@@ -5571,7 +5571,7 @@
       },
       {
         "station_id": "st-myilzczitlpq",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual-nav",
         "naam": "KangooKoudeKeuken",
         "merk": "Renault",
         "model": "Kangoo",
@@ -5594,7 +5594,7 @@
       },
       {
         "station_id": "st-qmqlljxcyrod",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-sandero-stepway-manual-nav",
         "naam": "Kapida",
         "merk": "Dacia",
         "model": "sandero stepway",
@@ -5616,7 +5616,7 @@
       },
       {
         "station_id": "st-mhxxeanbnywz",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-automatic-nav",
         "naam": "KardinaalTiegie",
         "merk": "Citroën",
         "model": "C3",
@@ -5638,7 +5638,7 @@
       },
       {
         "station_id": "st-oczpsytoyoqf",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-manual",
         "naam": "Karekiet",
         "merk": "Volkswagen",
         "model": "Caddy",
@@ -5660,7 +5660,7 @@
       },
       {
         "station_id": "st-egjqkusvsait",
-        "vehicle_type_id": "car-combustion-passenger-2",
+        "vehicle_type_id": "car-combustion-passenger-2-mercedes-benz-a-170-manual",
         "naam": "Kareltje",
         "merk": "Mercedes-Benz",
         "model": "A-170",
@@ -5682,7 +5682,7 @@
       },
       {
         "station_id": "st-xcospkcxftfv",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-partner-tepee-manual",
         "naam": "Karmelauto",
         "merk": "Peugeot",
         "model": "Partner Tepee",
@@ -5701,7 +5701,7 @@
       },
       {
         "station_id": "st-viqbszgikyyc",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-volvo-v60-d2-kinetic-eco-manual-nav",
         "naam": "Kat",
         "merk": "Volvo",
         "model": "V60 D2 Kinetic Eco",
@@ -5722,7 +5722,7 @@
       },
       {
         "station_id": "st-cthxdapzggve",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volvo-v40-automatic",
         "naam": "Kelly",
         "merk": "Volvo",
         "model": "V40",
@@ -5741,7 +5741,7 @@
       },
       {
         "station_id": "st-grhxblnkxryz",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-hyundai-i30-manual",
         "naam": "Ketje",
         "merk": "Hyundai",
         "model": "i30",
@@ -5762,7 +5762,7 @@
       },
       {
         "station_id": "st-jfjypulhhkhq",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-kia-sportage-automatic-nav",
         "naam": "Kiaat",
         "merk": "Kia",
         "model": "Sportage",
@@ -5784,7 +5784,7 @@
       },
       {
         "station_id": "st-zhhsjycoctgj",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-kia-cee-d-sw-manual",
         "naam": "Kianoe",
         "merk": "KIA CEE'D",
         "model": "SW",
@@ -5805,7 +5805,7 @@
       },
       {
         "station_id": "st-dqvuyebrmzsw",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-kia-rio-manual",
         "naam": "KiaSophia",
         "merk": "Kia",
         "model": "Rio",
@@ -5826,7 +5826,7 @@
       },
       {
         "station_id": "st-cwtxuhoudqfq",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-renault-grand-scenic-manual-nav",
         "naam": "KihaluMaes",
         "merk": "Renault",
         "model": "Grand Scenic",
@@ -5848,7 +5848,7 @@
       },
       {
         "station_id": "st-nvwhywoobanu",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-fiat500-fiat500-manual",
         "naam": "KleinMaarFijn",
         "merk": "FIAT500",
         "model": "FIAT500",
@@ -5870,7 +5870,7 @@
       },
       {
         "station_id": "st-uyzdskufgqgi",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-polo-manual",
         "naam": "Korre",
         "merk": "Volkswagen",
         "model": "Polo",
@@ -5889,7 +5889,7 @@
       },
       {
         "station_id": "st-spyymttzclwl",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-bayon-automatic",
         "naam": "Kropotkin",
         "merk": "Hyundai",
         "model": "Bayon",
@@ -5908,7 +5908,7 @@
       },
       {
         "station_id": "st-gnahedznjwup",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-citroen-berlingo-multispace-manual",
         "naam": "Kwienieta",
         "merk": "Citroën",
         "model": "Berlingo Multispace",
@@ -5927,7 +5927,7 @@
       },
       {
         "station_id": "st-nvzfrqcsadqh",
-        "vehicle_type_id": "car-hybrid-passenger-7",
+        "vehicle_type_id": "car-hybrid-passenger-7-toyota-prius-automatic-nav",
         "naam": "Ky-oto",
         "merk": "Toyota",
         "model": "prius +",
@@ -5948,7 +5948,7 @@
       },
       {
         "station_id": "st-wbchugrwnqhz",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-ix20-manual-nav",
         "naam": "LaBagnole",
         "merk": "Hyundai",
         "model": "iX20",
@@ -5969,7 +5969,7 @@
       },
       {
         "station_id": "st-phjigwjqfcdy",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-3-automatic-nav",
         "naam": "LaBlanche",
         "merk": "Volkswagen",
         "model": "ID.3",
@@ -5990,7 +5990,7 @@
       },
       {
         "station_id": "st-tbzinrgfveqk",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-renault-clio-grandtour-iv-manual-nav",
         "naam": "LadyInRed",
         "merk": "Renault",
         "model": "Clio Grandtour IV",
@@ -6012,7 +6012,7 @@
       },
       {
         "station_id": "st-qhdvubwcmzgv",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-lancia-ypsilon-manual",
         "naam": "LadyLancia",
         "merk": "Lancia",
         "model": "Ypsilon",
@@ -6034,7 +6034,7 @@
       },
       {
         "station_id": "st-kiegicbnsjyz",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-fiat-500l-trekking-beats-1-6-mjet-105-hp-manual",
         "naam": "LaFiata",
         "merk": "Fiat 500L",
         "model": "Trekking Beats 1.6 Mjet 105 HP",
@@ -6055,7 +6055,7 @@
       },
       {
         "station_id": "st-asvdnghkqydi",
-        "vehicle_type_id": "car-combustion_diesel-van-9",
+        "vehicle_type_id": "car-combustion_diesel-van-9-renault-trafic-manual-nav",
         "naam": "LambiekTrafiek",
         "merk": "Renault",
         "model": "Trafic",
@@ -6080,7 +6080,7 @@
       },
       {
         "station_id": "st-tmypfvtscpxa",
-        "vehicle_type_id": "car-electric-passenger-4",
+        "vehicle_type_id": "car-electric-passenger-4-zoe-intens-automatic",
         "naam": "Lea",
         "merk": "zoe",
         "model": "Intens",
@@ -6098,7 +6098,7 @@
       },
       {
         "station_id": "st-ljrebtmdaqjs",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-nissan-leaf-40kwh-automatic-nav",
         "naam": "Leafje",
         "merk": "Nissan",
         "model": "LEAF 40KWH",
@@ -6119,7 +6119,7 @@
       },
       {
         "station_id": "st-vxacbqktczzd",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-touran-manual-nav",
         "naam": "LeenEenS",
         "merk": "Volkswagen",
         "model": "Touran",
@@ -6140,7 +6140,7 @@
       },
       {
         "station_id": "st-kkjzaomzxoer",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-nissan-leaf-automatic",
         "naam": "LenteLeafje",
         "merk": "Nissan",
         "model": "Leaf",
@@ -6160,7 +6160,7 @@
       },
       {
         "station_id": "st-cjunjbcmxgod",
-        "vehicle_type_id": "car-hybrid-passenger-4",
+        "vehicle_type_id": "car-hybrid-passenger-4-fiat-500-312-manual",
         "naam": "LeoDieCabrio",
         "merk": "Fiat 500",
         "model": "312",
@@ -6179,7 +6179,7 @@
       },
       {
         "station_id": "st-isyfnpadjmso",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-astra-ab-hatchback-manual",
         "naam": "LeonardoNiCabrio",
         "merk": "Opel Astra",
         "model": "AB - Hatchback",
@@ -6200,7 +6200,7 @@
       },
       {
         "station_id": "st-boiiplofxvpr",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-polo-manual",
         "naam": "Leontine",
         "merk": "Volkswagen",
         "model": "Polo",
@@ -6219,7 +6219,7 @@
       },
       {
         "station_id": "st-inycwxktpgdo",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
         "naam": "Leopardo",
         "merk": "Renault",
         "model": "Zoe",
@@ -6240,7 +6240,7 @@
       },
       {
         "station_id": "st-ynwocpplxffo",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-astra-manual",
         "naam": "LepoArtsa",
         "merk": "Opel",
         "model": "Astra",
@@ -6261,7 +6261,7 @@
       },
       {
         "station_id": "st-eiubtzomynfm",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-ford-c-max-manual-nav",
         "naam": "Liebe",
         "merk": "Ford",
         "model": "C-max",
@@ -6284,7 +6284,7 @@
       },
       {
         "station_id": "st-wskcmscbndjx",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-manual-nav",
         "naam": "LindasAutootje",
         "merk": "Opel",
         "model": "Corsa",
@@ -6307,7 +6307,7 @@
       },
       {
         "station_id": "st-xsfhtowtseuq",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-peugeot-108-manual-nav",
         "naam": "Linde",
         "merk": "Peugeot",
         "model": "108",
@@ -6329,7 +6329,7 @@
       },
       {
         "station_id": "st-jdhquthhyumm",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i-10-manual",
         "naam": "LittleBlackCar",
         "merk": "Hyundai",
         "model": "i 10",
@@ -6350,7 +6350,7 @@
       },
       {
         "station_id": "st-punusbjadzut",
-        "vehicle_type_id": "car-combustion_diesel-van-3",
+        "vehicle_type_id": "car-combustion_diesel-van-3-peugeot-expert-l2h1-manual-nav",
         "naam": "LittleCarrier",
         "merk": "Peugeot",
         "model": "Expert L2H1",
@@ -6373,7 +6373,7 @@
       },
       {
         "station_id": "st-cncvrqmfsypv",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i30-manual",
         "naam": "Loddertje",
         "merk": "Hyundai",
         "model": "i30",
@@ -6395,7 +6395,7 @@
       },
       {
         "station_id": "st-laanrgcekdiw",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volvo-v40-manual",
         "naam": "LodeVolvoV40",
         "merk": "Volvo",
         "model": "V40",
@@ -6416,7 +6416,7 @@
       },
       {
         "station_id": "st-xgetwvaceffz",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-opel-zafira-tourer-2-0-cdti-cosmo-manual-nav",
         "naam": "LonestarSapphire",
         "merk": "Opel",
         "model": "Zafira Tourer 2.0 CDTi Cosmo",
@@ -6440,7 +6440,7 @@
       },
       {
         "station_id": "st-jkxxiwvrrzfy",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual",
         "naam": "Lotte",
         "merk": "Renault",
         "model": "Kangoo",
@@ -6459,7 +6459,7 @@
       },
       {
         "station_id": "st-bxwfwgmymxip",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-astra-manual",
         "naam": "LottesAstra",
         "merk": "Opel",
         "model": "Astra",
@@ -6478,7 +6478,7 @@
       },
       {
         "station_id": "st-aozrcsgoxsdp",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-seat-arona-manual-nav",
         "naam": "LuSeatEIs",
         "merk": "Seat",
         "model": "Arona",
@@ -6502,7 +6502,7 @@
       },
       {
         "station_id": "st-jvlpxxehwnmy",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-manual-nav",
         "naam": "MadaGASkar",
         "merk": "Volkswagen",
         "model": "Caddy",
@@ -6523,7 +6523,7 @@
       },
       {
         "station_id": "st-nkkpgnjocqfu",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-renault-scenic-manual-nav",
         "naam": "MadameMiele",
         "merk": "Renault",
         "model": "Scénic",
@@ -6544,7 +6544,7 @@
       },
       {
         "station_id": "st-miimanthjqxy",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-4-pro-150-automatic-nav",
         "naam": "MadamGrijs",
         "merk": "Volkswagen",
         "model": "ID.4 Pro 150",
@@ -6566,7 +6566,7 @@
       },
       {
         "station_id": "st-fxiszxibkjyk",
-        "vehicle_type_id": "car-combustion-van-7",
+        "vehicle_type_id": "car-combustion-van-7-volkswagen-caddy-maxi-manual",
         "naam": "Maddy",
         "merk": "Volkswagen",
         "model": "Caddy Maxi",
@@ -6585,7 +6585,7 @@
       },
       {
         "station_id": "st-yugbormhsfkx",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-mg-szs1-manual",
         "naam": "MagicGuy",
         "merk": "MG",
         "model": "SZS1",
@@ -6604,7 +6604,7 @@
       },
       {
         "station_id": "st-phldmlheahgj",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-nissan-micra-manual",
         "naam": "MagicMicra",
         "merk": "Nissan",
         "model": "Micra",
@@ -6626,7 +6626,7 @@
       },
       {
         "station_id": "st-muvwmrtlsrck",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-opel-zafira-manual-nav",
         "naam": "Mahi",
         "merk": "Opel",
         "model": "Zafira",
@@ -6647,7 +6647,7 @@
       },
       {
         "station_id": "st-ejmascabsyje",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-1-2-tsi-trendline-manual",
         "naam": "Marcel",
         "merk": "Volkswagen",
         "model": "Golf 1.2 TSI Trendline",
@@ -6666,7 +6666,7 @@
       },
       {
         "station_id": "st-hddcjklyfews",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-dacia-lodgy-manual-nav",
         "naam": "Marco",
         "merk": "Dacia",
         "model": "Lodgy",
@@ -6688,7 +6688,7 @@
       },
       {
         "station_id": "st-nlplmdmbzniw",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-picasso-c3-manual",
         "naam": "MargiesPWagon",
         "merk": "Citroën",
         "model": "Picasso C3",
@@ -6710,7 +6710,7 @@
       },
       {
         "station_id": "st-fawhtxmbbotw",
-        "vehicle_type_id": "car-electric-van-5",
+        "vehicle_type_id": "car-electric-van-5-peugeot-partner-full-electric-automatic",
         "naam": "Margootje",
         "merk": "Peugeot",
         "model": "Partner Full Electric",
@@ -6728,7 +6728,7 @@
       },
       {
         "station_id": "st-cvljnqmwmizw",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-toyota-yaris-automatic",
         "naam": "Marie-Jose",
         "merk": "Toyota",
         "model": "Yaris",
@@ -6751,7 +6751,7 @@
       },
       {
         "station_id": "st-hkqdotryaiyk",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i30-manual-nav",
         "naam": "Mariposa",
         "merk": "Hyundai",
         "model": "i30",
@@ -6774,7 +6774,7 @@
       },
       {
         "station_id": "st-ocejqfqxruyb",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-renault-kangoo-manual",
         "naam": "Marjetje",
         "merk": "Renault",
         "model": "Kangoo",
@@ -6793,7 +6793,7 @@
       },
       {
         "station_id": "st-jzixakunsgji",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-ford-c-max-1-6-duratec-5-deur-manual",
         "naam": "Maxie",
         "merk": "Ford",
         "model": "C-Max 1.6 Duratec 5-deur",
@@ -6814,7 +6814,7 @@
       },
       {
         "station_id": "st-slqkmmavolhp",
-        "vehicle_type_id": "car-combustion-van-7",
+        "vehicle_type_id": "car-combustion-van-7-volkswagen-caddy-maxi-manual-nav",
         "naam": "MaxiTaxi",
         "merk": "Volkswagen",
         "model": "Caddy Maxi",
@@ -6838,7 +6838,7 @@
       },
       {
         "station_id": "st-wbqaootxldtn",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-logan-mcv-manual-nav",
         "naam": "Mees",
         "merk": "Dacia",
         "model": "Logan MCV",
@@ -6860,7 +6860,7 @@
       },
       {
         "station_id": "st-mrqptafvlmbw",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-kia-cee-d-manual-nav",
         "naam": "Mekina",
         "merk": "Kia",
         "model": "Cee'd",
@@ -6881,7 +6881,7 @@
       },
       {
         "station_id": "st-auykmnnumgoh",
-        "vehicle_type_id": "car-hybrid-passenger-5",
+        "vehicle_type_id": "car-hybrid-passenger-5-toyota-yaris-automatic-nav",
         "naam": "Melanie",
         "merk": "Toyota",
         "model": "Yaris",
@@ -6902,7 +6902,7 @@
       },
       {
         "station_id": "st-bcrcdkbypszv",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-meriva-manual",
         "naam": "MerivaMariakerke",
         "merk": "Opel",
         "model": "Meriva",
@@ -6925,7 +6925,7 @@
       },
       {
         "station_id": "st-kdfvxmlmcbkb",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-mg-mg5-automatic-nav",
         "naam": "MGElectric",
         "merk": "MG",
         "model": "MG5",
@@ -6945,7 +6945,7 @@
       },
       {
         "station_id": "st-mcosldwcpjlu",
-        "vehicle_type_id": "car-plug_in_hybrid-passenger-5",
+        "vehicle_type_id": "car-plug_in_hybrid-passenger-5-mg-mg-mg-rx6-plugin-hybride-automatic-nav",
         "naam": "MGSusan",
         "merk": "MG",
         "model": "MG MG RX6 PLUGIN Hybride",
@@ -6966,7 +6966,7 @@
       },
       {
         "station_id": "st-ltexqnyrwgqx",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-kia-ceed-manual",
         "naam": "Mia",
         "merk": "Kia",
         "model": "Ceed",
@@ -6988,7 +6988,7 @@
       },
       {
         "station_id": "st-jiwpjacwoern",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-nissan-micra-acetaat-manual-nav",
         "naam": "MicaDeMicra",
         "merk": "Nissan",
         "model": "Micra Acetaat",
@@ -7009,7 +7009,7 @@
       },
       {
         "station_id": "st-dxbgklxqiake",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-mercedes-a-150-manual",
         "naam": "Michelle",
         "merk": "Mercedes",
         "model": "A-150",
@@ -7028,7 +7028,7 @@
       },
       {
         "station_id": "st-apjzqeqvmfrh",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-nissan-micra-manual",
         "naam": "Micramobiel",
         "merk": "Nissan",
         "model": "Micra",
@@ -7050,7 +7050,7 @@
       },
       {
         "station_id": "st-rgdzrbssxtzp",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-manual-nav",
         "naam": "Miel",
         "merk": "Skoda",
         "model": "Octavia",
@@ -7075,7 +7075,7 @@
       },
       {
         "station_id": "st-pgdnkgsjtogn",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-picasso-manual",
         "naam": "Mieleke",
         "merk": "Citroën",
         "model": "C3 Picasso",
@@ -7096,7 +7096,7 @@
       },
       {
         "station_id": "st-gpuripcmckyp",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-renault-clio-manual-nav",
         "naam": "Miesjelin",
         "merk": "Renault",
         "model": "Clio",
@@ -7117,7 +7117,7 @@
       },
       {
         "station_id": "st-icuhwkbrekks",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-ambition-manual",
         "naam": "MikeWazowski",
         "merk": "Skoda",
         "model": "Fabia Ambition",
@@ -7138,7 +7138,7 @@
       },
       {
         "station_id": "st-yxzmmwuwyken",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c4-picasso-manual-nav",
         "naam": "Mila",
         "merk": "Citroën",
         "model": "C4 Picasso",
@@ -7160,7 +7160,7 @@
       },
       {
         "station_id": "st-eyhhkqkbwhty",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-karoq-automatic-nav",
         "naam": "Milan",
         "merk": "Skoda",
         "model": "Karoq",
@@ -7183,7 +7183,7 @@
       },
       {
         "station_id": "st-fzgcnypborrw",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-scala-manual-nav",
         "naam": "Millie",
         "merk": "Skoda",
         "model": "Scala",
@@ -7204,7 +7204,7 @@
       },
       {
         "station_id": "st-vlzivdfdlozp",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-toyota-aygo-automatic",
         "naam": "Mini-mobiel",
         "merk": "Toyota",
         "model": "Aygo",
@@ -7226,7 +7226,7 @@
       },
       {
         "station_id": "st-cjydviokdhrn",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-mini-mini-1-6i-cooper-manual",
         "naam": "MiniMcQueen",
         "merk": "Mini",
         "model": "Mini 1.6i Cooper",
@@ -7245,7 +7245,7 @@
       },
       {
         "station_id": "st-wjrpnasbeydh",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i30-manual",
         "naam": "Miserlou",
         "merk": "Hyundai",
         "model": "i30",
@@ -7264,7 +7264,7 @@
       },
       {
         "station_id": "st-ugodyyvlnccw",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-renault-clio-manual",
         "naam": "MissClio",
         "merk": "Renault",
         "model": "Clio",
@@ -7283,7 +7283,7 @@
       },
       {
         "station_id": "st-dvvcjzpdwjps",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-mokka-automatic-nav",
         "naam": "Mocaccino",
         "merk": "Opel",
         "model": "Mokka",
@@ -7305,7 +7305,7 @@
       },
       {
         "station_id": "st-uhejmczeuxdw",
-        "vehicle_type_id": "car-combustion_diesel-van-6",
+        "vehicle_type_id": "car-combustion_diesel-van-6-opel-vivaro-manual",
         "naam": "Molletje",
         "merk": "Opel",
         "model": "Vivaro",
@@ -7324,7 +7324,7 @@
       },
       {
         "station_id": "st-hzthdqpadtzu",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-kona-kauai-manual-nav",
         "naam": "MonaTheKona",
         "merk": "Hyundai",
         "model": "Kona Kauai",
@@ -7346,7 +7346,7 @@
       },
       {
         "station_id": "st-ngcvxeaogikd",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-3-automatic-nav",
         "naam": "Moriann-E",
         "merk": "Volkswagen",
         "model": "ID.3",
@@ -7366,7 +7366,7 @@
       },
       {
         "station_id": "st-nvbsxlghfrcz",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-nissan-nv200-manual-nav",
         "naam": "MOS",
         "merk": "Nissan",
         "model": "NV200",
@@ -7390,7 +7390,7 @@
       },
       {
         "station_id": "st-cfpipkgulwwg",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-3-automatic-nav",
         "naam": "moscEViet",
         "merk": "Volkswagen",
         "model": "ID.3",
@@ -7412,7 +7412,7 @@
       },
       {
         "station_id": "st-holcqsvipvep",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-volkswagen-up-manual",
         "naam": "Moshommel",
         "merk": "Volkswagen",
         "model": "up!",
@@ -7433,7 +7433,7 @@
       },
       {
         "station_id": "st-lbyodglwcdbz",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-partner-manual",
         "naam": "Moutotto",
         "merk": "Peugeot",
         "model": "Partner",
@@ -7455,7 +7455,7 @@
       },
       {
         "station_id": "st-uffmhmabiquo",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual",
         "naam": "MrHarpsichord",
         "merk": "Renault",
         "model": "Kangoo",
@@ -7477,7 +7477,7 @@
       },
       {
         "station_id": "st-xsowwzuztbmi",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-volkswagen-polo-manual",
         "naam": "MrProper",
         "merk": "Volkswagen",
         "model": "Polo",
@@ -7496,7 +7496,7 @@
       },
       {
         "station_id": "st-padvfykryosv",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-kona-manual",
         "naam": "MyKokona",
         "merk": "Hyundai",
         "model": "Kona",
@@ -7515,7 +7515,7 @@
       },
       {
         "station_id": "st-vovkilyvhpaq",
-        "vehicle_type_id": "car-electric-passenger-4",
+        "vehicle_type_id": "car-electric-passenger-4-seat-mii-electric-plus-automatic",
         "naam": "MyRedHotCar",
         "merk": "Seat",
         "model": "Mii Electric Plus",
@@ -7535,7 +7535,7 @@
       },
       {
         "station_id": "st-tqowwjzeqhee",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-dacia-lodgy-manual-nav",
         "naam": "NatKingCole",
         "merk": "Dacia",
         "model": "Lodgy",
@@ -7557,7 +7557,7 @@
       },
       {
         "station_id": "st-rrbgpptjvjpf",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-3-automatic-nav",
         "naam": "Neo",
         "merk": "Volkswagen",
         "model": "ID.3",
@@ -7578,7 +7578,7 @@
       },
       {
         "station_id": "st-sgzqcvvuzldg",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-manual",
         "naam": "Nera",
         "merk": "Hyundai",
         "model": "i20",
@@ -7597,7 +7597,7 @@
       },
       {
         "station_id": "st-pmowmtsiuzaw",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-toyota-aygo-automatic",
         "naam": "Nestje",
         "merk": "Toyota",
         "model": "Aygo",
@@ -7616,7 +7616,7 @@
       },
       {
         "station_id": "st-lobgrnjcifup",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i10-1-0-manual",
         "naam": "Newbie",
         "merk": "Hyundai",
         "model": "i10 1.0",
@@ -7638,7 +7638,7 @@
       },
       {
         "station_id": "st-yiqklzcqcanr",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-peugeot-208-manual",
         "naam": "NewKitty",
         "merk": "Peugeot",
         "model": "208",
@@ -7657,7 +7657,7 @@
       },
       {
         "station_id": "st-xadgfemgcfan",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-peugeot-208-manual",
         "naam": "Nikita",
         "merk": "Peugeot",
         "model": "208",
@@ -7676,7 +7676,7 @@
       },
       {
         "station_id": "st-jzagxsrftlar",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-tesla-model-y-automatic-nav",
         "naam": "Nikola",
         "merk": "Tesla",
         "model": "Model Y",
@@ -7697,7 +7697,7 @@
       },
       {
         "station_id": "st-vusqxyvirgzy",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-sandero-manual",
         "naam": "Ninoshi",
         "merk": "Dacia",
         "model": "Sandero",
@@ -7716,7 +7716,7 @@
       },
       {
         "station_id": "st-ohxbtjnnmyyx",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-nissan-leaf-automatic-nav",
         "naam": "NissanLeaf",
         "merk": "Nissan",
         "model": "Leaf",
@@ -7738,7 +7738,7 @@
       },
       {
         "station_id": "st-eepxhhxivuda",
-        "vehicle_type_id": "car-combustion-5",
+        "vehicle_type_id": "car-combustion-5-opel-grandland-x-manual",
         "naam": "NiYaLimobiel",
         "merk": "Opel",
         "model": "Grandland x",
@@ -7756,7 +7756,7 @@
       },
       {
         "station_id": "st-gjahjdfubxkx",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-seat-leon-manual",
         "naam": "NoirNugget",
         "merk": "Seat",
         "model": "Leon",
@@ -7775,7 +7775,7 @@
       },
       {
         "station_id": "st-lrexdihqzizz",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-renault-megane-scenic-manual",
         "naam": "NorseWilly",
         "merk": "Renault",
         "model": "Megane Scenic",
@@ -7796,7 +7796,7 @@
       },
       {
         "station_id": "st-wkpjmxsvrucq",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-break-manual-nav",
         "naam": "Notavia",
         "merk": "Skoda",
         "model": "Octavia Break",
@@ -7819,7 +7819,7 @@
       },
       {
         "station_id": "st-xoyctkbtklet",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-nissan-note-manual-nav",
         "naam": "NoteCollegelaan",
         "merk": "Nissan",
         "model": "Note",
@@ -7840,7 +7840,7 @@
       },
       {
         "station_id": "st-wxsdiqvprahv",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-automatic",
         "naam": "OctaafVonHerlegem",
         "merk": "Skoda",
         "model": "Octavia",
@@ -7859,7 +7859,7 @@
       },
       {
         "station_id": "st-lbnvhmelewpm",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-skoda-octavia-automatic",
         "naam": "OctaviaNero",
         "merk": "Skoda",
         "model": "Octavia",
@@ -7878,7 +7878,7 @@
       },
       {
         "station_id": "st-jpjaiupvtcbd",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-automatic-nav",
         "naam": "Octavie",
         "merk": "Skoda",
         "model": "Octavia",
@@ -7902,7 +7902,7 @@
       },
       {
         "station_id": "st-omkerjdxmkop",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-peugeot-308-sw-manual-nav",
         "naam": "OdielDeFamiliemobiel",
         "merk": "Peugeot",
         "model": "308 SW",
@@ -7925,7 +7925,7 @@
       },
       {
         "station_id": "st-srmthlxeechd",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-renault-clio-manual",
         "naam": "Odul2",
         "merk": "Renault",
         "model": "Clio",
@@ -7946,7 +7946,7 @@
       },
       {
         "station_id": "st-eeeofzmcsflq",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-tesla-model-3-automatic-nav",
         "naam": "Okapi",
         "merk": "Tesla",
         "model": "Model 3",
@@ -7969,7 +7969,7 @@
       },
       {
         "station_id": "st-wyivvljkessq",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-fiat-500l-manual-nav",
         "naam": "OLFWagen",
         "merk": "Fiat",
         "model": "500L",
@@ -7994,7 +7994,7 @@
       },
       {
         "station_id": "st-nonqooiksekk",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-nissan-townstar-manual",
         "naam": "Olifant",
         "merk": "Nissan",
         "model": "Townstar",
@@ -8014,7 +8014,7 @@
       },
       {
         "station_id": "st-vxgdnysaotrn",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-opel-zafira-tourer-manual",
         "naam": "Ollie",
         "merk": "Opel",
         "model": "Zafira Tourer",
@@ -8035,7 +8035,7 @@
       },
       {
         "station_id": "st-wmzxwfewfjys",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-manual",
         "naam": "OnsMartine",
         "merk": "Citroën",
         "model": "C3",
@@ -8054,7 +8054,7 @@
       },
       {
         "station_id": "st-wjvpnvrcuvjc",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-astra-manual",
         "naam": "OpelAstraMariakerke",
         "merk": "Opel",
         "model": "Astra",
@@ -8073,7 +8073,7 @@
       },
       {
         "station_id": "st-asfbadlfacol",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-opel-astra-manual",
         "naam": "OpelBreak",
         "merk": "Opel",
         "model": "Astra",
@@ -8094,7 +8094,7 @@
       },
       {
         "station_id": "st-zpjvbczsoact",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-opel-combo-manual-nav",
         "naam": "OpelCombo",
         "merk": "Opel",
         "model": "Combo",
@@ -8116,7 +8116,7 @@
       },
       {
         "station_id": "st-xnammwgohzxf",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-manual",
         "naam": "OpelDrongen",
         "merk": "Opel",
         "model": "Corsa",
@@ -8135,7 +8135,7 @@
       },
       {
         "station_id": "st-fsvlkubcxlrd",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-opel-zafira-automatic",
         "naam": "OpelZaffie",
         "merk": "Opel",
         "model": "Zafira",
@@ -8154,7 +8154,7 @@
       },
       {
         "station_id": "st-yzyyqghbuzuk",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-opel-meriva-automatic-diesel-automatic",
         "naam": "Opie",
         "merk": "Opel",
         "model": "Meriva automatic diesel",
@@ -8176,7 +8176,7 @@
       },
       {
         "station_id": "st-rnquetvxqwdk",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-opel-e-frontera-44-2-kwh-gs-automatic-nav",
         "naam": "OranjeRaket",
         "merk": "Opel",
         "model": "e-Frontera 44.2 kWh GS",
@@ -8197,7 +8197,7 @@
       },
       {
         "station_id": "st-zryoserjkhls",
-        "vehicle_type_id": "car-hybrid-passenger-5",
+        "vehicle_type_id": "car-hybrid-passenger-5-toyota-auris-automatic-nav",
         "naam": "Oriole",
         "merk": "Toyota",
         "model": "Auris",
@@ -8221,7 +8221,7 @@
       },
       {
         "station_id": "st-rqwwspuuqfhl",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-manual",
         "naam": "OscarDeCorsa",
         "merk": "Opel",
         "model": "Corsa",
@@ -8240,7 +8240,7 @@
       },
       {
         "station_id": "st-alihfjvwnikf",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-toyota-verso-manual-nav",
         "naam": "Otto",
         "merk": "Toyota",
         "model": "Verso",
@@ -8263,7 +8263,7 @@
       },
       {
         "station_id": "st-xkcjnunsujgc",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-crossland-x-innovation-automatic-nav",
         "naam": "OttoMaties",
         "merk": "Opel",
         "model": "Crossland X Innovation",
@@ -8285,7 +8285,7 @@
       },
       {
         "station_id": "st-jbxrvdynztei",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-partner-manual",
         "naam": "PaardMetWielen",
         "merk": "Peugeot",
         "model": "Partner",
@@ -8306,7 +8306,7 @@
       },
       {
         "station_id": "st-yvuiwesbghgp",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c4-picasso-manual-nav",
         "naam": "Pablo",
         "merk": "Citroën",
         "model": "C4 Picasso",
@@ -8328,7 +8328,7 @@
       },
       {
         "station_id": "st-rwujlvbiyoik",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-zafira-tourer-manual-nav",
         "naam": "Palomino",
         "merk": "Opel",
         "model": "Zafira Tourer",
@@ -8350,7 +8350,7 @@
       },
       {
         "station_id": "st-uikjcdajbqxn",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-fiat-panda-manual",
         "naam": "Panda3000",
         "merk": "Fiat",
         "model": "Panda",
@@ -8369,7 +8369,7 @@
       },
       {
         "station_id": "st-tfbpdolppeqs",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-kia-rio-manual-nav",
         "naam": "Paolo",
         "merk": "Kia",
         "model": "Rio",
@@ -8390,7 +8390,7 @@
       },
       {
         "station_id": "st-pbdhisnfokfm",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-renault-kangoo-1-2-tce-limited-manual",
         "naam": "Papegaai",
         "merk": "Renault",
         "model": "Kangoo 1.2 TCe Limited",
@@ -8412,7 +8412,7 @@
       },
       {
         "station_id": "st-ecsjtnzxcrtc",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-peugeot-partner-tepee-manual",
         "naam": "PartnerDeurne",
         "merk": "Peugeot",
         "model": "Partner Tepee",
@@ -8434,7 +8434,7 @@
       },
       {
         "station_id": "st-ihzipurwcibn",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-partner-manual",
         "naam": "PartnerInCrime",
         "merk": "Peugeot",
         "model": "Partner",
@@ -8453,7 +8453,7 @@
       },
       {
         "station_id": "st-ydjxqdhxwdgd",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-partner-tepee-manual",
         "naam": "PartnerInCrème",
         "merk": "Peugeot",
         "model": "Partner Tepee",
@@ -8472,7 +8472,7 @@
       },
       {
         "station_id": "st-dasjniqmesiq",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-passat-manual-nav",
         "naam": "Passata",
         "merk": "Volkswagen",
         "model": "Passat",
@@ -8495,7 +8495,7 @@
       },
       {
         "station_id": "st-hwplpdoiqxdb",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-partner-manual-nav",
         "naam": "PasseParTout",
         "merk": "Peugeot",
         "model": "Partner",
@@ -8517,7 +8517,7 @@
       },
       {
         "station_id": "st-qgbldonfuhhw",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-fiat-panda-manual",
         "naam": "PassionelePanda",
         "merk": "Fiat",
         "model": "Panda",
@@ -8536,7 +8536,7 @@
       },
       {
         "station_id": "st-rioysekxiuai",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual",
         "naam": "Pax",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -8555,7 +8555,7 @@
       },
       {
         "station_id": "st-zqrxipfmshcr",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-vp-manual",
         "naam": "Paxie",
         "merk": "Dacia",
         "model": "VP",
@@ -8576,7 +8576,7 @@
       },
       {
         "station_id": "st-vbgrnbjddrqc",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-manual",
         "naam": "Peggy",
         "merk": "Volkswagen",
         "model": "Golf",
@@ -8595,7 +8595,7 @@
       },
       {
         "station_id": "st-zcirafzyxsda",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-fiat-panda-manual",
         "naam": "PeterPanda",
         "merk": "Fiat",
         "model": "Panda",
@@ -8616,7 +8616,7 @@
       },
       {
         "station_id": "st-nfulimbfsmcr",
-        "vehicle_type_id": "car-combustion_diesel-passenger-7",
+        "vehicle_type_id": "car-combustion_diesel-passenger-7-peugeot-5008-automatic-nav",
         "naam": "Peugeot-Koninginlaan",
         "merk": "Peugeot",
         "model": "5008",
@@ -8638,7 +8638,7 @@
       },
       {
         "station_id": "st-ztahadjsrihs",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-peugeot-2008-active-pack-automatic-automatic-nav",
         "naam": "Peugeot2008",
         "merk": "Peugeot",
         "model": "2008 active pack automatic",
@@ -8658,7 +8658,7 @@
       },
       {
         "station_id": "st-pwnblopzytuy",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-peugeot-208-tdi-manual",
         "naam": "Peugeot208",
         "merk": "Peugeot",
         "model": "208 TDi",
@@ -8680,7 +8680,7 @@
       },
       {
         "station_id": "st-yzsctacgnefc",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-peugeot-208-manual",
         "naam": "Peugeot208TS",
         "merk": "Peugeot",
         "model": "208",
@@ -8701,7 +8701,7 @@
       },
       {
         "station_id": "st-zeyaemrulcoc",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-peugeot-308sw-1-5-hdi-allure-manual-nav",
         "naam": "Peugeot308SW",
         "merk": "Peugeot",
         "model": "308sw 1.5 hdi allure",
@@ -8725,7 +8725,7 @@
       },
       {
         "station_id": "st-hgkngbknlsse",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-rifter-manual",
         "naam": "Peujoke",
         "merk": "Peugeot",
         "model": "Rifter",
@@ -8744,7 +8744,7 @@
       },
       {
         "station_id": "st-mtkrcjfhubfk",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-peugeot-partner-manual-nav",
         "naam": "Peujozef",
         "merk": "Peugeot",
         "model": "Partner",
@@ -8766,7 +8766,7 @@
       },
       {
         "station_id": "st-khtpeghcxzxh",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-peugeot-208-1-2-style-manual",
         "naam": "PeuPa",
         "merk": "Peugeot",
         "model": "208 1.2 Style",
@@ -8785,7 +8785,7 @@
       },
       {
         "station_id": "st-vgtdifabqmkm",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-peugeot-207-manual",
         "naam": "Peuzotje",
         "merk": "Peugeot",
         "model": "207",
@@ -8806,7 +8806,7 @@
       },
       {
         "station_id": "st-grvtixncnetg",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-kia-new-picanto-manual",
         "naam": "Picanto",
         "merk": "Kia",
         "model": "New Picanto",
@@ -8825,7 +8825,7 @@
       },
       {
         "station_id": "st-glmjhrcpepgy",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c4-grand-picasso-1-6-manual",
         "naam": "Picasso",
         "merk": "Citroën",
         "model": "C4 grand Picasso 1.6",
@@ -8844,7 +8844,7 @@
       },
       {
         "station_id": "st-cxjljuiswozs",
-        "vehicle_type_id": "car-hybrid-passenger-4",
+        "vehicle_type_id": "car-hybrid-passenger-4-toyota-prius-automatic",
         "naam": "PietjePrius",
         "merk": "Toyota",
         "model": "Prius",
@@ -8865,7 +8865,7 @@
       },
       {
         "station_id": "st-cixgrmnrndjh",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-r110-41kwh-200-250km-rijbereik-max-22kw-laden-automatic-nav",
         "naam": "Pjotr",
         "merk": "Renault",
         "model": "Zoé R110 41kWh (200-250km rijbereik, max 22Kw laden)",
@@ -8887,7 +8887,7 @@
       },
       {
         "station_id": "st-mulfoiqbssyg",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-new-zoe-automatic-nav",
         "naam": "Play-mobiel",
         "merk": "Renault",
         "model": "New Zoë",
@@ -8908,7 +8908,7 @@
       },
       {
         "station_id": "st-pbggbbcfgxkq",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-volkswagen-polo-manual",
         "naam": "Pola",
         "merk": "Volkswagen",
         "model": "Polo",
@@ -8927,7 +8927,7 @@
       },
       {
         "station_id": "st-rfcdfztxtntg",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-polo-manual",
         "naam": "Polly",
         "merk": "Volkswagen",
         "model": "Polo",
@@ -8948,7 +8948,7 @@
       },
       {
         "station_id": "st-gcahchmyyhmc",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-polo-manual",
         "naam": "Poloke",
         "merk": "Volkswagen",
         "model": "Polo",
@@ -8969,7 +8969,7 @@
       },
       {
         "station_id": "st-rmsmjxosacxw",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-toyota-bz4x-automatic-nav",
         "naam": "Ponyo",
         "merk": "Toyota",
         "model": "bz4x",
@@ -8989,7 +8989,7 @@
       },
       {
         "station_id": "st-mhdlqhzegzqy",
-        "vehicle_type_id": "car-combustion-passenger-3",
+        "vehicle_type_id": "car-combustion-passenger-3-dacia-duster-manual-nav",
         "naam": "Poppy",
         "merk": "Dacia",
         "model": "DUSTER",
@@ -9011,7 +9011,7 @@
       },
       {
         "station_id": "st-zrxoqtcfxkrb",
-        "vehicle_type_id": "car-combustion-van-7",
+        "vehicle_type_id": "car-combustion-van-7-volkswagen-caddy-max-manual",
         "naam": "Poussette",
         "merk": "Volkswagen",
         "model": "caddy max",
@@ -9030,7 +9030,7 @@
       },
       {
         "station_id": "st-tctqnulhalfm",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-peugeot-partner-tepee-manual",
         "naam": "Praktisch",
         "merk": "Peugeot",
         "model": "Partner Tepee",
@@ -9051,7 +9051,7 @@
       },
       {
         "station_id": "st-hszdoevdobhm",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-citroen-berlingo-manual-nav",
         "naam": "Pratiek",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -9075,7 +9075,7 @@
       },
       {
         "station_id": "st-vdzbnktltbav",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c4-cactus-manual",
         "naam": "Prikkeltje",
         "merk": "Citroën",
         "model": "C4 Cactus",
@@ -9097,7 +9097,7 @@
       },
       {
         "station_id": "st-dmvxfmhpkiax",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-dongfeng-box-automatic",
         "naam": "PurpleCloud",
         "merk": "Dongfeng",
         "model": "Box",
@@ -9118,7 +9118,7 @@
       },
       {
         "station_id": "st-rnqdyhbgtonp",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-peugeot-partner-manual",
         "naam": "Putt-PuttPartner",
         "merk": "Peugeot",
         "model": "Partner",
@@ -9141,7 +9141,7 @@
       },
       {
         "station_id": "st-occvmyftakrq",
-        "vehicle_type_id": "car-electric-van-5",
+        "vehicle_type_id": "car-electric-van-5-citroen-berlingo-automatic-nav",
         "naam": "qBerlectro",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -9161,7 +9161,7 @@
       },
       {
         "station_id": "st-rrpxckzsxneg",
-        "vehicle_type_id": "car-combustion_diesel-passenger-7",
+        "vehicle_type_id": "car-combustion_diesel-passenger-7-ford-galaxy-automatic-nav",
         "naam": "qGalaxy",
         "merk": "Ford",
         "model": "Galaxy",
@@ -9184,7 +9184,7 @@
       },
       {
         "station_id": "st-rrpxckzsxneg",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-megane-e-tech-automatic",
         "naam": "qMegane",
         "merk": "Renault",
         "model": "Mégane E-tech",
@@ -9202,7 +9202,7 @@
       },
       {
         "station_id": "st-lsvfuwjqcbfk",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-kia-e-niro-64-8-kwh-pure-automatic",
         "naam": "qNiro",
         "merk": "Kia",
         "model": "e-Niro 64.8 kWh Pure",
@@ -9220,7 +9220,7 @@
       },
       {
         "station_id": "st-tmyxohskjugn",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-audi-q2-manual-nav",
         "naam": "QTwo",
         "merk": "Audi",
         "model": "Q2",
@@ -9241,7 +9241,7 @@
       },
       {
         "station_id": "st-adjulvegputi",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-manual-nav",
         "naam": "Red-yToGO",
         "merk": "Skoda",
         "model": "Octavia",
@@ -9264,7 +9264,7 @@
       },
       {
         "station_id": "st-ncuegwtcpnlf",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-huyndai-i20-manual",
         "naam": "RedCharlie",
         "merk": "Huyndai",
         "model": "i20",
@@ -9284,7 +9284,7 @@
       },
       {
         "station_id": "st-zcexvorykevf",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-ford-focus-mk3-manual",
         "naam": "RedRuby",
         "merk": "Ford",
         "model": "Focus MK3",
@@ -9306,7 +9306,7 @@
       },
       {
         "station_id": "st-pjdvaeezuymk",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-suzuki-swift-manual",
         "naam": "RedSuzi",
         "merk": "Suzuki",
         "model": "Swift",
@@ -9325,7 +9325,7 @@
       },
       {
         "station_id": "st-jrgrzbonwjxm",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-polo-trendline-1-0-manual",
         "naam": "Remus",
         "merk": "Volkswagen",
         "model": "Polo Trendline 1.0",
@@ -9344,7 +9344,7 @@
       },
       {
         "station_id": "st-ibymeitwhdzd",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-logan-mcv-manual-nav",
         "naam": "Renja",
         "merk": "Dacia",
         "model": "Logan MCV",
@@ -9366,7 +9366,7 @@
       },
       {
         "station_id": "st-qzzskhsfqgqh",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-renault-megane-manual",
         "naam": "Renoir",
         "merk": "Renault",
         "model": "Megane",
@@ -9387,7 +9387,7 @@
       },
       {
         "station_id": "st-kbcjkjdtchoj",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-renault-captur-automatic-nav",
         "naam": "RenoKaptuur",
         "merk": "Renault",
         "model": "Captur",
@@ -9409,7 +9409,7 @@
       },
       {
         "station_id": "st-cmaqckgjieks",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-peugot-rifter-automatic",
         "naam": "Riffie",
         "merk": "Peugot",
         "model": "Rifter",
@@ -9428,7 +9428,7 @@
       },
       {
         "station_id": "st-ehkxnbkevvrc",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-variant-manual",
         "naam": "Rila",
         "merk": "Volkswagen",
         "model": "Golf Variant",
@@ -9447,7 +9447,7 @@
       },
       {
         "station_id": "st-amoojvrpaweb",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-manual",
         "naam": "RinskopfsBerlingo",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -9466,7 +9466,7 @@
       },
       {
         "station_id": "st-amoojvrpaweb",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-renault-clio-manual",
         "naam": "RinskopfsClio",
         "merk": "Renault",
         "model": "Clio",
@@ -9485,7 +9485,7 @@
       },
       {
         "station_id": "st-banyexccvsax",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-kia-rio-manual-nav",
         "naam": "Rioblanco",
         "merk": "Kia",
         "model": "Rio",
@@ -9509,7 +9509,7 @@
       },
       {
         "station_id": "st-hiwrjxlrdfjk",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-kia-rio-manual",
         "naam": "RioLieven",
         "merk": "Kia",
         "model": "Rio",
@@ -9528,7 +9528,7 @@
       },
       {
         "station_id": "st-mfwezselofhq",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-kia-e-niro-automatic",
         "naam": "Robert-e-Niro",
         "merk": "Kia",
         "model": "e-Niro",
@@ -9546,7 +9546,7 @@
       },
       {
         "station_id": "st-eummunsqvrpr",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-nissan-note-manual-nav",
         "naam": "Roodgeval",
         "merk": "Nissan",
         "model": "Note",
@@ -9568,7 +9568,7 @@
       },
       {
         "station_id": "st-seaeorfvpsgq",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-fiat-qubo-manual-nav",
         "naam": "Roodie",
         "merk": "Fiat",
         "model": "Qubo",
@@ -9590,7 +9590,7 @@
       },
       {
         "station_id": "st-fvoaktuccqjl",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-renault-kangoo-automatic",
         "naam": "Roodkapje",
         "merk": "Renault",
         "model": "Kangoo",
@@ -9609,7 +9609,7 @@
       },
       {
         "station_id": "st-bjorulfhsfcp",
-        "vehicle_type_id": "car-combustion-van-7",
+        "vehicle_type_id": "car-combustion-van-7-volkswagen-caddy-maxi-manual",
         "naam": "Ropsmobiel",
         "merk": "Volkswagen",
         "model": "Caddy Maxi",
@@ -9631,7 +9631,7 @@
       },
       {
         "station_id": "st-hqtjamrbctcc",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-suzuki-swift-manual",
         "naam": "Rosas",
         "merk": "Suzuki",
         "model": "Swift",
@@ -9652,7 +9652,7 @@
       },
       {
         "station_id": "st-vpaapjuzyuuk",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-ford-fiesta-manual",
         "naam": "Rouge",
         "merk": "Ford",
         "model": "Fiesta",
@@ -9674,7 +9674,7 @@
       },
       {
         "station_id": "st-gzgxjqjdhcsm",
-        "vehicle_type_id": "car-combustion_diesel-van-3",
+        "vehicle_type_id": "car-combustion_diesel-van-3-citroen-berlingo-manual",
         "naam": "RouleDeBerlin",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -9692,7 +9692,7 @@
       },
       {
         "station_id": "st-lhiiumheqqpv",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-volkswagen-caddy-maxi-manual-nav",
         "naam": "RudiDeCaddy",
         "merk": "Volkswagen",
         "model": "Caddy Maxi",
@@ -9714,7 +9714,7 @@
       },
       {
         "station_id": "st-oaqiasksijbh",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-44kwh-automatic-nav",
         "naam": "Rudolf",
         "merk": "Renault",
         "model": "zoë 44kWh",
@@ -9734,7 +9734,7 @@
       },
       {
         "station_id": "st-xdprnejkdlgh",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-toyota-auris-manual",
         "naam": "Rudy02",
         "merk": "Toyota",
         "model": "Auris",
@@ -9753,7 +9753,7 @@
       },
       {
         "station_id": "st-yqfrdsbhtszj",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-peugeot-partner-manual",
         "naam": "Rufus",
         "merk": "Peugeot",
         "model": "Partner",
@@ -9775,7 +9775,7 @@
       },
       {
         "station_id": "st-lhomamnydqbl",
-        "vehicle_type_id": "car-combustion-van-2",
+        "vehicle_type_id": "car-combustion-van-2-ford-transit-courier-manual-nav",
         "naam": "Ruumi",
         "merk": "Ford",
         "model": "Transit Courier",
@@ -9797,7 +9797,7 @@
       },
       {
         "station_id": "st-chapuufkdkux",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-sportsvan-automatic",
         "naam": "SaaiWhite",
         "merk": "Volkswagen",
         "model": "Golf Sportsvan",
@@ -9816,7 +9816,7 @@
       },
       {
         "station_id": "st-mczirwsanbqj",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c4-cactus-manual",
         "naam": "Saguaro",
         "merk": "Citroën",
         "model": "C4 Cactus",
@@ -9835,7 +9835,7 @@
       },
       {
         "station_id": "st-ttlmzllifirt",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-renault-kangoo-manual",
         "naam": "Sajarana",
         "merk": "Renault",
         "model": "Kangoo",
@@ -9859,7 +9859,7 @@
       },
       {
         "station_id": "st-reohxtzgrfjo",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-sandero-manual-nav",
         "naam": "Sander",
         "merk": "Dacia",
         "model": "Sandero",
@@ -9880,7 +9880,7 @@
       },
       {
         "station_id": "st-eshgduzcbful",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-1-2-puretech-83-s-s-bvm-live-manual-nav",
         "naam": "Sandy",
         "merk": "Citroën",
         "model": "C3 1.2 Puretech 83 S&S BVM Live",
@@ -9901,7 +9901,7 @@
       },
       {
         "station_id": "st-nsxviagdtygv",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-max-tramper-manual",
         "naam": "Sassie",
         "merk": "Volkswagen",
         "model": "Caddy Max (Tramper)",
@@ -9924,7 +9924,7 @@
       },
       {
         "station_id": "st-cyjrvcprwlef",
-        "vehicle_type_id": "car-combustion-van-7",
+        "vehicle_type_id": "car-combustion-van-7-peugeot-rifter-active-long-7pl-automatic",
         "naam": "SchelderodeRifter",
         "merk": "Peugeot",
         "model": "Rifter Active Long 7pl",
@@ -9943,7 +9943,7 @@
       },
       {
         "station_id": "st-cyriryupojzu",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
         "naam": "Scrabble",
         "merk": "Renault",
         "model": "Zoe",
@@ -9963,7 +9963,7 @@
       },
       {
         "station_id": "st-rpvxmcpuqgca",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-volkswagen-polo-manual-nav",
         "naam": "SeaShepherd",
         "merk": "Volkswagen",
         "model": "Polo",
@@ -9985,7 +9985,7 @@
       },
       {
         "station_id": "st-sauejqcsenlf",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-seat-ibiza-manual-nav",
         "naam": "SeatIbizaHanneV",
         "merk": "Seat",
         "model": "Ibiza",
@@ -10008,7 +10008,7 @@
       },
       {
         "station_id": "st-xtiocuhokqlo",
-        "vehicle_type_id": "car-hybrid-passenger-5",
+        "vehicle_type_id": "car-hybrid-passenger-5-seat-leon-st-manual",
         "naam": "SeatLeonFlora",
         "merk": "Seat",
         "model": "Leon ST",
@@ -10029,7 +10029,7 @@
       },
       {
         "station_id": "st-tmbictxztcsd",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-firefly-firefly-automatic-nav",
         "naam": "Serenity",
         "merk": "firefly",
         "model": "firefly",
@@ -10050,7 +10050,7 @@
       },
       {
         "station_id": "st-wblnifuadkvj",
-        "vehicle_type_id": "car-hybrid-passenger-5",
+        "vehicle_type_id": "car-hybrid-passenger-5-toyota-corolla-automatic",
         "naam": "Shiraz",
         "merk": "Toyota",
         "model": "Corolla",
@@ -10069,7 +10069,7 @@
       },
       {
         "station_id": "st-uvjjgrydqqkb",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-dacia-jogger-manual",
         "naam": "Shrek",
         "merk": "Dacia",
         "model": "Jogger",
@@ -10088,7 +10088,7 @@
       },
       {
         "station_id": "st-oekwbxdzvnfk",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-suzuki-swift-manual-nav",
         "naam": "SintSwift",
         "merk": "Suzuki",
         "model": "Swift",
@@ -10109,7 +10109,7 @@
       },
       {
         "station_id": "st-skzgzwjrqkve",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-peugeot-e208-automatic",
         "naam": "Sirius",
         "merk": "Peugeot",
         "model": "E208",
@@ -10129,7 +10129,7 @@
       },
       {
         "station_id": "st-evcqltfwiuku",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-rapid-automatic",
         "naam": "Skoda",
         "merk": "Skoda",
         "model": "Rapid",
@@ -10148,7 +10148,7 @@
       },
       {
         "station_id": "st-jhurtvopltdl",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-peugeot-e-208-automatic",
         "naam": "Smappy",
         "merk": "Peugeot E",
         "model": "208",
@@ -10166,7 +10166,7 @@
       },
       {
         "station_id": "st-pafxsnsqafpx",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-renault-kangoo-automatic",
         "naam": "Smurfkangoo",
         "merk": "Renault",
         "model": "Kangoo",
@@ -10185,7 +10185,7 @@
       },
       {
         "station_id": "st-buwkkvypmilm",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-peugeot-208-hatchback-5-deurs-manual",
         "naam": "Sneeuwwitje",
         "merk": "Peugeot",
         "model": "208 hatchback 5 deurs",
@@ -10206,7 +10206,7 @@
       },
       {
         "station_id": "st-vnwemxppmpwk",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-citroen-berlingo-multispace-manual",
         "naam": "SnelleEddy",
         "merk": "Citroën",
         "model": "Berlingo Multispace",
@@ -10225,7 +10225,7 @@
       },
       {
         "station_id": "st-opyedsahdhdq",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-manual-nav",
         "naam": "Specht",
         "merk": "Citroën",
         "model": "C3",
@@ -10246,7 +10246,7 @@
       },
       {
         "station_id": "st-cuylfjjtoofl",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-peugeot-308-automatic-nav",
         "naam": "Spoedniek",
         "merk": "Peugeot",
         "model": "308",
@@ -10269,7 +10269,7 @@
       },
       {
         "station_id": "st-yixahuhnbrbo",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-dacia-spring-automatic",
         "naam": "SpringGus",
         "merk": "Dacia",
         "model": "Spring",
@@ -10287,7 +10287,7 @@
       },
       {
         "station_id": "st-unzqeecsrrib",
-        "vehicle_type_id": "car-combustion_diesel-passenger-7",
+        "vehicle_type_id": "car-combustion_diesel-passenger-7-citroen-c4-spacetourer-automatic-nav",
         "naam": "Springtrin",
         "merk": "Citroën",
         "model": "C4 Spacetourer",
@@ -10308,7 +10308,7 @@
       },
       {
         "station_id": "st-gneblfoyhmjk",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-ford-fiesta-manual",
         "naam": "Spritz",
         "merk": "Ford",
         "model": "Fiesta",
@@ -10327,7 +10327,7 @@
       },
       {
         "station_id": "st-jdvgwvsylnys",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-kia-ceed-manual",
         "naam": "Stafke",
         "merk": "Kia",
         "model": "Ceed",
@@ -10348,7 +10348,7 @@
       },
       {
         "station_id": "st-ixfgcasnvvak",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-ford-b-max-manual",
         "naam": "Stan",
         "merk": "Ford",
         "model": "B max",
@@ -10370,7 +10370,7 @@
       },
       {
         "station_id": "st-ihjucjfeummk",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-manual-nav",
         "naam": "SteadyAsSheGoes",
         "merk": "Skoda",
         "model": "Octavia",
@@ -10393,7 +10393,7 @@
       },
       {
         "station_id": "st-lcnnmjvtlnnf",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-tesla-model-3-sr-automatic-nav",
         "naam": "StientjesTesla",
         "merk": "Tesla",
         "model": "Model 3 SR+",
@@ -10413,7 +10413,7 @@
       },
       {
         "station_id": "st-bitqdlolvbtq",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-corsa-automatic",
         "naam": "Strannik",
         "merk": "Opel",
         "model": "Corsa",
@@ -10432,7 +10432,7 @@
       },
       {
         "station_id": "st-ojaqixtsdiry",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
         "naam": "Sunchie",
         "merk": "Renault",
         "model": "Zoe",
@@ -10452,7 +10452,7 @@
       },
       {
         "station_id": "st-rvunkirmdehs",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-suzuki-ignis-automatic-nav",
         "naam": "SuzyCube",
         "merk": "Suzuki",
         "model": "Ignis",
@@ -10473,7 +10473,7 @@
       },
       {
         "station_id": "st-rqajxptdahve",
-        "vehicle_type_id": "car-plug_in_hybrid-van-5",
+        "vehicle_type_id": "car-plug_in_hybrid-van-5-volkswagen-caddy-automatic",
         "naam": "Sylvester",
         "merk": "Volkswagen",
         "model": "Caddy",
@@ -10492,7 +10492,7 @@
       },
       {
         "station_id": "st-rhiimjwjeolz",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-renault-talisman-break-manual-nav",
         "naam": "Talisman",
         "merk": "Renault",
         "model": "TALISMAN BREAK",
@@ -10513,7 +10513,7 @@
       },
       {
         "station_id": "st-fgplqajwugze",
-        "vehicle_type_id": "car-combustion_diesel-van-7",
+        "vehicle_type_id": "car-combustion_diesel-van-7-opel-combo-automatic-nav",
         "naam": "Tardis",
         "merk": "Opel",
         "model": "Combo",
@@ -10536,7 +10536,7 @@
       },
       {
         "station_id": "st-samffwmctzdd",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-tesla-model-3-automatic-nav",
         "naam": "Tesla_Ledeberg",
         "merk": "Tesla",
         "model": "Model 3",
@@ -10557,7 +10557,7 @@
       },
       {
         "station_id": "st-fdyijqmxdgni",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-tesla-model-y-automatic-nav",
         "naam": "Teslatic",
         "merk": "Tesla",
         "model": "Model Y",
@@ -10580,7 +10580,7 @@
       },
       {
         "station_id": "st-qwzlubgwahpd",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-renault-kangoo-manual",
         "naam": "TheBlackKangoo",
         "merk": "Renault",
         "model": "Kangoo",
@@ -10601,7 +10601,7 @@
       },
       {
         "station_id": "st-diqodufvlcle",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
         "naam": "Theo",
         "merk": "Renault",
         "model": "Zoe",
@@ -10621,7 +10621,7 @@
       },
       {
         "station_id": "st-mgczshzpkevm",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-manual",
         "naam": "TheRabbit",
         "merk": "Volkswagen",
         "model": "Caddy",
@@ -10644,7 +10644,7 @@
       },
       {
         "station_id": "st-rboncnrjgbro",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i10-manual",
         "naam": "TheWhiteLady",
         "merk": "Hyundai",
         "model": "I10",
@@ -10663,7 +10663,7 @@
       },
       {
         "station_id": "st-cmvltqwmqngi",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-combi-automatic",
         "naam": "TheWhiteLotus",
         "merk": "Skoda",
         "model": "Fabia Combi",
@@ -10682,7 +10682,7 @@
       },
       {
         "station_id": "st-mprfebuukcaz",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-meriva-manual-nav",
         "naam": "Thor",
         "merk": "Opel",
         "model": "Meriva",
@@ -10707,7 +10707,7 @@
       },
       {
         "station_id": "st-cffukqzxeuog",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-fiat-qubo-manual",
         "naam": "Tibor",
         "merk": "Fiat",
         "model": "Qubo",
@@ -10729,7 +10729,7 @@
       },
       {
         "station_id": "st-kvolynqtxcaw",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-tiguan-manual",
         "naam": "Tiggy",
         "merk": "Volkswagen",
         "model": "Tiguan",
@@ -10748,7 +10748,7 @@
       },
       {
         "station_id": "st-tywvjqvfwrar",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-tiguan-manual-nav",
         "naam": "Tiguana",
         "merk": "Volkswagen",
         "model": "Tiguan",
@@ -10770,7 +10770,7 @@
       },
       {
         "station_id": "st-mofextrkxneu",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i20-coupe-comfort-t-gdi-100-manual-nav",
         "naam": "Tijgeroog",
         "merk": "Hyundai i20",
         "model": "Coupé Comfort t-Gdi 100",
@@ -10791,7 +10791,7 @@
       },
       {
         "station_id": "st-rydgmabfqsju",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-partner-tepee-manual",
         "naam": "Tippy",
         "merk": "Peugeot",
         "model": "Partner Tepee",
@@ -10813,7 +10813,7 @@
       },
       {
         "station_id": "st-wvpckmxugbst",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-renault-twingo-manual",
         "naam": "Tjangobel",
         "merk": "Renault",
         "model": "Twingo",
@@ -10834,7 +10834,7 @@
       },
       {
         "station_id": "st-imishwpofkkv",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-toyota-corolla-manual",
         "naam": "To-yoda",
         "merk": "Toyota",
         "model": "Corolla",
@@ -10853,7 +10853,7 @@
       },
       {
         "station_id": "st-qhvozatidnss",
-        "vehicle_type_id": "car-combustion_diesel-van-7",
+        "vehicle_type_id": "car-combustion_diesel-van-7-volkswagen-caddy-manual-nav",
         "naam": "Toekcaddy",
         "merk": "Volkswagen",
         "model": "Caddy",
@@ -10875,7 +10875,7 @@
       },
       {
         "station_id": "st-epzsokrqxbvi",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-insignia-grand-sport-manual-nav",
         "naam": "TonysAuto",
         "merk": "Opel",
         "model": "Insignia Grand Sport",
@@ -10897,7 +10897,7 @@
       },
       {
         "station_id": "st-wfkziicznfqr",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-fiat-500x-automatic-nav",
         "naam": "Totootje",
         "merk": "Fiat",
         "model": "500X",
@@ -10919,7 +10919,7 @@
       },
       {
         "station_id": "st-yrrlsxwcxjak",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-volkswagen-touran-manual-nav",
         "naam": "Touran",
         "merk": "Volkswagen",
         "model": "Touran",
@@ -10941,7 +10941,7 @@
       },
       {
         "station_id": "st-ppqwjzzsksax",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-touran-manual",
         "naam": "TouranClementwijk",
         "merk": "Volkswagen",
         "model": "Touran",
@@ -10960,7 +10960,7 @@
       },
       {
         "station_id": "st-vjfwsaharuxe",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-toyota-yaris-automatic",
         "naam": "Toy",
         "merk": "Toyota",
         "model": "Yaris",
@@ -10981,7 +10981,7 @@
       },
       {
         "station_id": "st-hjcaiureistu",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-toyota-verso-s-manual",
         "naam": "ToyotaVerso",
         "merk": "Toyota",
         "model": "Verso-S",
@@ -11002,7 +11002,7 @@
       },
       {
         "station_id": "st-ujkepwdkfvne",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual",
         "naam": "TsjechPorsche",
         "merk": "Skoda",
         "model": "Fabia",
@@ -11023,7 +11023,7 @@
       },
       {
         "station_id": "st-crduhthkltdi",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-byd-seal-u-automatic-nav",
         "naam": "Tuizentfloot",
         "merk": "BYD",
         "model": "SEAL-U",
@@ -11044,7 +11044,7 @@
       },
       {
         "station_id": "st-vlfjcymlyzuw",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-peugeot-partner-manual",
         "naam": "TurboDampoort",
         "merk": "Peugeot",
         "model": "Partner",
@@ -11066,7 +11066,7 @@
       },
       {
         "station_id": "st-xiduwiqjtano",
-        "vehicle_type_id": "car-hybrid-passenger-5",
+        "vehicle_type_id": "car-hybrid-passenger-5-toyota-auris-sports-touring-automatic",
         "naam": "Tuur",
         "merk": "Toyota",
         "model": "Auris Sports Touring",
@@ -11089,7 +11089,7 @@
       },
       {
         "station_id": "st-hscccoqdxdjw",
-        "vehicle_type_id": "car-hybrid-passenger-5",
+        "vehicle_type_id": "car-hybrid-passenger-5-toyota-auris-touring-hybride-automatic",
         "naam": "Tuuta",
         "merk": "Toyota",
         "model": "Auris Touring Hybride",
@@ -11108,7 +11108,7 @@
       },
       {
         "station_id": "st-ixngouimhzpn",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-aircross-manual",
         "naam": "Tweeta",
         "merk": "Citroën",
         "model": "C3 Aircross",
@@ -11129,7 +11129,7 @@
       },
       {
         "station_id": "st-zgfenjghvmim",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i10-manual",
         "naam": "Twixie",
         "merk": "Hyundai",
         "model": "I10",
@@ -11148,7 +11148,7 @@
       },
       {
         "station_id": "st-tvvxrdsjbfld",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-volkswagen-id-3-automatic-nav",
         "naam": "Uli",
         "merk": "Volkswagen",
         "model": "ID.3",
@@ -11169,7 +11169,7 @@
       },
       {
         "station_id": "st-jgyfpqeqypsk",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-toyoya-aygo-manual",
         "naam": "Una",
         "merk": "Toyoya",
         "model": "Aygo",
@@ -11188,7 +11188,7 @@
       },
       {
         "station_id": "st-raiglqgvmpkl",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-volkswagen-up-manual",
         "naam": "Upsakee",
         "merk": "Volkswagen",
         "model": "Up",
@@ -11209,7 +11209,7 @@
       },
       {
         "station_id": "st-nknzjsglyhde",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-volvo-v40-manual-nav",
         "naam": "v40",
         "merk": "Volvo",
         "model": "V40",
@@ -11231,7 +11231,7 @@
       },
       {
         "station_id": "st-mgvddgkwjdhz",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-volvo-v50-manual-nav",
         "naam": "V52",
         "merk": "Volvo",
         "model": "V50",
@@ -11256,7 +11256,7 @@
       },
       {
         "station_id": "st-pcbrjqugqlcu",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-sportsvan-manual",
         "naam": "Vanny",
         "merk": "Volkswagen",
         "model": "Golf Sportsvan",
@@ -11277,7 +11277,7 @@
       },
       {
         "station_id": "st-ociowvhahowv",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-fabia-manual",
         "naam": "VdW-Fabia",
         "merk": "Skoda",
         "model": "Fabia",
@@ -11303,7 +11303,7 @@
       },
       {
         "station_id": "st-pddcndewdhkz",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-golf-sportsvan-manual-nav",
         "naam": "VeerlesVolkswagen",
         "merk": "Volkswagen",
         "model": "Golf Sportsvan",
@@ -11326,7 +11326,7 @@
       },
       {
         "station_id": "st-pdvyuxtebrwc",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-renault-scenic-scenic-manual-nav",
         "naam": "Velotto",
         "merk": "renault scenic",
         "model": "Scénic",
@@ -11351,7 +11351,7 @@
       },
       {
         "station_id": "st-ulhlfbooweli",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-peugeot-partner-manual",
         "naam": "Vera",
         "merk": "Peugeot",
         "model": "Partner",
@@ -11370,7 +11370,7 @@
       },
       {
         "station_id": "st-vigfohlghoxs",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-kombi-automatic",
         "naam": "Viatura",
         "merk": "Skoda",
         "model": "Octavia Kombi",
@@ -11389,7 +11389,7 @@
       },
       {
         "station_id": "st-dtmejlpewuon",
-        "vehicle_type_id": "car-combustion_diesel-van-5",
+        "vehicle_type_id": "car-combustion_diesel-van-5-citroen-berlingo-manual-nav",
         "naam": "Victor36",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -11411,7 +11411,7 @@
       },
       {
         "station_id": "st-jydtfkemzjmw",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-peugeot-308-manual-nav",
         "naam": "Viento",
         "merk": "Peugeot",
         "model": "308",
@@ -11432,7 +11432,7 @@
       },
       {
         "station_id": "st-qdxovupplgfe",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-opel-zafira-manual-nav",
         "naam": "Violierstraat10",
         "merk": "Opel",
         "model": "Zafira",
@@ -11456,7 +11456,7 @@
       },
       {
         "station_id": "st-zsnqyiiqeajy",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-hyundai-i-120-manual",
         "naam": "VliegveldRoo",
         "merk": "Hyundai",
         "model": "I 120",
@@ -11475,7 +11475,7 @@
       },
       {
         "station_id": "st-sffhtncgexzj",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-volkswagen-up-manual",
         "naam": "VolkswagenUp",
         "merk": "Volkswagen",
         "model": "Up",
@@ -11494,7 +11494,7 @@
       },
       {
         "station_id": "st-heidslexvnmu",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-volvo-v40-cross-country-manual-nav",
         "naam": "Volvie",
         "merk": "Volvo",
         "model": "V40 cross country",
@@ -11518,7 +11518,7 @@
       },
       {
         "station_id": "st-dnlzkdzopkij",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volvo-xc40-automatic-nav",
         "naam": "VolvoXC40paul",
         "merk": "Volvo",
         "model": "xc40",
@@ -11540,7 +11540,7 @@
       },
       {
         "station_id": "st-kovqtrasuhat",
-        "vehicle_type_id": "car-combustion-van-2",
+        "vehicle_type_id": "car-combustion-van-2-fiat-doblo-maxi-manual",
         "naam": "Voyageur",
         "merk": "Fiat",
         "model": "Doblo Maxi",
@@ -11559,7 +11559,7 @@
       },
       {
         "station_id": "st-djftdjrfyebi",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-volkswagen-caddy-manual-nav",
         "naam": "VredigeCaddy",
         "merk": "Volkswagen",
         "model": "Caddy",
@@ -11580,7 +11580,7 @@
       },
       {
         "station_id": "st-jopflyxazlye",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-volvo-ex30-automatic-nav",
         "naam": "VreeGelenOto",
         "merk": "Volvo",
         "model": "EX30",
@@ -11602,7 +11602,7 @@
       },
       {
         "station_id": "st-khnnbnvezykz",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-mercedes-a-160-cdi-manual",
         "naam": "Vroemilienne",
         "merk": "Mercedes",
         "model": "A 160 CDI",
@@ -11621,7 +11621,7 @@
       },
       {
         "station_id": "st-imaogqljbaxu",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-tesla-model-y-automatic-nav",
         "naam": "VwaTuur",
         "merk": "Tesla",
         "model": "Model Y",
@@ -11642,7 +11642,7 @@
       },
       {
         "station_id": "st-cihcrddwqrnu",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-passat-manual",
         "naam": "VWStationwagenWondelgem",
         "merk": "Volkswagen",
         "model": "Passat",
@@ -11661,7 +11661,7 @@
       },
       {
         "station_id": "st-ygixfrqdvxub",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-volkswagen-touran-automatic-nav",
         "naam": "VWTouran",
         "merk": "Volkswagen",
         "model": "Touran",
@@ -11683,7 +11683,7 @@
       },
       {
         "station_id": "st-mltdwrrodnmo",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-golf-break-manual",
         "naam": "Wally",
         "merk": "Volkswagen",
         "model": "Golf break",
@@ -11702,7 +11702,7 @@
       },
       {
         "station_id": "st-mijgqwdqawvb",
-        "vehicle_type_id": "car-combustion_diesel-van-8",
+        "vehicle_type_id": "car-combustion_diesel-van-8-citroen-spacetourer-manual",
         "naam": "WarandeSpace",
         "merk": "Citroën",
         "model": "Spacetourer",
@@ -11723,7 +11723,7 @@
       },
       {
         "station_id": "st-ktmptacvxoar",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-skoda-roomster-manual-nav",
         "naam": "WeldaRoomster",
         "merk": "Skoda",
         "model": "Roomster",
@@ -11744,7 +11744,7 @@
       },
       {
         "station_id": "st-fgpeurdptjyx",
-        "vehicle_type_id": "car-combustion-van-2",
+        "vehicle_type_id": "car-combustion-van-2-opel-combo-d-van-manual",
         "naam": "WhiteCombo",
         "merk": "Opel",
         "model": "Combo-D-Van",
@@ -11764,7 +11764,7 @@
       },
       {
         "station_id": "st-ovwwikpgsoih",
-        "vehicle_type_id": "car-combustion-van-7",
+        "vehicle_type_id": "car-combustion-van-7-opel-combo-life-7pl-manual-nav",
         "naam": "WhiteKnight",
         "merk": "Opel",
         "model": "Combo Life 7pl",
@@ -11785,7 +11785,7 @@
       },
       {
         "station_id": "st-gdgrivtqobhk",
-        "vehicle_type_id": "car-electric-passenger-4",
+        "vehicle_type_id": "car-electric-passenger-4-renault-zoe-automatic",
         "naam": "WhiteZoe",
         "merk": "Renault",
         "model": "Zoe",
@@ -11804,7 +11804,7 @@
       },
       {
         "station_id": "st-hallfcoajslc",
-        "vehicle_type_id": "car-combustion_diesel-passenger-7",
+        "vehicle_type_id": "car-combustion_diesel-passenger-7-peugeot-5008-manual-nav",
         "naam": "WijkwagenBroekMere",
         "merk": "Peugeot",
         "model": "5008",
@@ -11827,7 +11827,7 @@
       },
       {
         "station_id": "st-qrgqsgtjqeuj",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-crossland-x-manual",
         "naam": "WillyOnTour",
         "merk": "Opel",
         "model": "Crossland X",
@@ -11846,7 +11846,7 @@
       },
       {
         "station_id": "st-bfwatqishmme",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-skoda-octavia-manual-nav",
         "naam": "Wilma",
         "merk": "Skoda",
         "model": "Octavia",
@@ -11867,7 +11867,7 @@
       },
       {
         "station_id": "st-thwkxyjqnhwj",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-toyota-iq-manual",
         "naam": "Wimpie",
         "merk": "Toyota",
         "model": "IQ",
@@ -11886,7 +11886,7 @@
       },
       {
         "station_id": "st-fvmtsrtkumjv",
-        "vehicle_type_id": "car-combustion_diesel-van-3",
+        "vehicle_type_id": "car-combustion_diesel-van-3-peugeot-expert-manual-nav",
         "naam": "WitPaardje",
         "merk": "Peugeot",
         "model": "Expert",
@@ -11909,7 +11909,7 @@
       },
       {
         "station_id": "st-hamatjymsrrb",
-        "vehicle_type_id": "car-electric-van-2",
+        "vehicle_type_id": "car-electric-van-2-renault-kangoo-ze-automatic",
         "naam": "WitteKangoeroe",
         "merk": "Renault",
         "model": "Kangoo ZE",
@@ -11932,7 +11932,7 @@
       },
       {
         "station_id": "st-lpiizneptjjj",
-        "vehicle_type_id": "car-combustion-passenger-4",
+        "vehicle_type_id": "car-combustion-passenger-4-hyundai-i20-3deurs-manual",
         "naam": "Witteke",
         "merk": "Hyundai",
         "model": "i20 3deurs",
@@ -11953,7 +11953,7 @@
       },
       {
         "station_id": "st-kmflzuaanrcf",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-fiat-doblo-easy-1-4tjet-cng-120pk-manual",
         "naam": "Wookie",
         "merk": "Fiat",
         "model": "DOBLO EASY 1.4TJET CNG 120PK",
@@ -11972,7 +11972,7 @@
       },
       {
         "station_id": "st-tgvlixmzkvxj",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-nissan-primera-manual",
         "naam": "Yampupata",
         "merk": "Nissan",
         "model": "Primera",
@@ -11991,7 +11991,7 @@
       },
       {
         "station_id": "st-cmrwvcyfbnwk",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-toyota-yaris-manual",
         "naam": "Yaribo",
         "merk": "Toyota",
         "model": "Yaris",
@@ -12013,7 +12013,7 @@
       },
       {
         "station_id": "st-oxajgrjwukln",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-skoda-roomster-manual",
         "naam": "Yef",
         "merk": "Skoda",
         "model": "Roomster",
@@ -12032,7 +12032,7 @@
       },
       {
         "station_id": "st-izqntoehryif",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-opel-zafira-manual-nav",
         "naam": "ZafiraMerelbeke",
         "merk": "Opel",
         "model": "Zafira",
@@ -12054,7 +12054,7 @@
       },
       {
         "station_id": "st-muhddkjoythb",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-renault-clio-manual",
         "naam": "ZalmClio",
         "merk": "Renault",
         "model": "Clio",
@@ -12076,7 +12076,7 @@
       },
       {
         "station_id": "st-oekyvskozjdz",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-citroen-nemo-multispace-manual",
         "naam": "Zalmobiel",
         "merk": "Citroën",
         "model": "Nemo Multispace",
@@ -12097,7 +12097,7 @@
       },
       {
         "station_id": "st-vsqaujtbknbp",
-        "vehicle_type_id": "car-combustion_diesel-van-7",
+        "vehicle_type_id": "car-combustion_diesel-van-7-citroen-berlingo-manual",
         "naam": "Zanaya",
         "merk": "Citroën",
         "model": "Berlingo",
@@ -12118,7 +12118,7 @@
       },
       {
         "station_id": "st-ntvakwkvaejf",
-        "vehicle_type_id": "car-combustion_diesel-passenger-3",
+        "vehicle_type_id": "car-combustion_diesel-passenger-3-opel-vivaro-2900-combi-mwb-manual",
         "naam": "Zanzibar",
         "merk": "Opel",
         "model": "VIVARO 2900 COMBI MWB",
@@ -12140,7 +12140,7 @@
       },
       {
         "station_id": "st-nuiqnwzebuqk",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-polo-manual-nav",
         "naam": "Zappa",
         "merk": "Volkswagen",
         "model": "Polo",
@@ -12161,7 +12161,7 @@
       },
       {
         "station_id": "st-qfugqgegygqb",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-peugeot-208-manual-nav",
         "naam": "Zegerke",
         "merk": "Peugeot",
         "model": "208",
@@ -12182,7 +12182,7 @@
       },
       {
         "station_id": "st-rtwqjvcklipb",
-        "vehicle_type_id": "car-combustion-van-5",
+        "vehicle_type_id": "car-combustion-van-5-opel-combo-life-innovation-manual-nav",
         "naam": "Zeppos",
         "merk": "Opel",
         "model": "Combo Life Innovation",
@@ -12205,7 +12205,7 @@
       },
       {
         "station_id": "st-qazewlvdbrwr",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-tesla-model-3-automatic-nav",
         "naam": "zero",
         "merk": "Tesla",
         "model": "Model 3",
@@ -12226,7 +12226,7 @@
       },
       {
         "station_id": "st-glnptihuxphu",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-manual",
         "naam": "Zetternammeke",
         "merk": "Citroën",
         "model": "C3",
@@ -12247,7 +12247,7 @@
       },
       {
         "station_id": "st-zvliqzuzxltk",
-        "vehicle_type_id": "car-combustion-passenger-7",
+        "vehicle_type_id": "car-combustion-passenger-7-ford-grand-c-max-1-5i-ecoboost-grand-a6-150hp-titanium-automatic-nav",
         "naam": "ZevenzitPoesele",
         "merk": "Ford",
         "model": "Grand c max 1.5i EcoBoost Grand A6 150Hp Titanium",
@@ -12267,7 +12267,7 @@
       },
       {
         "station_id": "st-wzjwsnratdnt",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
         "naam": "Zoe",
         "merk": "Renault",
         "model": "Zoe",
@@ -12289,7 +12289,7 @@
       },
       {
         "station_id": "st-rztpvgsonaim",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic",
         "naam": "ZoeClementina",
         "merk": "Renault",
         "model": "Zoe",
@@ -12309,7 +12309,7 @@
       },
       {
         "station_id": "st-gunzuvvicovn",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic",
         "naam": "ZoeDrongen",
         "merk": "Renault",
         "model": "Zoe",
@@ -12328,7 +12328,7 @@
       },
       {
         "station_id": "st-zrhzvaxmcrwq",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic",
         "naam": "Zoef",
         "merk": "Renault",
         "model": "Zoe",
@@ -12349,7 +12349,7 @@
       },
       {
         "station_id": "st-gupiqtmhpiei",
-        "vehicle_type_id": "car-electric-passenger-5",
+        "vehicle_type_id": "car-electric-passenger-5-renault-zoe-automatic-nav",
         "naam": "ZoefMelsele300",
         "merk": "Renault",
         "model": "Zoe",
@@ -12371,7 +12371,7 @@
       },
       {
         "station_id": "st-wmpbbtlaemvo",
-        "vehicle_type_id": "car-combustion_diesel-passenger-5",
+        "vehicle_type_id": "car-combustion_diesel-passenger-5-volkswagen-touran-manual",
         "naam": "Zwarteparel",
         "merk": "Volkswagen",
         "model": "Touran",
@@ -12390,7 +12390,7 @@
       },
       {
         "station_id": "st-fynepizktsdy",
-        "vehicle_type_id": "car-combustion-passenger-5",
+        "vehicle_type_id": "car-combustion-passenger-5-volkswagen-polo-manual",
         "naam": "ZwartePolo",
         "merk": "Volkswagen",
         "model": "Polo",
@@ -12411,7 +12411,7 @@
       },
       {
         "station_id": "st-yefaxahfaidu",
-        "vehicle_type_id": "car-hybrid-passenger-5",
+        "vehicle_type_id": "car-hybrid-passenger-5-toyota-auris-automatic-nav",
         "naam": "Zwartkop",
         "merk": "Toyota",
         "model": "Auris",

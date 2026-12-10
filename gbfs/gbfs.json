@@ -23,6 +23,10 @@
       {
         "name": "station_status",
         "url": "https://degage.github.io/degage-deelautokaart-gbfs/gbfs/station_status.json"
+      },
+      {
+        "name": "system_regions",
+        "url": "https://degage.github.io/degage-deelautokaart-gbfs/gbfs/system_regions.json"
       }
     ]
   }

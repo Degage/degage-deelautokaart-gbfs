@@ -5,24 +5,74 @@
   "data": {
     "system_id": "degage",
     "languages": [
-      "nl"
+      "nl",
+      "fr",
+      "en"
     ],
     "name": [
       {
         "text": "Dégage",
         "language": "nl"
+      },
+      {
+        "text": "Dégage",
+        "language": "fr"
+      },
+      {
+        "text": "Dégage",
+        "language": "en"
       }
     ],
     "opening_hours": "24/7",
     "timezone": "Europe/Brussels",
     "feed_contact_email": "info@degage.be",
+    "email": "info@degage.be",
     "operator": [
       {
         "text": "Dégage",
         "language": "nl"
+      },
+      {
+        "text": "Dégage",
+        "language": "fr"
+      },
+      {
+        "text": "Dégage",
+        "language": "en"
       }
     ],
     "url": "https://www.degage.be/",
-    "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    "purchase_url": "https://www.degage.be/infosessie/",
+    "privacy_url": [
+      {
+        "text": "https://www.degage.be/privacy/",
+        "language": "nl"
+      },
+      {
+        "text": "https://www.degage.be/privacy/",
+        "language": "fr"
+      },
+      {
+        "text": "https://www.degage.be/privacy/",
+        "language": "en"
+      }
+    ],
+    "privacy_last_updated": "2018-05-25",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution_organization_name": [
+      {
+        "text": "Dégage",
+        "language": "nl"
+      },
+      {
+        "text": "Dégage",
+        "language": "fr"
+      },
+      {
+        "text": "Dégage",
+        "language": "en"
+      }
+    ],
+    "attribution_url": "https://www.degage.be/"
   }
 }
