@@ -26,9 +26,9 @@ bevestiging, en in de instellingen zet je ze terug. Je browser onthoudt die keuz
 de kaart de actuele vloot op bij Dégage zelf (zie
 [De live vloot](#de-live-vloot-welke-autos-er-zijn)): merk, model, bouwjaar, toebehoren,
 gemeente en de rest komen daaruit. Alleen wat Dégage daar niet bijhoudt — of het een
-personenwagen of een bestelwagen is, het contactadres van de lokale groep — en de foto's,
-het rijbereik en het openbaar vervoer komen uit een bestand dat **dagelijks** ververst
-wordt.
+personenwagen of een bestelwagen is, het contactadres van de lokale groep — en de foto's en
+het rijbereik komen uit een bestand dat **dagelijks** ververst wordt, het openbaar vervoer
+uit een bestand dat **wekelijks** ververst wordt.
 
 Naast de teller staat daarom **geen datum**: wat je op de kaart ziet, klopt met vandaag.
 Een datum daar zou doen denken dat het beeld oud is. Hoe oud de rest is, is een voetnoot
@@ -594,8 +594,8 @@ rechtstreeks kwijt kunt — daar heb je wél een account voor nodig.
   open databank, geen WLTP-cijfer van de fabrikant — en een marge waar de batterij niet
   bekend is.
 - **Niet alles live.** Welke auto's er zijn, waar ze staan en hun gegevens, is live. De
-  soort auto (personenwagen of bestelwagen), het contactadres, de modelfoto, het rijbereik
-  en het openbaar vervoer komen uit een bestand dat dagelijks vernieuwd wordt — zie
+  soort auto (personenwagen of bestelwagen), het contactadres, de modelfoto en het rijbereik
+  komen uit een bestand dat dagelijks vernieuwd wordt, het openbaar vervoer wekelijks — zie
   [De live vloot](#de-live-vloot-welke-autos-er-zijn).
 - **Niets doen met je locatie.** Vraag je "auto's in mijn buurt", dan blijft dat punt in
   je browser: het gaat niet naar Dégage, niet naar een server, en het wordt niet bewaard.

@@ -16,8 +16,8 @@ Draaien
 -------
     py scripts/haal_ov.py
 
-Ná `genereer_gbfs.py`, want het leest de standplaatsen uit de feed. Met de hand, af en toe:
-de feed wordt elke nacht ververst, dit niet. De kaart gebruikt dit bestand ook bij een
+Ná `genereer_gbfs.py`, want het leest de standplaatsen uit de feed. Elke zondag in de
+geplande run, of met de hand: de feed wordt elke nacht ververst, dit niet. De kaart gebruikt dit bestand ook bij een
 nieuwere feed, want het hangt aan het station_id (een hash van het vervaagde punt): een plek
 die blijft, houdt haar gegevens; een nieuwe of verhuisde plek krijgt ze bij de volgende run.
 De eerste keer duurt het een paar minuten: de dienstregeling van De Lijn is een zip van ruim

@@ -106,7 +106,7 @@ netwerk en deterministisch.
 
 `ov.json` is gesleuteld op `station_id` en draagt `voor_feed`: de `last_updated` van de
 feed waarvoor het berekend is. De kaart gebruikt het **ook bij een andere feed** (zie
-`laden()`), want de feed wordt elke nacht ververst en het OV alleen met de hand. Dat mag:
+`laden()`), want de feed wordt elke nacht ververst en het OV alleen op zondag. Dat mag:
 een `station_id` is een hash van het vervaagde punt, dus een plek die blijft, houdt haar
 id, en een verhuisde plek krijgt een nieuw. Wat onder een id staat, hoort dus altijd bij die
 plek; een plek zonder regel in `ov.json` heeft gewoon geen OV-blok. Verschilt `voor_feed`,

@@ -1225,7 +1225,7 @@ async function laden() {
   staat.bijgewerkt = stationBestand.last_updated;
 
   /* De OV-gegevens, ook als ze bij een oudere feed horen: de feed wordt elke nacht
-     ververst, het openbaar vervoer alleen met de hand (scripts/haal_ov.py). Dat mag, want
+     ververst, het openbaar vervoer alleen op zondag (scripts/haal_ov.py). Dat mag, want
      een station_id is een hash van het vervaagde punt: een plek die blijft, houdt haar id
      en haar OV-gegevens; een plek die verhuist, krijgt een nieuw id en dus geen OV-blok tot
      de volgende OV-run. Wat er in ov.json staat, hoort dus altijd bij de plek met dat id. */

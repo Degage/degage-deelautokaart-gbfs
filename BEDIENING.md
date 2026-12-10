@@ -64,9 +64,9 @@ De volgorde ligt vast en dáárom bestaat dit script: stap 2 tot 4 lezen uit de 
 schrijft.
 
 Elke nacht draait er een geplande run (in de interne repo) met **stap 1 tot 3**. Het
-openbaar vervoer (stap 4) draait alleen met de hand, met dit script: een nieuwe of
-verhuisde standplaats heeft tot dan geen OV-blok, de rest houdt het zijne. Draai het dus af
-en toe — `py scripts/bijwerken.py --alleen ov` volstaat.
+openbaar vervoer (stap 4) komt er **elke zondag** bij: een nieuwe of verhuisde standplaats
+heeft tot dan geen OV-blok, de rest houdt het zijne. Wil je niet wachten, dan volstaat
+`py scripts/bijwerken.py --alleen ov`.
 
 Je hoeft niets te beslissen onderweg. Eén uitzondering: zit er een **auto van een merk of
 model dat er nog nooit was** bij, dan vraagt stap 1 of dat een personenwagen of een
@@ -398,7 +398,7 @@ heeft ook een auto die nog niet in de feed staat een OV-blok en een afstand tot 
 trein. Een auto die na de run bijkomt, heeft dat pas na de volgende run — wie dat wil
 bijwerken zonder nieuwe feed, draait gewoon `py scripts/bijwerken.py --alleen ov`.
 
-**`haal_ov.py` draait met de hand**, niet in de nachtelijke run. `map/ov.json` hangt aan
+**`haal_ov.py` draait elke zondag** in de geplande run, niet elke nacht. `map/ov.json` hangt aan
 het `station_id` van elke standplaats, een hash van het vervaagde punt: een plek die
 blijft, houdt haar gegevens, en een nieuwe of verhuisde plek krijgt ze bij de volgende run.
 De datum van de feed waarvoor het berekend is, staat erin als `voor_feed`; de kaart meldt

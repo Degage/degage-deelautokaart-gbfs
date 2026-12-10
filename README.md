@@ -76,7 +76,7 @@ degapp.be (live vloot) ────────────────▶ kaart
   De feed vervaagt met instellingen uit de interne repo, de kaart met de eigen, publieke
   `LIVE_*`-instellingen in `map/index.js` en `scripts/haal_ov.py`.
 - **`map/ov.json` hangt aan het `station_id`**, een hash van het vervaagde punt. De feed
-  wordt elke nacht ververst, het openbaar vervoer alleen met de hand: een plek die blijft,
+  wordt elke nacht ververst, het openbaar vervoer elke zondag: een plek die blijft,
   houdt haar OV-gegevens; een nieuwe of verhuisde plek heeft er pas na de volgende OV-run.
 - **Elke storing valt terug op iets dat werkt.** Antwoordt de live vloot niet, dan toont de
   kaart de feed. Is de Worker plat, dan krijgt de melder de link naar GitHub. Antwoordt
