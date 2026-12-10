@@ -1,7 +1,7 @@
 {
  "toelichting": "Per standplaats de Mobiscore (Departement Omgeving, Vlaamse overheid) en feiten over openbaar vervoer, door scripts/haal_ov.py. De Mobiscore is de totaalscore van de hectarecel, opgevraagd op het vervaagde punt uit de feed. De OV-feiten zijn keuzes, geen gegevens: zie de uitleg bovenaan dat script. Bussen en trams per richting (de drukste kant van de halte), treinen als totaal gedeeld door twee. `bus` en `tram` zijn de dichtste halte met alleen die soort (voor het filter en de popup); `halte` de dichtste met bus of tram, voor een kaart die dat nog verwacht; flexvervoer telt niet mee; afstanden in vogelvlucht.",
- "voor_feed": "2026-11-29T00:00:00+01:00",
- "referentiedag": "2026-12-01",
+ "voor_feed": "2026-12-10T00:00:00+01:00",
+ "referentiedag": "2026-12-15",
  "venster": "07:00-19:00",
  "stralen_m": {
   "halte": 800,
@@ -22,13 +22,13 @@
    "naam": "De Lijn",
    "url": "https://data.gtfs.be/delijn/gtfs/be-delijn-gtfs.zip",
    "via": "data.gtfs.be",
-   "versie": "20261126_20270204_003000"
+   "versie": "20261209_20270217_003000"
   },
   "nmbs": {
    "naam": "NMBS",
    "url": "https://gtfs.irail.be/nmbs/gtfs/latest.zip",
    "via": "gtfs.irail.be",
-   "versie": "2026-11-26"
+   "versie": "2026-12-09"
   }
  },
  "stations": {
@@ -37,16 +37,16 @@
    "halte": {
     "naam": "Wetteren Serskampstraat",
     "m": 160,
-    "per_richting": 0.2,
-    "per_uur": 0.4,
+    "per_richting": 0.3,
+    "per_uur": 0.6,
     "tram": false
    },
    "haltes_binnen": 5,
    "bus": {
     "naam": "Wetteren Serskampstraat",
     "m": 160,
-    "per_richting": 0.2,
-    "per_uur": 0.4
+    "per_richting": 0.3,
+    "per_uur": 0.6
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -61,8 +61,8 @@
      "nl": "Wetteren"
     },
     "m": 870,
-    "per_uur": 8.6,
-    "per_richting": 4.3
+    "per_uur": 8.5,
+    "per_richting": 4.2
    }
   },
   "st-adjulvegputi": {
@@ -94,8 +94,8 @@
      "nl": "Sleidinge"
     },
     "m": 3600,
-    "per_uur": 2.3,
-    "per_richting": 1.2
+    "per_uur": 2.2,
+    "per_richting": 1.1
    }
   },
   "st-advxmwkucyte": {
@@ -103,7 +103,7 @@
    "halte": {
     "naam": "Destelbergen Groenstraat",
     "m": 50,
-    "per_richting": 0.1,
+    "per_richting": 0.2,
     "per_uur": 0.2,
     "tram": false
    },
@@ -111,7 +111,7 @@
    "bus": {
     "naam": "Destelbergen Groenstraat",
     "m": 50,
-    "per_richting": 0.1,
+    "per_richting": 0.2,
     "per_uur": 0.2
    },
    "tram": {
@@ -193,8 +193,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2810,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-alihfjvwnikf": {
@@ -202,16 +202,16 @@
    "halte": {
     "naam": "Gent Forelstraat",
     "m": 210,
-    "per_richting": 2.4,
-    "per_uur": 4.8,
+    "per_richting": 2.6,
+    "per_uur": 4.9,
     "tram": false
    },
    "haltes_binnen": 18,
    "bus": {
     "naam": "Gent Forelstraat",
     "m": 210,
-    "per_richting": 2.4,
-    "per_uur": 4.8
+    "per_richting": 2.6,
+    "per_uur": 4.9
    },
    "tram": {
     "naam": "Gent Keizerpoort (Brusselsepoortstraat)",
@@ -259,8 +259,8 @@
      "nl": "Drongen"
     },
     "m": 3030,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-amoojvrpaweb": {
@@ -309,8 +309,8 @@
    "bus": {
     "naam": "Gent Sint-Pietersstation perron 6",
     "m": 260,
-    "per_richting": 2.7,
-    "per_uur": 2.7
+    "per_richting": 3.0,
+    "per_uur": 3.0
    },
    "tram": {
     "naam": "Gent Sint-Pietersstation perron 1",
@@ -325,8 +325,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 420,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-aorwwipglwpu": {
@@ -358,8 +358,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1200,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-aozrcsgoxsdp": {
@@ -399,17 +399,17 @@
    "mobiscore": 8.8,
    "halte": {
     "naam": "Gentbrugge Schooldreef",
-    "m": 300,
+    "m": 220,
     "per_richting": 8.2,
-    "per_uur": 39.0,
+    "per_uur": 39.4,
     "tram": true
    },
-   "haltes_binnen": 5,
+   "haltes_binnen": 7,
    "bus": {
     "naam": "Gentbrugge Schooldreef",
-    "m": 300,
+    "m": 220,
     "per_richting": 8.2,
-    "per_uur": 23.2
+    "per_uur": 23.7
    },
    "tram": {
     "naam": "Gentbrugge Schooldreef",
@@ -433,16 +433,16 @@
    "halte": {
     "naam": "Gent Banierstraat",
     "m": 110,
-    "per_richting": 9.2,
-    "per_uur": 18.3,
+    "per_richting": 9.3,
+    "per_uur": 18.5,
     "tram": false
    },
    "haltes_binnen": 27,
    "bus": {
     "naam": "Gent Banierstraat",
     "m": 110,
-    "per_richting": 9.2,
-    "per_uur": 18.3
+    "per_richting": 9.3,
+    "per_uur": 18.5
    },
    "tram": {
     "naam": "Gent Lippensplein",
@@ -466,16 +466,16 @@
    "halte": {
     "naam": "Ledeberg Ledebergplein",
     "m": 140,
-    "per_richting": 11.5,
-    "per_uur": 23.0,
+    "per_richting": 11.8,
+    "per_uur": 23.3,
     "tram": false
    },
    "haltes_binnen": 14,
    "bus": {
     "naam": "Ledeberg Ledebergplein",
     "m": 140,
-    "per_richting": 11.5,
-    "per_uur": 23.0
+    "per_richting": 11.8,
+    "per_uur": 23.3
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -499,16 +499,16 @@
    "halte": {
     "naam": "Gent Bernadette Kerk",
     "m": 380,
-    "per_richting": 4.8,
-    "per_uur": 9.5,
+    "per_richting": 5.1,
+    "per_uur": 9.8,
     "tram": false
    },
    "haltes_binnen": 6,
    "bus": {
     "naam": "Gent Bernadette Kerk",
     "m": 380,
-    "per_richting": 4.8,
-    "per_uur": 9.5
+    "per_richting": 5.1,
+    "per_uur": 9.8
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -556,8 +556,8 @@
      "nl": "Antwerpen-Centraal"
     },
     "m": 1260,
-    "per_uur": 28.8,
-    "per_richting": 14.4
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-asvdnghkqydi": {
@@ -565,16 +565,16 @@
    "halte": {
     "naam": "Destelbergen Stelplaats",
     "m": 250,
-    "per_richting": 4.3,
-    "per_uur": 8.5,
+    "per_richting": 4.5,
+    "per_uur": 8.7,
     "tram": false
    },
    "haltes_binnen": 3,
    "bus": {
     "naam": "Destelbergen Stelplaats",
     "m": 250,
-    "per_richting": 4.3,
-    "per_uur": 8.5
+    "per_richting": 4.5,
+    "per_uur": 8.7
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -598,16 +598,16 @@
    "halte": {
     "naam": "Hoboken Karel Meyvis",
     "m": 120,
-    "per_richting": 11.7,
-    "per_uur": 23.2,
+    "per_richting": 11.8,
+    "per_uur": 23.3,
     "tram": true
    },
    "haltes_binnen": 9,
    "bus": {
     "naam": "Hoboken Karel Meyvis",
     "m": 120,
-    "per_richting": 4.9,
-    "per_uur": 9.7
+    "per_richting": 5.0,
+    "per_uur": 9.8
    },
    "tram": {
     "naam": "Hoboken Karel Meyvis",
@@ -698,7 +698,7 @@
     "naam": "Kessel-Lo Gemeenteplein",
     "m": 270,
     "per_richting": 4.1,
-    "per_uur": 8.1,
+    "per_uur": 8.2,
     "tram": false
    },
    "haltes_binnen": 10,
@@ -706,7 +706,7 @@
     "naam": "Kessel-Lo Gemeenteplein",
     "m": 270,
     "per_richting": 4.1,
-    "per_uur": 8.1
+    "per_uur": 8.2
    },
    "trein": {
     "naam": {
@@ -715,8 +715,8 @@
      "nl": "Leuven"
     },
     "m": 1600,
-    "per_uur": 26.2,
-    "per_richting": 13.1
+    "per_uur": 26.1,
+    "per_richting": 13.0
    }
   },
   "st-bcrcdkbypszv": {
@@ -725,7 +725,7 @@
     "naam": "Mariakerke Molenwalstraat",
     "m": 480,
     "per_richting": 3.8,
-    "per_uur": 7.4,
+    "per_uur": 7.5,
     "tram": false
    },
    "haltes_binnen": 9,
@@ -733,7 +733,7 @@
     "naam": "Mariakerke Molenwalstraat",
     "m": 480,
     "per_richting": 3.8,
-    "per_uur": 7.4
+    "per_uur": 7.5
    },
    "tram": {
     "naam": "Gent Hortensiastraat",
@@ -823,16 +823,16 @@
    "halte": {
     "naam": "Sint-Amandsberg Dienstencentrum",
     "m": 280,
-    "per_richting": 13.2,
-    "per_uur": 26.1,
+    "per_richting": 13.5,
+    "per_uur": 26.4,
     "tram": false
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Sint-Amandsberg Dienstencentrum",
     "m": 280,
-    "per_richting": 13.2,
-    "per_uur": 26.1
+    "per_richting": 13.5,
+    "per_uur": 26.4
    },
    "tram": {
     "naam": "Gent Heilig-Kerst",
@@ -922,16 +922,16 @@
    "halte": {
     "naam": "Sint-Goriks-Oudenhove Langendries",
     "m": 1250,
-    "per_richting": 0.2,
-    "per_uur": 0.5,
+    "per_richting": 0.3,
+    "per_uur": 0.7,
     "tram": false
    },
    "haltes_binnen": 0,
    "bus": {
     "naam": "Sint-Goriks-Oudenhove Langendries",
     "m": 1250,
-    "per_richting": 0.2,
-    "per_uur": 0.5
+    "per_richting": 0.3,
+    "per_uur": 0.7
    },
    "trein": {
     "naam": {
@@ -940,8 +940,8 @@
      "nl": "Zottegem"
     },
     "m": 4120,
-    "per_uur": 10.5,
-    "per_richting": 5.2
+    "per_uur": 10.2,
+    "per_richting": 5.1
    }
   },
   "st-bjorulfhsfcp": {
@@ -1006,8 +1006,41 @@
      "nl": "Antwerpen-Centraal"
     },
     "m": 1560,
-    "per_uur": 28.8,
-    "per_richting": 14.4
+    "per_uur": 28.2,
+    "per_richting": 14.1
+   }
+  },
+  "st-bnmgvgxdbgxz": {
+   "mobiscore": 7.7,
+   "halte": {
+    "naam": "Oostakker Edugo (Krijtekerkweg)",
+    "m": 340,
+    "per_richting": 2.6,
+    "per_uur": 4.3,
+    "tram": false
+   },
+   "haltes_binnen": 5,
+   "bus": {
+    "naam": "Oostakker Edugo (Krijtekerkweg)",
+    "m": 340,
+    "per_richting": 2.6,
+    "per_uur": 4.3
+   },
+   "tram": {
+    "naam": "Gent Muidebrug",
+    "m": 3600,
+    "per_richting": 13.6,
+    "per_uur": 13.6
+   },
+   "trein": {
+    "naam": {
+     "fr": "Wondelgem",
+     "en": "Wondelgem",
+     "nl": "Wondelgem"
+    },
+    "m": 3860,
+    "per_uur": 2.3,
+    "per_richting": 1.2
    }
   },
   "st-boiiplofxvpr": {
@@ -1039,8 +1072,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1280,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-bsbalbkhfnxi": {
@@ -1048,16 +1081,16 @@
    "halte": {
     "naam": "Lokeren Groendreef",
     "m": 90,
-    "per_richting": 2.9,
-    "per_uur": 5.6,
+    "per_richting": 3.1,
+    "per_uur": 5.9,
     "tram": false
    },
    "haltes_binnen": 11,
    "bus": {
     "naam": "Lokeren Groendreef",
     "m": 90,
-    "per_richting": 2.9,
-    "per_uur": 5.6
+    "per_richting": 3.1,
+    "per_uur": 5.9
    },
    "trein": {
     "naam": {
@@ -1075,16 +1108,16 @@
    "halte": {
     "naam": "Ledeberg Loskaai (Moriaanstraat)",
     "m": 270,
-    "per_richting": 4.7,
-    "per_uur": 9.2,
+    "per_richting": 4.8,
+    "per_uur": 9.4,
     "tram": false
    },
    "haltes_binnen": 10,
    "bus": {
     "naam": "Ledeberg Loskaai (Moriaanstraat)",
     "m": 270,
-    "per_richting": 4.7,
-    "per_uur": 9.2
+    "per_richting": 4.8,
+    "per_uur": 9.4
    },
    "tram": {
     "naam": "Gentbrugge Stelplaats",
@@ -1145,7 +1178,7 @@
     "per_uur": 25.0,
     "tram": false
    },
-   "haltes_binnen": 8,
+   "haltes_binnen": 11,
    "bus": {
     "naam": "Halle Ninoofsepoort",
     "m": 30,
@@ -1202,15 +1235,15 @@
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 310,
     "per_richting": 14.2,
-    "per_uur": 28.4,
+    "per_uur": 28.5,
     "tram": true
    },
    "haltes_binnen": 15,
    "bus": {
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 310,
-    "per_richting": 0.2,
-    "per_uur": 0.3
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -1235,7 +1268,7 @@
     "naam": "Waregem Renbaan",
     "m": 430,
     "per_richting": 2.2,
-    "per_uur": 3.9,
+    "per_uur": 3.8,
     "tram": false
    },
    "haltes_binnen": 5,
@@ -1243,7 +1276,7 @@
     "naam": "Waregem Renbaan",
     "m": 430,
     "per_richting": 2.2,
-    "per_uur": 3.9
+    "per_uur": 3.8
    },
    "trein": {
     "naam": {
@@ -1295,7 +1328,7 @@
     "naam": "Merelbeke Kastanjestraat",
     "m": 470,
     "per_richting": 2.6,
-    "per_uur": 5.0,
+    "per_uur": 5.2,
     "tram": false
    },
    "haltes_binnen": 5,
@@ -1303,7 +1336,7 @@
     "naam": "Merelbeke Kastanjestraat",
     "m": 470,
     "per_richting": 2.6,
-    "per_uur": 5.0
+    "per_uur": 5.2
    },
    "tram": {
     "naam": "Gent Maaltebruggestraat",
@@ -1351,25 +1384,25 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2550,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-cffukqzxeuog": {
    "mobiscore": 8.6,
    "halte": {
-    "naam": "Melle Vogelstraat",
-    "m": 190,
-    "per_richting": 4.2,
-    "per_uur": 8.2,
+    "naam": "Gentbrugge Henri Van Daelestraat",
+    "m": 180,
+    "per_richting": 0.3,
+    "per_uur": 0.4,
     "tram": false
    },
-   "haltes_binnen": 9,
+   "haltes_binnen": 12,
    "bus": {
-    "naam": "Melle Vogelstraat",
-    "m": 190,
-    "per_richting": 4.2,
-    "per_uur": 8.2
+    "naam": "Gentbrugge Henri Van Daelestraat",
+    "m": 180,
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -1391,18 +1424,18 @@
   "st-cfpipkgulwwg": {
    "mobiscore": 8.7,
    "halte": {
-    "naam": "Merelbeke Benoitlaan",
-    "m": 560,
-    "per_richting": 5.2,
-    "per_uur": 10.2,
+    "naam": "Gentbrugge Werkhuizenstraat",
+    "m": 230,
+    "per_richting": 0.3,
+    "per_uur": 0.4,
     "tram": false
    },
-   "haltes_binnen": 9,
+   "haltes_binnen": 12,
    "bus": {
-    "naam": "Merelbeke Benoitlaan",
-    "m": 560,
-    "per_richting": 5.2,
-    "per_uur": 10.2
+    "naam": "Gentbrugge Werkhuizenstraat",
+    "m": 230,
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Gentbrugge Tennisstraat",
@@ -1595,7 +1628,7 @@
     "per_uur": 12.9,
     "tram": false
    },
-   "haltes_binnen": 8,
+   "haltes_binnen": 9,
    "bus": {
     "naam": "Sint-Amandsberg P+R Oostakker",
     "m": 160,
@@ -1622,18 +1655,18 @@
   "st-cjunjbcmxgod": {
    "mobiscore": 8.8,
    "halte": {
-    "naam": "Gentbrugge Arsenaal",
-    "m": 490,
-    "per_richting": 11.8,
-    "per_uur": 23.3,
+    "naam": "Gentbrugge Werkhuizenstraat",
+    "m": 410,
+    "per_richting": 0.3,
+    "per_uur": 0.4,
     "tram": false
    },
-   "haltes_binnen": 9,
+   "haltes_binnen": 11,
    "bus": {
-    "naam": "Gentbrugge Arsenaal",
-    "m": 490,
-    "per_richting": 11.8,
-    "per_uur": 23.3
+    "naam": "Gentbrugge Werkhuizenstraat",
+    "m": 410,
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Gentbrugge Schooldreef",
@@ -1690,16 +1723,16 @@
    "halte": {
     "naam": "Sint-Amandsberg Visitatiestraat",
     "m": 80,
-    "per_richting": 4.8,
-    "per_uur": 9.5,
+    "per_richting": 5.0,
+    "per_uur": 9.8,
     "tram": false
    },
    "haltes_binnen": 7,
    "bus": {
     "naam": "Sint-Amandsberg Visitatiestraat",
     "m": 80,
-    "per_richting": 4.8,
-    "per_uur": 9.5
+    "per_richting": 5.0,
+    "per_uur": 9.8
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -1756,16 +1789,16 @@
    "halte": {
     "naam": "Eine Grimbergen",
     "m": 350,
-    "per_richting": 1.8,
-    "per_uur": 3.3,
+    "per_richting": 2.1,
+    "per_uur": 3.7,
     "tram": false
    },
    "haltes_binnen": 2,
    "bus": {
     "naam": "Eine Grimbergen",
     "m": 350,
-    "per_richting": 1.8,
-    "per_uur": 3.3
+    "per_richting": 2.1,
+    "per_uur": 3.7
    },
    "trein": {
     "naam": {
@@ -1840,8 +1873,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 550,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-coryyltxgxah": {
@@ -1873,8 +1906,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1010,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-costmxlocykk": {
@@ -1882,16 +1915,16 @@
    "halte": {
     "naam": "Gent Vlaamsekaai",
     "m": 90,
-    "per_richting": 2.4,
-    "per_uur": 7.1,
+    "per_richting": 2.6,
+    "per_uur": 7.2,
     "tram": false
    },
    "haltes_binnen": 19,
    "bus": {
     "naam": "Gent Vlaamsekaai",
     "m": 90,
-    "per_richting": 2.4,
-    "per_uur": 7.1
+    "per_richting": 2.6,
+    "per_uur": 7.2
    },
    "tram": {
     "naam": "Gent Keizerpoort (Brusselsepoortstraat)",
@@ -1915,16 +1948,16 @@
    "halte": {
     "naam": "Mariakerke Dienstencentrum",
     "m": 360,
-    "per_richting": 3.7,
-    "per_uur": 7.3,
+    "per_richting": 3.8,
+    "per_uur": 7.4,
     "tram": false
    },
    "haltes_binnen": 7,
    "bus": {
     "naam": "Mariakerke Dienstencentrum",
     "m": 360,
-    "per_richting": 3.7,
-    "per_uur": 7.3
+    "per_richting": 3.8,
+    "per_uur": 7.4
    },
    "tram": {
     "naam": "Gent Hortensiastraat",
@@ -2014,16 +2047,16 @@
    "halte": {
     "naam": "Wilsele Pleinstraat",
     "m": 340,
-    "per_richting": 5.7,
-    "per_uur": 11.2,
+    "per_richting": 5.8,
+    "per_uur": 11.3,
     "tram": false
    },
    "haltes_binnen": 4,
    "bus": {
     "naam": "Wilsele Pleinstraat",
     "m": 340,
-    "per_richting": 5.7,
-    "per_uur": 11.2
+    "per_richting": 5.8,
+    "per_uur": 11.3
    },
    "trein": {
     "naam": {
@@ -2036,13 +2069,46 @@
     "per_richting": 2.4
    }
   },
+  "st-cthxdapzggve": {
+   "mobiscore": 7.7,
+   "halte": {
+    "naam": "Oostakker Langerbruggestraat",
+    "m": 150,
+    "per_richting": 0.5,
+    "per_uur": 0.9,
+    "tram": false
+   },
+   "haltes_binnen": 5,
+   "bus": {
+    "naam": "Oostakker Langerbruggestraat",
+    "m": 150,
+    "per_richting": 0.5,
+    "per_uur": 0.9
+   },
+   "tram": {
+    "naam": "Gent Muidebrug",
+    "m": 4320,
+    "per_richting": 13.6,
+    "per_uur": 13.6
+   },
+   "trein": {
+    "naam": {
+     "fr": "Wondelgem",
+     "en": "Wondelgem",
+     "nl": "Wondelgem"
+    },
+    "m": 3380,
+    "per_uur": 2.3,
+    "per_richting": 1.2
+   }
+  },
   "st-cuylfjjtoofl": {
    "mobiscore": 8.6,
    "halte": {
     "naam": "Merelbeke Hebbelynckstraat",
     "m": 260,
     "per_richting": 4.8,
-    "per_uur": 9.3,
+    "per_uur": 9.5,
     "tram": false
    },
    "haltes_binnen": 4,
@@ -2050,7 +2116,7 @@
     "naam": "Merelbeke Hebbelynckstraat",
     "m": 260,
     "per_richting": 4.8,
-    "per_uur": 9.3
+    "per_uur": 9.5
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -2075,7 +2141,7 @@
     "naam": "Kortrijk Gentpoort",
     "m": 90,
     "per_richting": 2.2,
-    "per_uur": 4.3,
+    "per_uur": 4.2,
     "tram": false
    },
    "haltes_binnen": 9,
@@ -2083,7 +2149,7 @@
     "naam": "Kortrijk Gentpoort",
     "m": 90,
     "per_richting": 2.2,
-    "per_uur": 4.3
+    "per_uur": 4.2
    },
    "trein": {
     "naam": {
@@ -2092,7 +2158,7 @@
      "nl": "Kortrijk"
     },
     "m": 1220,
-    "per_uur": 12.1,
+    "per_uur": 11.9,
     "per_richting": 6.0
    }
   },
@@ -2101,7 +2167,7 @@
    "halte": {
     "naam": "Gentbrugge Tennisstraat",
     "m": 450,
-    "per_richting": 15.8,
+    "per_richting": 15.9,
     "per_uur": 31.8,
     "tram": true
    },
@@ -2109,7 +2175,7 @@
    "bus": {
     "naam": "Gentbrugge Tennisstraat",
     "m": 450,
-    "per_richting": 8.2,
+    "per_richting": 8.1,
     "per_uur": 16.2
    },
    "tram": {
@@ -2134,16 +2200,16 @@
    "halte": {
     "naam": "Zwijnaarde De Deynestraat",
     "m": 60,
-    "per_richting": 7.7,
-    "per_uur": 14.8,
+    "per_richting": 7.8,
+    "per_uur": 15.1,
     "tram": false
    },
    "haltes_binnen": 12,
    "bus": {
     "naam": "Zwijnaarde De Deynestraat",
     "m": 60,
-    "per_richting": 7.7,
-    "per_uur": 14.8
+    "per_richting": 7.8,
+    "per_uur": 15.1
    },
    "tram": {
     "naam": "Gent Maaltebruggestraat",
@@ -2158,25 +2224,25 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1910,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-cwtxuhoudqfq": {
    "mobiscore": 9.4,
    "halte": {
     "naam": "Gent Koekoeklaan",
-    "m": 200,
+    "m": 190,
     "per_richting": 3.2,
-    "per_uur": 3.2,
+    "per_uur": 6.3,
     "tram": false
    },
    "haltes_binnen": 10,
    "bus": {
     "naam": "Gent Koekoeklaan",
-    "m": 200,
+    "m": 190,
     "per_richting": 3.2,
-    "per_uur": 3.2
+    "per_uur": 6.3
    },
    "tram": {
     "naam": "Gent Flamingostraat",
@@ -2191,8 +2257,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1360,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-cxjljuiswozs": {
@@ -2234,7 +2300,7 @@
     "naam": "Schelderode Kerk",
     "m": 350,
     "per_richting": 2.6,
-    "per_uur": 5.0,
+    "per_uur": 5.2,
     "tram": false
    },
    "haltes_binnen": 1,
@@ -2242,7 +2308,7 @@
     "naam": "Schelderode Kerk",
     "m": 350,
     "per_richting": 2.6,
-    "per_uur": 5.0
+    "per_uur": 5.2
    },
    "tram": {
     "naam": "Gent M. Middelares - Maalte",
@@ -2266,16 +2332,16 @@
    "halte": {
     "naam": "Lokeren Doorslaardam",
     "m": 1310,
-    "per_richting": 1.5,
-    "per_uur": 2.9,
+    "per_richting": 1.6,
+    "per_uur": 3.1,
     "tram": false
    },
    "haltes_binnen": 0,
    "bus": {
     "naam": "Lokeren Doorslaardam",
     "m": 1310,
-    "per_richting": 1.5,
-    "per_uur": 2.9
+    "per_richting": 1.6,
+    "per_uur": 3.1
    },
    "trein": {
     "naam": {
@@ -2294,7 +2360,7 @@
     "naam": "Bottelare Dorpsstraat",
     "m": 160,
     "per_richting": 1.1,
-    "per_uur": 2.1,
+    "per_uur": 2.2,
     "tram": false
    },
    "haltes_binnen": 5,
@@ -2302,7 +2368,7 @@
     "naam": "Bottelare Dorpsstraat",
     "m": 160,
     "per_richting": 1.1,
-    "per_uur": 2.1
+    "per_uur": 2.2
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -2326,16 +2392,16 @@
    "halte": {
     "naam": "Drongen Drongenplein",
     "m": 870,
-    "per_richting": 3.9,
-    "per_uur": 7.8,
+    "per_richting": 4.0,
+    "per_uur": 8.0,
     "tram": false
    },
    "haltes_binnen": 0,
    "bus": {
     "naam": "Drongen Drongenplein",
     "m": 870,
-    "per_richting": 3.9,
-    "per_uur": 7.8
+    "per_richting": 4.0,
+    "per_uur": 8.0
    },
    "tram": {
     "naam": "Sint-Denijs-Westrem P+R Flanders Expo",
@@ -2350,8 +2416,8 @@
      "nl": "Drongen"
     },
     "m": 920,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-ddgqvmwoijnj": {
@@ -2360,7 +2426,7 @@
     "naam": "Sint-Andries Lange Munt",
     "m": 220,
     "per_richting": 6.2,
-    "per_uur": 12.2,
+    "per_uur": 12.3,
     "tram": false
    },
    "haltes_binnen": 10,
@@ -2368,7 +2434,7 @@
     "naam": "Sint-Andries Lange Munt",
     "m": 220,
     "per_richting": 6.2,
-    "per_uur": 12.2
+    "per_uur": 12.3
    },
    "trein": {
     "naam": {
@@ -2377,8 +2443,8 @@
      "nl": "Brugge"
     },
     "m": 1420,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-ddinhonptgei": {
@@ -2386,16 +2452,16 @@
    "halte": {
     "naam": "Poperinge Voorstad",
     "m": 310,
-    "per_richting": 0.4,
-    "per_uur": 0.8,
+    "per_richting": 0.6,
+    "per_uur": 1.0,
     "tram": false
    },
    "haltes_binnen": 3,
    "bus": {
     "naam": "Poperinge Voorstad",
     "m": 310,
-    "per_richting": 0.4,
-    "per_uur": 0.8
+    "per_richting": 0.6,
+    "per_uur": 1.0
    },
    "trein": {
     "naam": {
@@ -2413,16 +2479,16 @@
    "halte": {
     "naam": "Mechelen Borchtstraat",
     "m": 40,
-    "per_richting": 8.2,
-    "per_uur": 16.2,
+    "per_richting": 8.4,
+    "per_uur": 16.4,
     "tram": false
    },
    "haltes_binnen": 11,
    "bus": {
     "naam": "Mechelen Borchtstraat",
     "m": 40,
-    "per_richting": 8.2,
-    "per_uur": 16.2
+    "per_richting": 8.4,
+    "per_uur": 16.4
    },
    "trein": {
     "naam": {
@@ -2464,8 +2530,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2490,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-dihwymrwvuev": {
@@ -2539,16 +2605,16 @@
    "halte": {
     "naam": "Kortrijk Sint-Janskerk",
     "m": 320,
-    "per_richting": 2.2,
-    "per_uur": 4.5,
+    "per_richting": 2.3,
+    "per_uur": 4.7,
     "tram": false
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Kortrijk Sint-Janskerk",
     "m": 320,
-    "per_richting": 2.2,
-    "per_uur": 4.5
+    "per_richting": 2.3,
+    "per_uur": 4.7
    },
    "trein": {
     "naam": {
@@ -2557,7 +2623,7 @@
      "nl": "Kortrijk"
     },
     "m": 1510,
-    "per_uur": 12.1,
+    "per_uur": 11.9,
     "per_richting": 6.0
    }
   },
@@ -2584,8 +2650,8 @@
      "nl": "Brugge"
     },
     "m": 3700,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-dnlzkdzopkij": {
@@ -2626,16 +2692,16 @@
    "halte": {
     "naam": "Vinderhoute Neerstraat",
     "m": 860,
-    "per_richting": 2.2,
-    "per_uur": 4.4,
+    "per_richting": 2.3,
+    "per_uur": 4.5,
     "tram": false
    },
    "haltes_binnen": 0,
    "bus": {
     "naam": "Vinderhoute Neerstraat",
     "m": 860,
-    "per_richting": 2.2,
-    "per_uur": 4.4
+    "per_richting": 2.3,
+    "per_uur": 4.5
    },
    "tram": {
     "naam": "Gent Hortensiastraat",
@@ -2650,8 +2716,8 @@
      "nl": "Landegem"
     },
     "m": 4210,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-dqvuyebrmzsw": {
@@ -2667,8 +2733,8 @@
    "bus": {
     "naam": "Gentbrugge Stelplaats",
     "m": 190,
-    "per_richting": 11.8,
-    "per_uur": 23.3
+    "per_richting": 11.9,
+    "per_uur": 23.8
    },
    "tram": {
     "naam": "Gentbrugge P+R E17",
@@ -2776,41 +2842,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1570,
-    "per_uur": 28.4,
-    "per_richting": 14.2
-   }
-  },
-  "st-dzujrbsqzsqu": {
-   "mobiscore": 8.7,
-   "halte": {
-    "naam": "Gentbrugge Pecherstraat",
-    "m": 310,
-    "per_richting": 15.8,
-    "per_uur": 31.9,
-    "tram": true
-   },
-   "haltes_binnen": 6,
-   "bus": {
-    "naam": "Gentbrugge Pecherstraat",
-    "m": 310,
-    "per_richting": 8.2,
-    "per_uur": 16.2
-   },
-   "tram": {
-    "naam": "Gentbrugge Pecherstraat",
-    "m": 310,
-    "per_richting": 7.9,
-    "per_uur": 15.8
-   },
-   "trein": {
-    "naam": {
-     "fr": "Gentbrugge",
-     "en": "Gentbrugge",
-     "nl": "Gentbrugge"
-    },
-    "m": 1370,
-    "per_uur": 4.5,
-    "per_richting": 2.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-ealnshqoraph": {
@@ -2818,16 +2851,16 @@
    "halte": {
     "naam": "Eke Biesten",
     "m": 370,
-    "per_richting": 1.6,
-    "per_uur": 3.0,
+    "per_richting": 1.8,
+    "per_uur": 3.2,
     "tram": false
    },
    "haltes_binnen": 4,
    "bus": {
     "naam": "Eke Biesten",
     "m": 370,
-    "per_richting": 1.6,
-    "per_uur": 3.0
+    "per_richting": 1.8,
+    "per_uur": 3.2
    },
    "tram": {
     "naam": "Sint-Denijs-Westrem P+R Flanders Expo",
@@ -2851,16 +2884,16 @@
    "halte": {
     "naam": "Deurne Muggenberg",
     "m": 270,
-    "per_richting": 17.1,
-    "per_uur": 33.8,
+    "per_richting": 17.2,
+    "per_uur": 33.9,
     "tram": true
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Deurne Muggenberg",
     "m": 270,
-    "per_richting": 4.3,
-    "per_uur": 8.5
+    "per_richting": 4.4,
+    "per_uur": 8.6
    },
    "tram": {
     "naam": "Deurne Muggenberg",
@@ -2875,8 +2908,8 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 2280,
-    "per_uur": 45.1,
-    "per_richting": 22.5
+    "per_uur": 45.7,
+    "per_richting": 22.8
    }
   },
   "st-ecykugconimo": {
@@ -2962,7 +2995,7 @@
      "nl": "Brussel-Noord"
     },
     "m": 1050,
-    "per_uur": 62.0,
+    "per_uur": 61.9,
     "per_richting": 31.0
    }
   },
@@ -2997,6 +3030,33 @@
     "m": 2700,
     "per_uur": 12.2,
     "per_richting": 6.1
+   }
+  },
+  "st-eepxhhxivuda": {
+   "mobiscore": 8.3,
+   "halte": {
+    "naam": "Bonheiden Roggemanstraat",
+    "m": 50,
+    "per_richting": 2.4,
+    "per_uur": 4.8,
+    "tram": false
+   },
+   "haltes_binnen": 3,
+   "bus": {
+    "naam": "Bonheiden Roggemanstraat",
+    "m": 50,
+    "per_richting": 2.4,
+    "per_uur": 4.8
+   },
+   "trein": {
+    "naam": {
+     "fr": "Muizen",
+     "en": "Muizen",
+     "nl": "Muizen"
+    },
+    "m": 2550,
+    "per_uur": 4.8,
+    "per_richting": 2.4
    }
   },
   "st-efeoaqsmaede": {
@@ -3037,16 +3097,16 @@
    "halte": {
     "naam": "Oostakker Onze-Lieve-Vrouwstraat",
     "m": 100,
-    "per_richting": 0.8,
-    "per_uur": 1.6,
+    "per_richting": 1.1,
+    "per_uur": 1.9,
     "tram": false
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Oostakker Onze-Lieve-Vrouwstraat",
     "m": 100,
-    "per_richting": 0.8,
-    "per_uur": 1.6
+    "per_richting": 1.1,
+    "per_uur": 1.9
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -3167,17 +3227,17 @@
   "st-ejmascabsyje": {
    "mobiscore": 7.9,
    "halte": {
-    "naam": "Destelbergen Dorekenswegel",
-    "m": 680,
-    "per_richting": 0.1,
+    "naam": "Destelbergen Stationsstraat",
+    "m": 260,
+    "per_richting": 0.2,
     "per_uur": 0.2,
     "tram": false
    },
-   "haltes_binnen": 1,
+   "haltes_binnen": 4,
    "bus": {
-    "naam": "Destelbergen Dorekenswegel",
-    "m": 680,
-    "per_richting": 0.1,
+    "naam": "Destelbergen Stationsstraat",
+    "m": 260,
+    "per_richting": 0.2,
     "per_uur": 0.2
    },
    "tram": {
@@ -3268,16 +3328,16 @@
    "halte": {
     "naam": "Deerlijk Kortrijkse Heerweg",
     "m": 110,
-    "per_richting": 2.3,
-    "per_uur": 4.6,
+    "per_richting": 2.4,
+    "per_uur": 4.8,
     "tram": false
    },
    "haltes_binnen": 6,
    "bus": {
     "naam": "Deerlijk Kortrijkse Heerweg",
     "m": 110,
-    "per_richting": 2.3,
-    "per_uur": 4.6
+    "per_richting": 2.4,
+    "per_uur": 4.8
    },
    "trein": {
     "naam": {
@@ -3295,16 +3355,16 @@
    "halte": {
     "naam": "Deurne Muggenberg",
     "m": 280,
-    "per_richting": 17.1,
-    "per_uur": 33.8,
+    "per_richting": 17.2,
+    "per_uur": 33.9,
     "tram": true
    },
-   "haltes_binnen": 14,
+   "haltes_binnen": 13,
    "bus": {
     "naam": "Deurne Muggenberg",
     "m": 280,
-    "per_richting": 4.3,
-    "per_uur": 8.5
+    "per_richting": 4.4,
+    "per_uur": 8.6
    },
    "tram": {
     "naam": "Deurne Muggenberg",
@@ -3319,8 +3379,8 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 1900,
-    "per_uur": 45.1,
-    "per_richting": 22.5
+    "per_uur": 45.7,
+    "per_richting": 22.8
    }
   },
   "st-epzsokrqxbvi": {
@@ -3328,7 +3388,7 @@
    "halte": {
     "naam": "Antwerpen Paardenmarkt",
     "m": 110,
-    "per_richting": 25.6,
+    "per_richting": 25.5,
     "per_uur": 76.8,
     "tram": true
    },
@@ -3336,8 +3396,8 @@
    "bus": {
     "naam": "Antwerpen Paardenmarkt",
     "m": 110,
-    "per_richting": 25.6,
-    "per_uur": 51.7
+    "per_richting": 25.5,
+    "per_uur": 51.6
    },
    "tram": {
     "naam": "Antwerpen Paardenmarkt",
@@ -3352,8 +3412,8 @@
      "nl": "Antwerpen-Centraal"
     },
     "m": 800,
-    "per_uur": 28.8,
-    "per_richting": 14.4
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-erpmohkdfcsi": {
@@ -3362,15 +3422,15 @@
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 340,
     "per_richting": 14.2,
-    "per_uur": 28.4,
+    "per_uur": 28.5,
     "tram": true
    },
    "haltes_binnen": 15,
    "bus": {
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 340,
-    "per_richting": 0.2,
-    "per_uur": 0.3
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -3517,8 +3577,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2310,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-evhvzvbqfprb": {
@@ -3560,7 +3620,7 @@
     "naam": "Drongen Brug",
     "m": 350,
     "per_richting": 2.2,
-    "per_uur": 4.3,
+    "per_uur": 4.5,
     "tram": false
    },
    "haltes_binnen": 4,
@@ -3568,7 +3628,7 @@
     "naam": "Drongen Brug",
     "m": 350,
     "per_richting": 2.2,
-    "per_uur": 4.3
+    "per_uur": 4.5
    },
    "tram": {
     "naam": "Gent Nieuwevaartbrug",
@@ -3583,25 +3643,25 @@
      "nl": "Drongen"
     },
     "m": 590,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-eyhhkqkbwhty": {
    "mobiscore": 9.4,
    "halte": {
     "naam": "Deurne Eksterlaar",
-    "m": 150,
+    "m": 210,
     "per_richting": 10.6,
-    "per_uur": 11.5,
+    "per_uur": 10.6,
     "tram": false
    },
-   "haltes_binnen": 13,
+   "haltes_binnen": 11,
    "bus": {
     "naam": "Deurne Eksterlaar",
-    "m": 150,
+    "m": 210,
     "per_richting": 10.6,
-    "per_uur": 11.5
+    "per_uur": 10.6
    },
    "tram": {
     "naam": "Deurne Waterbaan",
@@ -3616,8 +3676,8 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 2180,
-    "per_uur": 45.1,
-    "per_richting": 22.5
+    "per_uur": 45.7,
+    "per_richting": 22.8
    }
   },
   "st-eyygptfvekqw": {
@@ -3626,7 +3686,7 @@
     "naam": "Mariakerke Molenwalstraat",
     "m": 320,
     "per_richting": 3.8,
-    "per_uur": 7.4,
+    "per_uur": 7.5,
     "tram": false
    },
    "haltes_binnen": 7,
@@ -3634,7 +3694,7 @@
     "naam": "Mariakerke Molenwalstraat",
     "m": 320,
     "per_richting": 3.8,
-    "per_uur": 7.4
+    "per_uur": 7.5
    },
    "tram": {
     "naam": "Gent Hortensiastraat",
@@ -3691,16 +3751,16 @@
    "halte": {
     "naam": "Gent Zomerstraat",
     "m": 140,
-    "per_richting": 30.8,
-    "per_uur": 43.0,
+    "per_richting": 12.5,
+    "per_uur": 24.8,
     "tram": false
    },
    "haltes_binnen": 14,
    "bus": {
     "naam": "Gent Zomerstraat",
     "m": 140,
-    "per_richting": 30.8,
-    "per_uur": 43.0
+    "per_richting": 12.5,
+    "per_uur": 24.8
    },
    "tram": {
     "naam": "Gent Sint-Pietersstation perron 18",
@@ -3715,8 +3775,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1310,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-fbyglrlsnqmg": {
@@ -3725,7 +3785,7 @@
     "naam": "Mariakerke Kerk",
     "m": 120,
     "per_richting": 0.2,
-    "per_uur": 0.2,
+    "per_uur": 0.3,
     "tram": false
    },
    "haltes_binnen": 10,
@@ -3733,7 +3793,7 @@
     "naam": "Mariakerke Kerk",
     "m": 120,
     "per_richting": 0.2,
-    "per_uur": 0.2
+    "per_uur": 0.3
    },
    "tram": {
     "naam": "Gent Hortensiastraat",
@@ -3748,8 +3808,8 @@
      "nl": "Drongen"
     },
     "m": 3340,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-fcagemfjjxlw": {
@@ -3808,8 +3868,8 @@
      "nl": "Brugge"
     },
     "m": 1630,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-fgpeurdptjyx": {
@@ -3818,7 +3878,7 @@
     "naam": "Mariakerke Molenwalstraat",
     "m": 350,
     "per_richting": 3.8,
-    "per_uur": 7.4,
+    "per_uur": 7.5,
     "tram": false
    },
    "haltes_binnen": 9,
@@ -3826,7 +3886,7 @@
     "naam": "Mariakerke Molenwalstraat",
     "m": 350,
     "per_richting": 3.8,
-    "per_uur": 7.4
+    "per_uur": 7.5
    },
    "tram": {
     "naam": "Gent Hortensiastraat",
@@ -3883,16 +3943,16 @@
    "halte": {
     "naam": "Destelbergen Admiraalstraat",
     "m": 310,
-    "per_richting": 4.3,
-    "per_uur": 8.5,
+    "per_richting": 4.5,
+    "per_uur": 8.7,
     "tram": false
    },
    "haltes_binnen": 4,
    "bus": {
     "naam": "Destelbergen Admiraalstraat",
     "m": 310,
-    "per_richting": 4.3,
-    "per_uur": 8.5
+    "per_richting": 4.5,
+    "per_uur": 8.7
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -3949,16 +4009,16 @@
    "halte": {
     "naam": "Borgerhout Sint-Erasmusziekenhuis",
     "m": 100,
-    "per_richting": 10.7,
-    "per_uur": 11.0,
+    "per_richting": 6.7,
+    "per_uur": 7.1,
     "tram": false
    },
    "haltes_binnen": 16,
    "bus": {
     "naam": "Borgerhout Sint-Erasmusziekenhuis",
     "m": 100,
-    "per_richting": 10.7,
-    "per_uur": 11.0
+    "per_richting": 6.7,
+    "per_uur": 7.1
    },
    "tram": {
     "naam": "Borgerhout Morckhoven",
@@ -3973,8 +4033,8 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 1480,
-    "per_uur": 45.1,
-    "per_richting": 22.5
+    "per_uur": 45.7,
+    "per_richting": 22.8
    }
   },
   "st-fmumjdsuxkgd": {
@@ -3982,16 +4042,16 @@
    "halte": {
     "naam": "Gent Vlaamsekaai",
     "m": 260,
-    "per_richting": 2.4,
-    "per_uur": 7.1,
+    "per_richting": 2.6,
+    "per_uur": 7.2,
     "tram": false
    },
    "haltes_binnen": 15,
    "bus": {
     "naam": "Gent Vlaamsekaai",
     "m": 260,
-    "per_richting": 2.4,
-    "per_uur": 7.1
+    "per_richting": 2.6,
+    "per_uur": 7.2
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -4039,8 +4099,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 3950,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-frjxmhpfoibi": {
@@ -4072,25 +4132,25 @@
      "nl": "Wetteren"
     },
     "m": 230,
-    "per_uur": 8.6,
-    "per_richting": 4.3
+    "per_uur": 8.5,
+    "per_richting": 4.2
    }
   },
   "st-fsvlkubcxlrd": {
    "mobiscore": 8.8,
    "halte": {
     "naam": "Gentbrugge Schooldreef",
-    "m": 310,
+    "m": 230,
     "per_richting": 8.2,
-    "per_uur": 39.0,
+    "per_uur": 39.4,
     "tram": true
    },
-   "haltes_binnen": 6,
+   "haltes_binnen": 8,
    "bus": {
     "naam": "Gentbrugge Schooldreef",
-    "m": 310,
+    "m": 230,
     "per_richting": 8.2,
-    "per_uur": 23.2
+    "per_uur": 23.7
    },
    "tram": {
     "naam": "Gentbrugge Schooldreef",
@@ -4181,15 +4241,15 @@
     "naam": "Gentbrugge Stelplaats",
     "m": 370,
     "per_richting": 14.8,
-    "per_uur": 45.7,
+    "per_uur": 46.1,
     "tram": true
    },
    "haltes_binnen": 9,
    "bus": {
     "naam": "Gentbrugge Stelplaats",
     "m": 370,
-    "per_richting": 11.8,
-    "per_uur": 23.3
+    "per_richting": 11.9,
+    "per_uur": 23.8
    },
    "tram": {
     "naam": "Gentbrugge Stelplaats",
@@ -4297,8 +4357,8 @@
      "nl": "Brussel-Zuid"
     },
     "m": 1110,
-    "per_uur": 58.1,
-    "per_richting": 29.0
+    "per_uur": 57.5,
+    "per_richting": 28.8
    }
   },
   "st-fynepizktsdy": {
@@ -4306,7 +4366,7 @@
    "halte": {
     "naam": "Lokeren Gentsestraat",
     "m": 120,
-    "per_richting": 1.5,
+    "per_richting": 1.6,
     "per_uur": 2.8,
     "tram": false
    },
@@ -4314,7 +4374,7 @@
    "bus": {
     "naam": "Lokeren Gentsestraat",
     "m": 120,
-    "per_richting": 1.5,
+    "per_richting": 1.6,
     "per_uur": 2.8
    },
    "trein": {
@@ -4333,16 +4393,16 @@
    "halte": {
     "naam": "Merelbeke Ginstdreef",
     "m": 360,
-    "per_richting": 0.3,
-    "per_uur": 0.6,
+    "per_richting": 0.5,
+    "per_uur": 0.8,
     "tram": false
    },
    "haltes_binnen": 6,
    "bus": {
     "naam": "Merelbeke Ginstdreef",
     "m": 360,
-    "per_richting": 0.3,
-    "per_uur": 0.6
+    "per_richting": 0.5,
+    "per_uur": 0.8
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -4399,16 +4459,16 @@
    "halte": {
     "naam": "Oostkamp Kapellestraat",
     "m": 50,
-    "per_richting": 0.3,
-    "per_uur": 0.5,
+    "per_richting": 0.5,
+    "per_uur": 0.7,
     "tram": false
    },
    "haltes_binnen": 4,
    "bus": {
     "naam": "Oostkamp Kapellestraat",
     "m": 50,
-    "per_richting": 0.3,
-    "per_uur": 0.5
+    "per_richting": 0.5,
+    "per_uur": 0.7
    },
    "trein": {
     "naam": {
@@ -4417,7 +4477,7 @@
      "nl": "Oostkamp"
     },
     "m": 1180,
-    "per_uur": 2.5,
+    "per_uur": 2.3,
     "per_richting": 1.2
    }
   },
@@ -4426,16 +4486,16 @@
    "halte": {
     "naam": "Olsene Kerk",
     "m": 110,
-    "per_richting": 2.3,
-    "per_uur": 4.6,
+    "per_richting": 2.2,
+    "per_uur": 4.4,
     "tram": false
    },
    "haltes_binnen": 2,
    "bus": {
     "naam": "Olsene Kerk",
     "m": 110,
-    "per_richting": 2.3,
-    "per_uur": 4.6
+    "per_richting": 2.2,
+    "per_uur": 4.4
    },
    "trein": {
     "naam": {
@@ -4510,8 +4570,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2600,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-gcmpbsgilxzd": {
@@ -4520,7 +4580,7 @@
     "naam": "Merelbeke Hebbelynckstraat",
     "m": 250,
     "per_richting": 4.8,
-    "per_uur": 9.3,
+    "per_uur": 9.5,
     "tram": false
    },
    "haltes_binnen": 5,
@@ -4528,7 +4588,7 @@
     "naam": "Merelbeke Hebbelynckstraat",
     "m": 250,
     "per_richting": 4.8,
-    "per_uur": 9.3
+    "per_uur": 9.5
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -4603,8 +4663,8 @@
      "nl": "Drongen"
     },
     "m": 3000,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-gglidrsrkwnd": {
@@ -4613,7 +4673,7 @@
     "naam": "Mariakerke Damstraat",
     "m": 450,
     "per_richting": 3.8,
-    "per_uur": 7.4,
+    "per_uur": 7.5,
     "tram": false
    },
    "haltes_binnen": 8,
@@ -4621,7 +4681,7 @@
     "naam": "Mariakerke Damstraat",
     "m": 450,
     "per_richting": 3.8,
-    "per_uur": 7.4
+    "per_uur": 7.5
    },
    "tram": {
     "naam": "Gent Van Beverenplein (F. Ferrerlaan)",
@@ -4669,8 +4729,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2130,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-gijpflkfcwpu": {
@@ -4678,7 +4738,7 @@
    "halte": {
     "naam": "Gentbrugge Tennisstraat",
     "m": 510,
-    "per_richting": 15.8,
+    "per_richting": 15.9,
     "per_uur": 31.8,
     "tram": true
    },
@@ -4686,7 +4746,7 @@
    "bus": {
     "naam": "Gentbrugge Tennisstraat",
     "m": 510,
-    "per_richting": 8.2,
+    "per_richting": 8.1,
     "per_uur": 16.2
    },
    "tram": {
@@ -4744,16 +4804,16 @@
    "halte": {
     "naam": "Gent Tuinwijklaan",
     "m": 160,
-    "per_richting": 24.0,
-    "per_uur": 47.0,
+    "per_richting": 24.1,
+    "per_uur": 47.3,
     "tram": true
    },
    "haltes_binnen": 21,
    "bus": {
     "naam": "Gent Tuinwijklaan",
     "m": 160,
-    "per_richting": 11.9,
-    "per_uur": 22.9
+    "per_richting": 12.0,
+    "per_uur": 23.2
    },
    "tram": {
     "naam": "Gent Tuinwijklaan",
@@ -4768,8 +4828,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 510,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-glnptihuxphu": {
@@ -4777,16 +4837,16 @@
    "halte": {
     "naam": "Ledeberg Eindeke",
     "m": 400,
-    "per_richting": 5.2,
-    "per_uur": 10.3,
+    "per_richting": 5.4,
+    "per_uur": 10.8,
     "tram": false
    },
-   "haltes_binnen": 7,
+   "haltes_binnen": 8,
    "bus": {
     "naam": "Ledeberg Eindeke",
     "m": 400,
-    "per_richting": 5.2,
-    "per_uur": 10.3
+    "per_richting": 5.4,
+    "per_uur": 10.8
    },
    "tram": {
     "naam": "Gentbrugge Schooldreef",
@@ -4834,8 +4894,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1480,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-gneblfoyhmjk": {
@@ -4942,16 +5002,16 @@
    "halte": {
     "naam": "Sint-Amandsberg Grondwetlaan",
     "m": 200,
-    "per_richting": 13.2,
-    "per_uur": 25.9,
+    "per_richting": 13.4,
+    "per_uur": 26.2,
     "tram": false
    },
    "haltes_binnen": 10,
    "bus": {
     "naam": "Sint-Amandsberg Grondwetlaan",
     "m": 200,
-    "per_richting": 13.2,
-    "per_uur": 25.9
+    "per_richting": 13.4,
+    "per_uur": 26.2
    },
    "tram": {
     "naam": "Gent Heilig-Kerst",
@@ -4975,16 +5035,16 @@
    "halte": {
     "naam": "Ledeberg Ledebergplein",
     "m": 170,
-    "per_richting": 11.5,
-    "per_uur": 23.0,
+    "per_richting": 11.8,
+    "per_uur": 23.3,
     "tram": false
    },
    "haltes_binnen": 12,
    "bus": {
     "naam": "Ledeberg Ledebergplein",
     "m": 170,
-    "per_richting": 11.5,
-    "per_uur": 23.0
+    "per_richting": 11.8,
+    "per_uur": 23.3
    },
    "tram": {
     "naam": "Gentbrugge Stelplaats",
@@ -5032,8 +5092,8 @@
      "nl": "Antwerpen-Centraal"
     },
     "m": 1300,
-    "per_uur": 28.8,
-    "per_richting": 14.4
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-gqtwknxhdtvq": {
@@ -5041,16 +5101,16 @@
    "halte": {
     "naam": "Melle Vogelhoekplein",
     "m": 110,
-    "per_richting": 4.2,
-    "per_uur": 8.3,
+    "per_richting": 4.3,
+    "per_uur": 8.7,
     "tram": false
    },
-   "haltes_binnen": 11,
+   "haltes_binnen": 13,
    "bus": {
     "naam": "Melle Vogelhoekplein",
     "m": 110,
-    "per_richting": 4.2,
-    "per_uur": 8.3
+    "per_richting": 4.3,
+    "per_uur": 8.7
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -5098,8 +5158,8 @@
      "nl": "Antwerpen-Centraal"
     },
     "m": 560,
-    "per_uur": 28.8,
-    "per_richting": 14.4
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-grvtixncnetg": {
@@ -5224,8 +5284,8 @@
      "nl": "Drongen"
     },
     "m": 930,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-gupiqtmhpiei": {
@@ -5266,16 +5326,16 @@
    "halte": {
     "naam": "Melle Vijverveldlaan",
     "m": 130,
-    "per_richting": 0.2,
-    "per_uur": 0.3,
+    "per_richting": 0.3,
+    "per_uur": 0.4,
     "tram": false
    },
    "haltes_binnen": 9,
    "bus": {
     "naam": "Melle Vijverveldlaan",
     "m": 130,
-    "per_richting": 0.2,
-    "per_uur": 0.3
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -5353,16 +5413,16 @@
    "halte": {
     "naam": "Petegem-aan-de-Leie Molenstraat",
     "m": 50,
-    "per_richting": 2.3,
-    "per_uur": 4.5,
+    "per_richting": 2.2,
+    "per_uur": 4.3,
     "tram": false
    },
    "haltes_binnen": 2,
    "bus": {
     "naam": "Petegem-aan-de-Leie Molenstraat",
     "m": 50,
-    "per_richting": 2.3,
-    "per_uur": 4.5
+    "per_richting": 2.2,
+    "per_uur": 4.3
    },
    "trein": {
     "naam": {
@@ -5404,8 +5464,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1800,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-hcyigrihuapq": {
@@ -5414,15 +5474,15 @@
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 290,
     "per_richting": 14.2,
-    "per_uur": 28.4,
+    "per_uur": 28.5,
     "tram": true
    },
    "haltes_binnen": 10,
    "bus": {
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 290,
-    "per_richting": 0.2,
-    "per_uur": 0.3
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -5447,15 +5507,15 @@
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 80,
     "per_richting": 14.2,
-    "per_uur": 28.4,
+    "per_uur": 28.5,
     "tram": true
    },
    "haltes_binnen": 13,
    "bus": {
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 80,
-    "per_richting": 0.2,
-    "per_uur": 0.3
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -5479,16 +5539,16 @@
    "halte": {
     "naam": "Melle Station",
     "m": 540,
-    "per_richting": 1.5,
-    "per_uur": 2.8,
+    "per_richting": 1.6,
+    "per_uur": 2.9,
     "tram": false
    },
    "haltes_binnen": 7,
    "bus": {
     "naam": "Melle Station",
     "m": 540,
-    "per_richting": 1.5,
-    "per_uur": 2.8
+    "per_richting": 1.6,
+    "per_uur": 2.9
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -5536,8 +5596,8 @@
      "nl": "Antwerpen-Centraal"
     },
     "m": 1300,
-    "per_uur": 28.8,
-    "per_richting": 14.4
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-hiwrjxlrdfjk": {
@@ -5563,7 +5623,7 @@
      "nl": "Brugge-Sint-Pieters"
     },
     "m": 1140,
-    "per_uur": 2.3,
+    "per_uur": 2.4,
     "per_richting": 1.2
    }
   },
@@ -5629,8 +5689,8 @@
      "nl": "Antwerpen-Centraal"
     },
     "m": 1340,
-    "per_uur": 28.8,
-    "per_richting": 14.4
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-hkqdotryaiyk": {
@@ -5638,16 +5698,16 @@
    "halte": {
     "naam": "Ledeberg Ledebergplein",
     "m": 120,
-    "per_richting": 11.5,
-    "per_uur": 23.0,
+    "per_richting": 11.8,
+    "per_uur": 23.3,
     "tram": false
    },
    "haltes_binnen": 13,
    "bus": {
     "naam": "Ledeberg Ledebergplein",
     "m": 120,
-    "per_richting": 11.5,
-    "per_uur": 23.0
+    "per_richting": 11.8,
+    "per_uur": 23.3
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -5722,8 +5782,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1740,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-hoyiahatajlu": {
@@ -5731,16 +5791,16 @@
    "halte": {
     "naam": "Deinze Station perron 1",
     "m": 90,
-    "per_richting": 2.8,
-    "per_uur": 2.8,
+    "per_richting": 3.0,
+    "per_uur": 3.0,
     "tram": false
    },
    "haltes_binnen": 12,
    "bus": {
     "naam": "Deinze Station perron 1",
     "m": 90,
-    "per_richting": 2.8,
-    "per_uur": 2.8
+    "per_richting": 3.0,
+    "per_uur": 3.0
    },
    "trein": {
     "naam": {
@@ -5782,8 +5842,8 @@
      "nl": "Antwerpen-Centraal"
     },
     "m": 980,
-    "per_uur": 28.8,
-    "per_richting": 14.4
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-hscccoqdxdjw": {
@@ -5824,16 +5884,16 @@
    "halte": {
     "naam": "Moerbeke-Waas Oostvaart",
     "m": 30,
-    "per_richting": 2.2,
-    "per_uur": 4.4,
+    "per_richting": 2.3,
+    "per_uur": 4.6,
     "tram": false
    },
    "haltes_binnen": 3,
    "bus": {
     "naam": "Moerbeke-Waas Oostvaart",
     "m": 30,
-    "per_richting": 2.2,
-    "per_uur": 4.4
+    "per_richting": 2.3,
+    "per_uur": 4.6
    },
    "trein": {
     "naam": {
@@ -5851,16 +5911,16 @@
    "halte": {
     "naam": "Gent La Sapinière",
     "m": 40,
-    "per_richting": 4.8,
-    "per_uur": 9.5,
+    "per_richting": 5.1,
+    "per_uur": 9.8,
     "tram": false
    },
    "haltes_binnen": 7,
    "bus": {
     "naam": "Gent La Sapinière",
     "m": 40,
-    "per_richting": 4.8,
-    "per_uur": 9.5
+    "per_richting": 5.1,
+    "per_uur": 9.8
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -5884,7 +5944,7 @@
    "halte": {
     "naam": "Gentbrugge Pecherstraat",
     "m": 640,
-    "per_richting": 15.8,
+    "per_richting": 15.9,
     "per_uur": 31.9,
     "tram": true
    },
@@ -5892,7 +5952,7 @@
    "bus": {
     "naam": "Gentbrugge Pecherstraat",
     "m": 640,
-    "per_richting": 8.2,
+    "per_richting": 8.1,
     "per_uur": 16.2
    },
    "tram": {
@@ -5917,16 +5977,16 @@
    "halte": {
     "naam": "Gent Tweebruggenstraat",
     "m": 240,
-    "per_richting": 14.4,
-    "per_uur": 28.1,
+    "per_richting": 14.5,
+    "per_uur": 28.2,
     "tram": false
    },
    "haltes_binnen": 32,
    "bus": {
     "naam": "Gent Tweebruggenstraat",
     "m": 240,
-    "per_richting": 14.4,
-    "per_uur": 28.1
+    "per_richting": 14.5,
+    "per_uur": 28.2
    },
    "tram": {
     "naam": "Gent Vijfwindgatenstraat",
@@ -5950,16 +6010,16 @@
    "halte": {
     "naam": "Gent Flamingostraat",
     "m": 400,
-    "per_richting": 23.9,
-    "per_uur": 46.9,
+    "per_richting": 24.0,
+    "per_uur": 47.2,
     "tram": true
    },
    "haltes_binnen": 25,
    "bus": {
     "naam": "Gent Flamingostraat",
     "m": 400,
-    "per_richting": 11.9,
-    "per_uur": 22.9
+    "per_richting": 12.0,
+    "per_uur": 23.2
    },
    "tram": {
     "naam": "Gent Flamingostraat",
@@ -5974,8 +6034,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 620,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-iaaepwygobrx": {
@@ -5983,16 +6043,16 @@
    "halte": {
     "naam": "Sint-Niklaas Waasland Shopping perron 1",
     "m": 630,
-    "per_richting": 10.0,
-    "per_uur": 10.0,
+    "per_richting": 10.5,
+    "per_uur": 10.5,
     "tram": false
    },
    "haltes_binnen": 3,
    "bus": {
     "naam": "Sint-Niklaas Waasland Shopping perron 1",
     "m": 630,
-    "per_richting": 10.0,
-    "per_uur": 10.0
+    "per_richting": 10.5,
+    "per_uur": 10.5
    },
    "trein": {
     "naam": {
@@ -6034,8 +6094,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 3000,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-icuhwkbrekks": {
@@ -6061,7 +6121,7 @@
      "nl": "Mechelen"
     },
     "m": 1470,
-    "per_uur": 26.3,
+    "per_uur": 26.4,
     "per_richting": 13.2
    }
   },
@@ -6127,8 +6187,8 @@
      "nl": "Drongen"
     },
     "m": 3120,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-ihjucjfeummk": {
@@ -6202,16 +6262,16 @@
    "halte": {
     "naam": "Lokeren Papestraat",
     "m": 440,
-    "per_richting": 1.5,
-    "per_uur": 2.9,
+    "per_richting": 1.6,
+    "per_uur": 3.1,
     "tram": false
    },
    "haltes_binnen": 2,
    "bus": {
     "naam": "Lokeren Papestraat",
     "m": 440,
-    "per_richting": 1.5,
-    "per_uur": 2.9
+    "per_richting": 1.6,
+    "per_uur": 3.1
    },
    "trein": {
     "naam": {
@@ -6253,8 +6313,8 @@
      "nl": "Drongen"
     },
     "m": 3130,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-imaogqljbaxu": {
@@ -6286,8 +6346,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1110,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-imishwpofkkv": {
@@ -6319,8 +6379,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2360,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-inycwxktpgdo": {
@@ -6328,16 +6388,16 @@
    "halte": {
     "naam": "Gent Wittekaproenenplein",
     "m": 180,
-    "per_richting": 10.0,
-    "per_uur": 19.8,
+    "per_richting": 10.1,
+    "per_uur": 19.9,
     "tram": true
    },
    "haltes_binnen": 21,
    "bus": {
     "naam": "Gent Wittekaproenenplein",
     "m": 180,
-    "per_richting": 2.4,
-    "per_uur": 4.6
+    "per_richting": 2.5,
+    "per_uur": 4.7
    },
    "tram": {
     "naam": "Gent Wittekaproenenplein",
@@ -6361,16 +6421,16 @@
    "halte": {
     "naam": "Merelbeke Benoitlaan",
     "m": 190,
-    "per_richting": 5.2,
-    "per_uur": 10.2,
+    "per_richting": 5.4,
+    "per_uur": 10.7,
     "tram": false
    },
    "haltes_binnen": 5,
    "bus": {
     "naam": "Merelbeke Benoitlaan",
     "m": 190,
-    "per_richting": 5.2,
-    "per_uur": 10.2
+    "per_richting": 5.4,
+    "per_uur": 10.7
    },
    "tram": {
     "naam": "Gentbrugge Schooldreef",
@@ -6418,8 +6478,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1440,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-isyfnpadjmso": {
@@ -6427,16 +6487,16 @@
    "halte": {
     "naam": "Gent UZ Zwijnaardsesteenweg",
     "m": 140,
-    "per_richting": 15.6,
-    "per_uur": 31.2,
+    "per_richting": 15.8,
+    "per_uur": 31.3,
     "tram": false
    },
    "haltes_binnen": 14,
    "bus": {
     "naam": "Gent UZ Zwijnaardsesteenweg",
     "m": 140,
-    "per_richting": 15.6,
-    "per_uur": 31.2
+    "per_richting": 15.8,
+    "per_uur": 31.3
    },
    "tram": {
     "naam": "Gent Flamingostraat",
@@ -6451,8 +6511,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1400,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-ixfgcasnvvak": {
@@ -6464,7 +6524,7 @@
     "per_uur": 4.2,
     "tram": false
    },
-   "haltes_binnen": 12,
+   "haltes_binnen": 13,
    "bus": {
     "naam": "Sint-Rochus Kerk",
     "m": 40,
@@ -6571,8 +6631,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2380,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-jckqjtxrwret": {
@@ -6621,8 +6681,8 @@
    "bus": {
     "naam": "Gent AZ Sint-Lucas (Fratersplein)",
     "m": 450,
-    "per_richting": 19.2,
-    "per_uur": 38.3
+    "per_richting": 19.5,
+    "per_uur": 38.7
    },
    "tram": {
     "naam": "Gent Opgeëistenlaan",
@@ -6637,6 +6697,39 @@
      "nl": "Gent-Dampoort"
     },
     "m": 1710,
+    "per_uur": 12.2,
+    "per_richting": 6.1
+   }
+  },
+  "st-jdvgwvsylnys": {
+   "mobiscore": 9.1,
+   "halte": {
+    "naam": "Sint-Amandsberg Visitatiestraat",
+    "m": 90,
+    "per_richting": 5.0,
+    "per_uur": 9.8,
+    "tram": false
+   },
+   "haltes_binnen": 7,
+   "bus": {
+    "naam": "Sint-Amandsberg Visitatiestraat",
+    "m": 90,
+    "per_richting": 5.0,
+    "per_uur": 9.8
+   },
+   "tram": {
+    "naam": "Gent Muidebrug",
+    "m": 1520,
+    "per_richting": 13.6,
+    "per_uur": 13.6
+   },
+   "trein": {
+    "naam": {
+     "fr": "Gand-Dampoort",
+     "en": "Gand-Dampoort",
+     "nl": "Gent-Dampoort"
+    },
+    "m": 1570,
     "per_uur": 12.2,
     "per_richting": 6.1
    }
@@ -6664,8 +6757,8 @@
      "nl": "Brugge"
     },
     "m": 3830,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-jgpujnnadybp": {
@@ -6673,16 +6766,16 @@
    "halte": {
     "naam": "Gent Vlaamsekaai",
     "m": 290,
-    "per_richting": 2.4,
-    "per_uur": 7.1,
+    "per_richting": 2.6,
+    "per_uur": 7.2,
     "tram": false
    },
    "haltes_binnen": 16,
    "bus": {
     "naam": "Gent Vlaamsekaai",
     "m": 290,
-    "per_richting": 2.4,
-    "per_uur": 7.1
+    "per_richting": 2.6,
+    "per_uur": 7.2
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -6757,8 +6850,8 @@
      "nl": "Brugge"
     },
     "m": 2790,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-jiwpjacwoern": {
@@ -6766,16 +6859,16 @@
    "halte": {
     "naam": "Gent Zwijnaardsesteenweg",
     "m": 50,
-    "per_richting": 22.8,
-    "per_uur": 34.8,
+    "per_richting": 12.4,
+    "per_uur": 24.8,
     "tram": false
    },
    "haltes_binnen": 16,
    "bus": {
     "naam": "Gent Zwijnaardsesteenweg",
     "m": 50,
-    "per_richting": 22.8,
-    "per_uur": 34.8
+    "per_richting": 12.4,
+    "per_uur": 24.8
    },
    "tram": {
     "naam": "Gent Sint-Pietersstation perron 18",
@@ -6790,8 +6883,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 940,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-jjeamwilhtxe": {
@@ -6898,16 +6991,16 @@
    "halte": {
     "naam": "Sint-Amandsberg Visitatiestraat",
     "m": 130,
-    "per_richting": 4.8,
-    "per_uur": 9.5,
+    "per_richting": 5.0,
+    "per_uur": 9.8,
     "tram": false
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Sint-Amandsberg Visitatiestraat",
     "m": 130,
-    "per_richting": 4.8,
-    "per_uur": 9.5
+    "per_richting": 5.0,
+    "per_uur": 9.8
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -6932,7 +7025,7 @@
     "naam": "Sint-Andries Lange Munt",
     "m": 180,
     "per_richting": 6.2,
-    "per_uur": 12.2,
+    "per_uur": 12.3,
     "tram": false
    },
    "haltes_binnen": 10,
@@ -6940,7 +7033,7 @@
     "naam": "Sint-Andries Lange Munt",
     "m": 180,
     "per_richting": 6.2,
-    "per_uur": 12.2
+    "per_uur": 12.3
    },
    "trein": {
     "naam": {
@@ -6949,8 +7042,8 @@
      "nl": "Brugge"
     },
     "m": 1150,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-jrgrzbonwjxm": {
@@ -6959,7 +7052,7 @@
     "naam": "Roeselare Onze Jeugd",
     "m": 70,
     "per_richting": 2.5,
-    "per_uur": 4.8,
+    "per_uur": 4.9,
     "tram": false
    },
    "haltes_binnen": 5,
@@ -6967,7 +7060,7 @@
     "naam": "Roeselare Onze Jeugd",
     "m": 70,
     "per_richting": 2.5,
-    "per_uur": 4.8
+    "per_uur": 4.9
    },
    "trein": {
     "naam": {
@@ -7009,8 +7102,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2600,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-jybpfulggucv": {
@@ -7019,7 +7112,7 @@
     "naam": "Brugge Ezelpoort",
     "m": 230,
     "per_richting": 7.8,
-    "per_uur": 15.4,
+    "per_uur": 15.5,
     "tram": false
    },
    "haltes_binnen": 14,
@@ -7027,7 +7120,7 @@
     "naam": "Brugge Ezelpoort",
     "m": 230,
     "per_richting": 7.8,
-    "per_uur": 15.4
+    "per_uur": 15.5
    },
    "trein": {
     "naam": {
@@ -7036,7 +7129,7 @@
      "nl": "Brugge-Sint-Pieters"
     },
     "m": 1500,
-    "per_uur": 2.3,
+    "per_uur": 2.4,
     "per_richting": 1.2
    }
   },
@@ -7044,17 +7137,17 @@
    "mobiscore": 9.4,
    "halte": {
     "naam": "Gent Koekoeklaan",
-    "m": 190,
+    "m": 180,
     "per_richting": 3.2,
-    "per_uur": 3.2,
+    "per_uur": 6.3,
     "tram": false
    },
    "haltes_binnen": 10,
    "bus": {
     "naam": "Gent Koekoeklaan",
-    "m": 190,
+    "m": 180,
     "per_richting": 3.2,
-    "per_uur": 3.2
+    "per_uur": 6.3
    },
    "tram": {
     "naam": "Gent Flamingostraat",
@@ -7069,8 +7162,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1400,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-jzagxsrftlar": {
@@ -7078,16 +7171,16 @@
    "halte": {
     "naam": "Melle Vogelhoekplein",
     "m": 330,
-    "per_richting": 4.2,
-    "per_uur": 8.3,
+    "per_richting": 4.3,
+    "per_uur": 8.7,
     "tram": false
    },
    "haltes_binnen": 10,
    "bus": {
     "naam": "Melle Vogelhoekplein",
     "m": 330,
-    "per_richting": 4.2,
-    "per_uur": 8.3
+    "per_richting": 4.3,
+    "per_uur": 8.7
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -7135,8 +7228,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 360,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-jzixakunsgji": {
@@ -7144,16 +7237,16 @@
    "halte": {
     "naam": "Gent Parkplein (Burggravenlaan)",
     "m": 320,
-    "per_richting": 22.8,
-    "per_uur": 45.7,
+    "per_richting": 23.2,
+    "per_uur": 46.3,
     "tram": false
    },
    "haltes_binnen": 23,
    "bus": {
     "naam": "Gent Parkplein (Burggravenlaan)",
     "m": 320,
-    "per_richting": 22.8,
-    "per_uur": 45.7
+    "per_richting": 23.2,
+    "per_uur": 46.3
    },
    "tram": {
     "naam": "Gent Sint-Pietersstation perron 18",
@@ -7168,8 +7261,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 390,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-jztjngjftuye": {
@@ -7195,8 +7288,8 @@
      "nl": "Brugge"
     },
     "m": 2130,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-kbcjkjdtchoj": {
@@ -7205,7 +7298,7 @@
     "naam": "Sint-Denijs-Westrem Kromme Leie",
     "m": 10,
     "per_richting": 0.8,
-    "per_uur": 1.2,
+    "per_uur": 1.3,
     "tram": false
    },
    "haltes_binnen": 4,
@@ -7213,7 +7306,7 @@
     "naam": "Sint-Denijs-Westrem Kromme Leie",
     "m": 10,
     "per_richting": 0.8,
-    "per_uur": 1.2
+    "per_uur": 1.3
    },
    "tram": {
     "naam": "Sint-Denijs-Westrem P+R Flanders Expo",
@@ -7228,8 +7321,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1870,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-kboklqazcjnq": {
@@ -7237,16 +7330,16 @@
    "halte": {
     "naam": "Gent Limbastraat",
     "m": 190,
-    "per_richting": 7.3,
-    "per_uur": 14.3,
+    "per_richting": 7.6,
+    "per_uur": 14.7,
     "tram": false
    },
    "haltes_binnen": 6,
    "bus": {
     "naam": "Gent Limbastraat",
     "m": 190,
-    "per_richting": 7.3,
-    "per_uur": 14.3
+    "per_richting": 7.6,
+    "per_uur": 14.7
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -7270,16 +7363,16 @@
    "halte": {
     "naam": "Destelbergen Stelplaats",
     "m": 330,
-    "per_richting": 4.3,
-    "per_uur": 8.5,
+    "per_richting": 4.5,
+    "per_uur": 8.7,
     "tram": false
    },
    "haltes_binnen": 7,
    "bus": {
     "naam": "Destelbergen Stelplaats",
     "m": 330,
-    "per_richting": 4.3,
-    "per_uur": 8.5
+    "per_richting": 4.5,
+    "per_uur": 8.7
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -7360,8 +7453,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1340,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-khtpeghcxzxh": {
@@ -7370,15 +7463,15 @@
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 180,
     "per_richting": 14.2,
-    "per_uur": 28.4,
+    "per_uur": 28.5,
     "tram": true
    },
    "haltes_binnen": 14,
    "bus": {
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 180,
-    "per_richting": 0.2,
-    "per_uur": 0.3
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -7420,8 +7513,8 @@
      "nl": "Brugge"
     },
     "m": 3430,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-kkjzaomzxoer": {
@@ -7430,7 +7523,7 @@
     "naam": "Nederename De Preesterstraat",
     "m": 340,
     "per_richting": 0.2,
-    "per_uur": 0.3,
+    "per_uur": 0.5,
     "tram": false
    },
    "haltes_binnen": 5,
@@ -7438,7 +7531,7 @@
     "naam": "Nederename De Preesterstraat",
     "m": 340,
     "per_richting": 0.2,
-    "per_uur": 0.3
+    "per_uur": 0.5
    },
    "trein": {
     "naam": {
@@ -7490,15 +7583,15 @@
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 400,
     "per_richting": 14.2,
-    "per_uur": 28.4,
+    "per_uur": 28.5,
     "tram": true
    },
    "haltes_binnen": 14,
    "bus": {
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 400,
-    "per_richting": 0.2,
-    "per_uur": 0.3
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -7522,16 +7615,16 @@
    "halte": {
     "naam": "Ledeberg Botermarkt",
     "m": 280,
-    "per_richting": 5.2,
-    "per_uur": 10.2,
+    "per_richting": 5.3,
+    "per_uur": 10.7,
     "tram": false
    },
    "haltes_binnen": 10,
    "bus": {
     "naam": "Ledeberg Botermarkt",
     "m": 280,
-    "per_richting": 5.2,
-    "per_uur": 10.2
+    "per_richting": 5.3,
+    "per_uur": 10.7
    },
    "tram": {
     "naam": "Gentbrugge Stelplaats",
@@ -7555,16 +7648,16 @@
    "halte": {
     "naam": "Leuven Goudsbloemstraat",
     "m": 130,
-    "per_richting": 4.5,
-    "per_uur": 9.0,
+    "per_richting": 4.6,
+    "per_uur": 9.1,
     "tram": false
    },
-   "haltes_binnen": 15,
+   "haltes_binnen": 17,
    "bus": {
     "naam": "Leuven Goudsbloemstraat",
     "m": 130,
-    "per_richting": 4.5,
-    "per_uur": 9.0
+    "per_richting": 4.6,
+    "per_uur": 9.1
    },
    "trein": {
     "naam": {
@@ -7573,8 +7666,8 @@
      "nl": "Leuven"
     },
     "m": 1750,
-    "per_uur": 26.2,
-    "per_richting": 13.1
+    "per_uur": 26.1,
+    "per_richting": 13.0
    }
   },
   "st-koptdonabmtf": {
@@ -7582,16 +7675,16 @@
    "halte": {
     "naam": "Bottelare Dorp",
     "m": 230,
-    "per_richting": 1.6,
-    "per_uur": 3.0,
+    "per_richting": 1.8,
+    "per_uur": 3.2,
     "tram": false
    },
    "haltes_binnen": 5,
    "bus": {
     "naam": "Bottelare Dorp",
     "m": 230,
-    "per_richting": 1.6,
-    "per_uur": 3.0
+    "per_richting": 1.8,
+    "per_uur": 3.2
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -7615,16 +7708,16 @@
    "halte": {
     "naam": "Gontrode Station",
     "m": 200,
-    "per_richting": 0.2,
-    "per_uur": 0.3,
+    "per_richting": 0.3,
+    "per_uur": 0.4,
     "tram": false
    },
    "haltes_binnen": 3,
    "bus": {
     "naam": "Gontrode Station",
     "m": 200,
-    "per_richting": 0.2,
-    "per_uur": 0.3
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -7648,16 +7741,16 @@
    "halte": {
     "naam": "Gent Vlaamsekaai",
     "m": 120,
-    "per_richting": 2.4,
-    "per_uur": 7.1,
+    "per_richting": 2.6,
+    "per_uur": 7.2,
     "tram": false
    },
    "haltes_binnen": 15,
    "bus": {
     "naam": "Gent Vlaamsekaai",
     "m": 120,
-    "per_richting": 2.4,
-    "per_uur": 7.1
+    "per_richting": 2.6,
+    "per_uur": 7.2
    },
    "tram": {
     "naam": "Gent Keizerpoort (Brusselsepoortstraat)",
@@ -7682,7 +7775,7 @@
     "naam": "Mariakerke Molenwalstraat",
     "m": 460,
     "per_richting": 3.8,
-    "per_uur": 7.4,
+    "per_uur": 7.5,
     "tram": false
    },
    "haltes_binnen": 10,
@@ -7690,7 +7783,7 @@
     "naam": "Mariakerke Molenwalstraat",
     "m": 460,
     "per_richting": 3.8,
-    "per_uur": 7.4
+    "per_uur": 7.5
    },
    "tram": {
     "naam": "Gent Hortensiastraat",
@@ -7714,16 +7807,16 @@
    "halte": {
     "naam": "Ledeberg Botermarkt",
     "m": 230,
-    "per_richting": 5.2,
-    "per_uur": 10.2,
+    "per_richting": 5.3,
+    "per_uur": 10.7,
     "tram": false
    },
    "haltes_binnen": 10,
    "bus": {
     "naam": "Ledeberg Botermarkt",
     "m": 230,
-    "per_richting": 5.2,
-    "per_uur": 10.2
+    "per_richting": 5.3,
+    "per_uur": 10.7
    },
    "tram": {
     "naam": "Gentbrugge Stelplaats",
@@ -7747,16 +7840,16 @@
    "halte": {
     "naam": "Petegem-aan-de-Leie Molenstraat",
     "m": 150,
-    "per_richting": 2.3,
-    "per_uur": 4.5,
+    "per_richting": 2.2,
+    "per_uur": 4.3,
     "tram": false
    },
    "haltes_binnen": 2,
    "bus": {
     "naam": "Petegem-aan-de-Leie Molenstraat",
     "m": 150,
-    "per_richting": 2.3,
-    "per_uur": 4.5
+    "per_richting": 2.2,
+    "per_uur": 4.3
    },
    "trein": {
     "naam": {
@@ -7774,16 +7867,16 @@
    "halte": {
     "naam": "Gent Tolpoort (Tolhuislaan)",
     "m": 100,
-    "per_richting": 22.1,
-    "per_uur": 44.2,
+    "per_richting": 22.3,
+    "per_uur": 44.5,
     "tram": false
    },
    "haltes_binnen": 21,
    "bus": {
     "naam": "Gent Tolpoort (Tolhuislaan)",
     "m": 100,
-    "per_richting": 22.1,
-    "per_uur": 44.2
+    "per_richting": 22.3,
+    "per_uur": 44.5
    },
    "tram": {
     "naam": "Gent Tolpoort (Neuseplein)",
@@ -7867,16 +7960,16 @@
    "halte": {
     "naam": "Gent Wittekaproenenplein",
     "m": 190,
-    "per_richting": 10.0,
-    "per_uur": 19.8,
+    "per_richting": 10.1,
+    "per_uur": 19.9,
     "tram": true
    },
    "haltes_binnen": 19,
    "bus": {
     "naam": "Gent Wittekaproenenplein",
     "m": 190,
-    "per_richting": 2.4,
-    "per_uur": 4.6
+    "per_richting": 2.5,
+    "per_uur": 4.7
    },
    "tram": {
     "naam": "Gent Wittekaproenenplein",
@@ -7900,15 +7993,15 @@
    "halte": {
     "naam": "Gentbrugge Pecherstraat",
     "m": 210,
-    "per_richting": 15.8,
+    "per_richting": 15.9,
     "per_uur": 31.9,
     "tram": true
    },
-   "haltes_binnen": 6,
+   "haltes_binnen": 9,
    "bus": {
     "naam": "Gentbrugge Pecherstraat",
     "m": 210,
-    "per_richting": 8.2,
+    "per_richting": 8.1,
     "per_uur": 16.2
    },
    "tram": {
@@ -7933,16 +8026,16 @@
    "halte": {
     "naam": "Gent Sint-Lievenspoort (Keizervest)",
     "m": 90,
-    "per_richting": 2.4,
-    "per_uur": 2.4,
+    "per_richting": 2.6,
+    "per_uur": 2.6,
     "tram": false
    },
    "haltes_binnen": 16,
    "bus": {
     "naam": "Gent Sint-Lievenspoort (Keizervest)",
     "m": 90,
-    "per_richting": 2.4,
-    "per_uur": 2.4
+    "per_richting": 2.6,
+    "per_uur": 2.6
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -7967,15 +8060,15 @@
     "naam": "Gentbrugge Stelplaats",
     "m": 110,
     "per_richting": 14.8,
-    "per_uur": 45.7,
+    "per_uur": 46.1,
     "tram": true
    },
    "haltes_binnen": 7,
    "bus": {
     "naam": "Gentbrugge Stelplaats",
     "m": 190,
-    "per_richting": 11.8,
-    "per_uur": 23.3
+    "per_richting": 11.9,
+    "per_uur": 23.8
    },
    "tram": {
     "naam": "Gentbrugge Stelplaats",
@@ -8000,7 +8093,7 @@
     "naam": "Oostakker Sint-Arnoutstraat",
     "m": 220,
     "per_richting": 1.8,
-    "per_uur": 4.9,
+    "per_uur": 5.2,
     "tram": false
    },
    "haltes_binnen": 8,
@@ -8008,7 +8101,7 @@
     "naam": "Oostakker Sint-Arnoutstraat",
     "m": 220,
     "per_richting": 1.8,
-    "per_uur": 4.9
+    "per_uur": 5.2
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -8056,8 +8149,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1100,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-ldjhtwawmevq": {
@@ -8089,8 +8182,8 @@
      "nl": "Drongen"
     },
     "m": 1170,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-ldsvsthashsy": {
@@ -8098,16 +8191,16 @@
    "halte": {
     "naam": "Gent Forelstraat",
     "m": 180,
-    "per_richting": 2.4,
-    "per_uur": 4.8,
+    "per_richting": 2.6,
+    "per_uur": 4.9,
     "tram": false
    },
    "haltes_binnen": 22,
    "bus": {
     "naam": "Gent Forelstraat",
     "m": 180,
-    "per_richting": 2.4,
-    "per_uur": 4.8
+    "per_richting": 2.6,
+    "per_uur": 4.9
    },
    "tram": {
     "naam": "Gent Zuid perron 1",
@@ -8132,7 +8225,7 @@
     "naam": "Gent Muinklaan",
     "m": 60,
     "per_richting": 12.2,
-    "per_uur": 23.4,
+    "per_uur": 23.6,
     "tram": false
    },
    "haltes_binnen": 29,
@@ -8140,7 +8233,7 @@
     "naam": "Gent Muinklaan",
     "m": 60,
     "per_richting": 12.2,
-    "per_uur": 23.4
+    "per_uur": 23.6
    },
    "tram": {
     "naam": "Gent Vijfwindgatenstraat",
@@ -8197,16 +8290,16 @@
    "halte": {
     "naam": "Heusden Spangerede",
     "m": 170,
-    "per_richting": 0.5,
-    "per_uur": 0.9,
+    "per_richting": 0.7,
+    "per_uur": 1.2,
     "tram": false
    },
    "haltes_binnen": 4,
    "bus": {
     "naam": "Heusden Spangerede",
     "m": 170,
-    "per_richting": 0.5,
-    "per_uur": 0.9
+    "per_richting": 0.7,
+    "per_uur": 1.2
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -8230,16 +8323,16 @@
    "halte": {
     "naam": "Kortrijk Soetens Molen",
     "m": 330,
-    "per_richting": 4.9,
-    "per_uur": 9.8,
+    "per_richting": 5.1,
+    "per_uur": 10.2,
     "tram": false
    },
    "haltes_binnen": 5,
    "bus": {
     "naam": "Kortrijk Soetens Molen",
     "m": 330,
-    "per_richting": 4.9,
-    "per_uur": 9.8
+    "per_richting": 5.1,
+    "per_uur": 10.2
    },
    "trein": {
     "naam": {
@@ -8248,7 +8341,7 @@
      "nl": "Kortrijk"
     },
     "m": 1860,
-    "per_uur": 12.1,
+    "per_uur": 11.9,
     "per_richting": 6.0
    }
   },
@@ -8261,7 +8354,7 @@
     "per_uur": 31.3,
     "tram": true
    },
-   "haltes_binnen": 15,
+   "haltes_binnen": 14,
    "bus": {
     "naam": "Deurne Florent Pauwels",
     "m": 260,
@@ -8290,16 +8383,16 @@
    "halte": {
     "naam": "Oostakker Wittewalle",
     "m": 140,
-    "per_richting": 0.8,
-    "per_uur": 1.2,
+    "per_richting": 1.0,
+    "per_uur": 1.6,
     "tram": false
    },
    "haltes_binnen": 4,
    "bus": {
     "naam": "Oostakker Wittewalle",
     "m": 140,
-    "per_richting": 0.8,
-    "per_uur": 1.2
+    "per_richting": 1.0,
+    "per_uur": 1.6
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -8323,16 +8416,16 @@
    "halte": {
     "naam": "Gent Forelstraat",
     "m": 220,
-    "per_richting": 2.4,
-    "per_uur": 4.8,
+    "per_richting": 2.6,
+    "per_uur": 4.9,
     "tram": false
    },
    "haltes_binnen": 19,
    "bus": {
     "naam": "Gent Forelstraat",
     "m": 220,
-    "per_richting": 2.4,
-    "per_uur": 4.8
+    "per_richting": 2.6,
+    "per_uur": 4.9
    },
    "tram": {
     "naam": "Gent Keizerpoort (Brusselsepoortstraat)",
@@ -8380,8 +8473,8 @@
      "nl": "Drongen"
     },
     "m": 3000,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-lpiizneptjjj": {
@@ -8440,8 +8533,8 @@
      "nl": "Drongen"
     },
     "m": 3200,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-lsvfuwjqcbfk": {
@@ -8449,16 +8542,16 @@
    "halte": {
     "naam": "Vinderhoute Neerstraat",
     "m": 170,
-    "per_richting": 2.2,
-    "per_uur": 4.4,
+    "per_richting": 2.3,
+    "per_uur": 4.5,
     "tram": false
    },
    "haltes_binnen": 1,
    "bus": {
     "naam": "Vinderhoute Neerstraat",
     "m": 170,
-    "per_richting": 2.2,
-    "per_uur": 4.4
+    "per_richting": 2.3,
+    "per_uur": 4.5
    },
    "tram": {
     "naam": "Gent Hortensiastraat",
@@ -8473,8 +8566,8 @@
      "nl": "Drongen"
     },
     "m": 4720,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-ltexqnyrwgqx": {
@@ -8581,16 +8674,16 @@
    "halte": {
     "naam": "Ledeberg Loskaai (Moriaanstraat)",
     "m": 340,
-    "per_richting": 4.7,
-    "per_uur": 9.2,
+    "per_richting": 4.8,
+    "per_uur": 9.4,
     "tram": false
    },
    "haltes_binnen": 9,
    "bus": {
     "naam": "Ledeberg Loskaai (Moriaanstraat)",
     "m": 340,
-    "per_richting": 4.7,
-    "per_uur": 9.2
+    "per_richting": 4.8,
+    "per_uur": 9.4
    },
    "tram": {
     "naam": "Gentbrugge P+R E17",
@@ -8638,8 +8731,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1820,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-mgczshzpkevm": {
@@ -8647,16 +8740,16 @@
    "halte": {
     "naam": "Kortrijk Roggelaan",
     "m": 100,
-    "per_richting": 2.3,
-    "per_uur": 4.6,
+    "per_richting": 2.4,
+    "per_uur": 4.8,
     "tram": false
    },
    "haltes_binnen": 6,
    "bus": {
     "naam": "Kortrijk Roggelaan",
     "m": 100,
-    "per_richting": 2.3,
-    "per_uur": 4.6
+    "per_richting": 2.4,
+    "per_uur": 4.8
    },
    "trein": {
     "naam": {
@@ -8665,7 +8758,7 @@
      "nl": "Kortrijk"
     },
     "m": 2460,
-    "per_uur": 12.1,
+    "per_uur": 11.9,
     "per_richting": 6.0
    }
   },
@@ -8675,7 +8768,7 @@
     "naam": "Drongen Baarleboslaan",
     "m": 530,
     "per_richting": 2.2,
-    "per_uur": 4.3,
+    "per_uur": 4.5,
     "tram": false
    },
    "haltes_binnen": 4,
@@ -8683,7 +8776,7 @@
     "naam": "Drongen Baarleboslaan",
     "m": 530,
     "per_richting": 2.2,
-    "per_uur": 4.3
+    "per_uur": 4.5
    },
    "tram": {
     "naam": "Sint-Denijs-Westrem P+R Flanders Expo",
@@ -8698,8 +8791,8 @@
      "nl": "Landegem"
     },
     "m": 3500,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-mhdlqhzegzqy": {
@@ -8707,16 +8800,16 @@
    "halte": {
     "naam": "Rozebeke Dorp",
     "m": 170,
-    "per_richting": 0.4,
-    "per_uur": 0.8,
+    "per_richting": 0.6,
+    "per_uur": 1.0,
     "tram": false
    },
    "haltes_binnen": 2,
    "bus": {
     "naam": "Rozebeke Dorp",
     "m": 170,
-    "per_richting": 0.4,
-    "per_uur": 0.8
+    "per_richting": 0.6,
+    "per_uur": 1.0
    },
    "trein": {
     "naam": {
@@ -8729,21 +8822,54 @@
     "per_richting": 1.3
    }
   },
+  "st-mhxxeanbnywz": {
+   "mobiscore": 9.3,
+   "halte": {
+    "naam": "Ledeberg Ledebergplein",
+    "m": 250,
+    "per_richting": 11.8,
+    "per_uur": 23.3,
+    "tram": false
+   },
+   "haltes_binnen": 13,
+   "bus": {
+    "naam": "Ledeberg Ledebergplein",
+    "m": 250,
+    "per_richting": 11.8,
+    "per_uur": 23.3
+   },
+   "tram": {
+    "naam": "Gentbrugge Stelplaats",
+    "m": 450,
+    "per_richting": 14.8,
+    "per_uur": 22.3
+   },
+   "trein": {
+    "naam": {
+     "fr": "Gentbrugge",
+     "en": "Gentbrugge",
+     "nl": "Gentbrugge"
+    },
+    "m": 950,
+    "per_uur": 4.5,
+    "per_richting": 2.2
+   }
+  },
   "st-miimanthjqxy": {
    "mobiscore": 8.6,
    "halte": {
-    "naam": "Melle Vogelstraat",
-    "m": 300,
-    "per_richting": 4.2,
-    "per_uur": 8.2,
+    "naam": "Gentbrugge Henri Van Daelestraat",
+    "m": 140,
+    "per_richting": 0.3,
+    "per_uur": 0.4,
     "tram": false
    },
-   "haltes_binnen": 11,
+   "haltes_binnen": 14,
    "bus": {
-    "naam": "Melle Vogelstraat",
-    "m": 300,
-    "per_richting": 4.2,
-    "per_uur": 8.2
+    "naam": "Gentbrugge Henri Van Daelestraat",
+    "m": 140,
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -8800,16 +8926,16 @@
    "halte": {
     "naam": "Deerlijk Sint-Rochusstraat",
     "m": 110,
-    "per_richting": 0.2,
-    "per_uur": 0.2,
+    "per_richting": 0.3,
+    "per_uur": 0.3,
     "tram": false
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Deerlijk Sint-Rochusstraat",
     "m": 110,
-    "per_richting": 0.2,
-    "per_uur": 0.2
+    "per_richting": 0.3,
+    "per_uur": 0.3
    },
    "trein": {
     "naam": {
@@ -8851,8 +8977,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2480,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-mltdwrrodnmo": {
@@ -8893,16 +9019,16 @@
    "halte": {
     "naam": "Gent Tuinwijklaan",
     "m": 210,
-    "per_richting": 24.0,
-    "per_uur": 47.0,
+    "per_richting": 24.1,
+    "per_uur": 47.3,
     "tram": true
    },
    "haltes_binnen": 20,
    "bus": {
     "naam": "Gent Tuinwijklaan",
     "m": 210,
-    "per_richting": 11.9,
-    "per_uur": 22.9
+    "per_richting": 12.0,
+    "per_uur": 23.2
    },
    "tram": {
     "naam": "Gent Tuinwijklaan",
@@ -8917,8 +9043,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 620,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-mofextrkxneu": {
@@ -8950,8 +9076,8 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 780,
-    "per_uur": 45.1,
-    "per_richting": 22.5
+    "per_uur": 45.7,
+    "per_richting": 22.8
    }
   },
   "st-mprfebuukcaz": {
@@ -8977,8 +9103,8 @@
      "nl": "Brugge"
     },
     "m": 830,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-mrimuqcafuwp": {
@@ -9013,16 +9139,16 @@
    "halte": {
     "naam": "Ledeberg Loskaai (Moriaanstraat)",
     "m": 240,
-    "per_richting": 4.7,
-    "per_uur": 9.2,
+    "per_richting": 4.8,
+    "per_uur": 9.4,
     "tram": false
    },
    "haltes_binnen": 9,
    "bus": {
     "naam": "Ledeberg Loskaai (Moriaanstraat)",
     "m": 240,
-    "per_richting": 4.7,
-    "per_uur": 9.2
+    "per_richting": 4.8,
+    "per_uur": 9.4
    },
    "tram": {
     "naam": "Gentbrugge P+R E17",
@@ -9046,16 +9172,16 @@
    "halte": {
     "naam": "Mechelen Weidestraat",
     "m": 100,
-    "per_richting": 8.2,
-    "per_uur": 16.2,
+    "per_richting": 8.4,
+    "per_uur": 16.4,
     "tram": false
    },
    "haltes_binnen": 10,
    "bus": {
     "naam": "Mechelen Weidestraat",
     "m": 100,
-    "per_richting": 8.2,
-    "per_uur": 16.2
+    "per_richting": 8.4,
+    "per_uur": 16.4
    },
    "trein": {
     "naam": {
@@ -9074,15 +9200,15 @@
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 170,
     "per_richting": 14.2,
-    "per_uur": 28.4,
+    "per_uur": 28.5,
     "tram": true
    },
    "haltes_binnen": 13,
    "bus": {
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 170,
-    "per_richting": 0.2,
-    "per_uur": 0.3
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -9139,16 +9265,16 @@
    "halte": {
     "naam": "Oostakker Onze-Lieve-Vrouwstraat",
     "m": 260,
-    "per_richting": 0.8,
-    "per_uur": 1.6,
+    "per_richting": 1.1,
+    "per_uur": 1.9,
     "tram": false
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Oostakker Onze-Lieve-Vrouwstraat",
     "m": 260,
-    "per_richting": 0.8,
-    "per_uur": 1.6
+    "per_richting": 1.1,
+    "per_uur": 1.9
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -9229,8 +9355,8 @@
      "nl": "Drongen"
     },
     "m": 1060,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-mvaocdbqqqwb": {
@@ -9272,7 +9398,7 @@
     "naam": "Mariakerke Minoodtlaan",
     "m": 150,
     "per_richting": 0.2,
-    "per_uur": 0.2,
+    "per_uur": 0.3,
     "tram": false
    },
    "haltes_binnen": 8,
@@ -9280,7 +9406,7 @@
     "naam": "Mariakerke Minoodtlaan",
     "m": 150,
     "per_richting": 0.2,
-    "per_uur": 0.2
+    "per_uur": 0.3
    },
    "tram": {
     "naam": "Gent Guislainstraat",
@@ -9295,8 +9421,8 @@
      "nl": "Drongen"
     },
     "m": 3030,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-myfbqdaiphmd": {
@@ -9305,7 +9431,7 @@
     "naam": "Mariakerke Machinistenpark",
     "m": 70,
     "per_richting": 3.8,
-    "per_uur": 7.4,
+    "per_uur": 7.5,
     "tram": false
    },
    "haltes_binnen": 15,
@@ -9313,7 +9439,7 @@
     "naam": "Mariakerke Machinistenpark",
     "m": 70,
     "per_richting": 3.8,
-    "per_uur": 7.4
+    "per_uur": 7.5
    },
    "tram": {
     "naam": "Gent Hortensiastraat",
@@ -9355,8 +9481,8 @@
      "nl": "Brugge"
     },
     "m": 2490,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-myuolpvtwflt": {
@@ -9364,16 +9490,16 @@
    "halte": {
     "naam": "Drongen Drongenplein",
     "m": 190,
-    "per_richting": 3.9,
-    "per_uur": 7.8,
+    "per_richting": 4.0,
+    "per_uur": 8.0,
     "tram": false
    },
    "haltes_binnen": 3,
    "bus": {
     "naam": "Drongen Drongenplein",
     "m": 190,
-    "per_richting": 3.9,
-    "per_uur": 7.8
+    "per_richting": 4.0,
+    "per_uur": 8.0
    },
    "tram": {
     "naam": "Gent Nieuwevaartbrug",
@@ -9388,8 +9514,8 @@
      "nl": "Drongen"
     },
     "m": 780,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-najqtnoabgvd": {
@@ -9398,7 +9524,7 @@
     "naam": "Evergem Molenhoek",
     "m": 350,
     "per_richting": 0.2,
-    "per_uur": 0.2,
+    "per_uur": 0.3,
     "tram": false
    },
    "haltes_binnen": 3,
@@ -9406,7 +9532,7 @@
     "naam": "Evergem Molenhoek",
     "m": 350,
     "per_richting": 0.2,
-    "per_uur": 0.2
+    "per_uur": 0.3
    },
    "tram": {
     "naam": "Gent Van Beverenplein (F. Ferrerlaan)",
@@ -9586,8 +9712,8 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 900,
-    "per_uur": 45.1,
-    "per_richting": 22.5
+    "per_uur": 45.7,
+    "per_richting": 22.8
    }
   },
   "st-nfulimbfsmcr": {
@@ -9595,16 +9721,16 @@
    "halte": {
     "naam": "Merelbeke Ginstdreef",
     "m": 300,
-    "per_richting": 0.3,
-    "per_uur": 0.6,
+    "per_richting": 0.5,
+    "per_uur": 0.8,
     "tram": false
    },
    "haltes_binnen": 6,
    "bus": {
     "naam": "Merelbeke Ginstdreef",
     "m": 300,
-    "per_richting": 0.3,
-    "per_uur": 0.6
+    "per_richting": 0.5,
+    "per_uur": 0.8
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -9628,16 +9754,16 @@
    "halte": {
     "naam": "Ledeberg Ledebergplein",
     "m": 260,
-    "per_richting": 11.5,
-    "per_uur": 23.0,
+    "per_richting": 11.8,
+    "per_uur": 23.3,
     "tram": false
    },
    "haltes_binnen": 13,
    "bus": {
     "naam": "Ledeberg Ledebergplein",
     "m": 260,
-    "per_richting": 11.5,
-    "per_uur": 23.0
+    "per_richting": 11.8,
+    "per_uur": 23.3
    },
    "tram": {
     "naam": "Gentbrugge Stelplaats",
@@ -9718,8 +9844,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2600,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-nkkpgnjocqfu": {
@@ -9754,16 +9880,16 @@
    "halte": {
     "naam": "Drongen Drongenplein",
     "m": 190,
-    "per_richting": 3.9,
-    "per_uur": 7.8,
+    "per_richting": 4.0,
+    "per_uur": 8.0,
     "tram": false
    },
    "haltes_binnen": 4,
    "bus": {
     "naam": "Drongen Drongenplein",
     "m": 190,
-    "per_richting": 3.9,
-    "per_uur": 7.8
+    "per_richting": 4.0,
+    "per_uur": 8.0
    },
    "tram": {
     "naam": "Gent Nieuwevaartbrug",
@@ -9778,8 +9904,8 @@
      "nl": "Drongen"
     },
     "m": 610,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-nlplmdmbzniw": {
@@ -9853,16 +9979,16 @@
    "halte": {
     "naam": "Gentbrugge Arsenaal",
     "m": 200,
-    "per_richting": 11.8,
-    "per_uur": 23.3,
+    "per_richting": 11.9,
+    "per_uur": 23.8,
     "tram": false
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Gentbrugge Arsenaal",
     "m": 200,
-    "per_richting": 11.8,
-    "per_uur": 23.3
+    "per_richting": 11.9,
+    "per_uur": 23.8
    },
    "tram": {
     "naam": "Gentbrugge P+R E17",
@@ -9943,8 +10069,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1890,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-nrwvfvxtmvjs": {
@@ -10003,8 +10129,8 @@
      "nl": "Leuven"
     },
     "m": 160,
-    "per_uur": 26.2,
-    "per_richting": 13.1
+    "per_uur": 26.1,
+    "per_richting": 13.0
    }
   },
   "st-nsfrdsdwptha": {
@@ -10069,25 +10195,25 @@
      "nl": "Antwerpen-Centraal"
     },
     "m": 1330,
-    "per_uur": 28.8,
-    "per_richting": 14.4
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-nsxviagdtygv": {
    "mobiscore": 8.8,
    "halte": {
-    "naam": "Gentbrugge Arsenaal",
-    "m": 520,
-    "per_richting": 11.8,
-    "per_uur": 23.3,
+    "naam": "Gentbrugge Werkhuizenstraat",
+    "m": 440,
+    "per_richting": 0.3,
+    "per_uur": 0.4,
     "tram": false
    },
-   "haltes_binnen": 9,
+   "haltes_binnen": 11,
    "bus": {
-    "naam": "Gentbrugge Arsenaal",
-    "m": 520,
-    "per_richting": 11.8,
-    "per_uur": 23.3
+    "naam": "Gentbrugge Werkhuizenstraat",
+    "m": 440,
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Gentbrugge Schooldreef",
@@ -10109,18 +10235,18 @@
   "st-ntkqjtnictuj": {
    "mobiscore": 9.3,
    "halte": {
-    "naam": "Deurne Sport",
-    "m": 230,
-    "per_richting": 0.6,
-    "per_uur": 0.6,
-    "tram": false
+    "naam": "Antwerpen Sport Metro",
+    "m": 270,
+    "per_richting": 19.7,
+    "per_uur": 39.2,
+    "tram": true
    },
-   "haltes_binnen": 12,
+   "haltes_binnen": 11,
    "bus": {
-    "naam": "Deurne Sport",
-    "m": 230,
-    "per_richting": 0.6,
-    "per_uur": 0.6
+    "naam": "Deurne Van Nevelestraat",
+    "m": 280,
+    "per_richting": 3.0,
+    "per_uur": 3.0
    },
    "tram": {
     "naam": "Antwerpen Sport Metro",
@@ -10177,16 +10303,16 @@
    "halte": {
     "naam": "Ledeberg Ledebergplein",
     "m": 280,
-    "per_richting": 11.5,
-    "per_uur": 23.0,
+    "per_richting": 11.8,
+    "per_uur": 23.3,
     "tram": false
    },
    "haltes_binnen": 11,
    "bus": {
     "naam": "Ledeberg Ledebergplein",
     "m": 280,
-    "per_richting": 11.5,
-    "per_uur": 23.0
+    "per_richting": 11.8,
+    "per_uur": 23.3
    },
    "tram": {
     "naam": "Gentbrugge Stelplaats",
@@ -10267,8 +10393,8 @@
      "nl": "Antwerpen-Centraal"
     },
     "m": 1350,
-    "per_uur": 28.8,
-    "per_richting": 14.4
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-nvwhywoobanu": {
@@ -10309,16 +10435,16 @@
    "halte": {
     "naam": "Sint-Amandsberg Visitatiestraat",
     "m": 150,
-    "per_richting": 4.8,
-    "per_uur": 9.5,
+    "per_richting": 5.0,
+    "per_uur": 9.8,
     "tram": false
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Sint-Amandsberg Visitatiestraat",
     "m": 150,
-    "per_richting": 4.8,
-    "per_uur": 9.5
+    "per_richting": 5.0,
+    "per_uur": 9.8
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -10360,7 +10486,7 @@
      "nl": "Kortrijk"
     },
     "m": 1720,
-    "per_uur": 12.1,
+    "per_uur": 11.9,
     "per_richting": 6.0
    }
   },
@@ -10370,7 +10496,7 @@
     "naam": "Mariakerke Kerk",
     "m": 340,
     "per_richting": 0.2,
-    "per_uur": 0.2,
+    "per_uur": 0.3,
     "tram": false
    },
    "haltes_binnen": 7,
@@ -10378,7 +10504,7 @@
     "naam": "Mariakerke Kerk",
     "m": 340,
     "per_richting": 0.2,
-    "per_uur": 0.2
+    "per_uur": 0.3
    },
    "tram": {
     "naam": "Gent Guislainstraat",
@@ -10393,8 +10519,8 @@
      "nl": "Drongen"
     },
     "m": 2900,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-obbjwpbzntiv": {
@@ -10435,16 +10561,16 @@
    "halte": {
     "naam": "Vinderhoute Neerstraat",
     "m": 240,
-    "per_richting": 2.2,
-    "per_uur": 4.4,
+    "per_richting": 2.3,
+    "per_uur": 4.5,
     "tram": false
    },
    "haltes_binnen": 1,
    "bus": {
     "naam": "Vinderhoute Neerstraat",
     "m": 240,
-    "per_richting": 2.2,
-    "per_uur": 4.4
+    "per_richting": 2.3,
+    "per_uur": 4.5
    },
    "tram": {
     "naam": "Gent Hortensiastraat",
@@ -10459,8 +10585,8 @@
      "nl": "Drongen"
     },
     "m": 4600,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-ocejqfqxruyb": {
@@ -10492,8 +10618,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2760,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-ociowvhahowv": {
@@ -10501,16 +10627,16 @@
    "halte": {
     "naam": "Steendorp Hemelrijkstraat",
     "m": 170,
-    "per_richting": 4.4,
-    "per_uur": 8.2,
+    "per_richting": 4.5,
+    "per_uur": 8.3,
     "tram": false
    },
    "haltes_binnen": 2,
    "bus": {
     "naam": "Steendorp Hemelrijkstraat",
     "m": 170,
-    "per_richting": 4.4,
-    "per_uur": 8.2
+    "per_richting": 4.5,
+    "per_uur": 8.3
    },
    "tram": {
     "naam": "Hoboken P+R Schoonselhof",
@@ -10535,7 +10661,7 @@
     "naam": "Borgerhout Station Oost",
     "m": 160,
     "per_richting": 9.8,
-    "per_uur": 14.2,
+    "per_uur": 14.3,
     "tram": false
    },
    "haltes_binnen": 19,
@@ -10543,7 +10669,7 @@
     "naam": "Borgerhout Station Oost",
     "m": 160,
     "per_richting": 9.8,
-    "per_uur": 14.2
+    "per_uur": 14.3
    },
    "tram": {
     "naam": "Borgerhout De Roma",
@@ -10558,8 +10684,8 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 1300,
-    "per_uur": 45.1,
-    "per_richting": 22.5
+    "per_uur": 45.7,
+    "per_richting": 22.8
    }
   },
   "st-oczpsytoyoqf": {
@@ -10568,7 +10694,7 @@
     "naam": "Mariakerke Minoodtlaan",
     "m": 710,
     "per_richting": 0.2,
-    "per_uur": 0.2,
+    "per_uur": 0.3,
     "tram": false
    },
    "haltes_binnen": 3,
@@ -10576,7 +10702,7 @@
     "naam": "Mariakerke Minoodtlaan",
     "m": 710,
     "per_richting": 0.2,
-    "per_uur": 0.2
+    "per_uur": 0.3
    },
    "tram": {
     "naam": "Gent Guislainstraat",
@@ -10591,8 +10717,8 @@
      "nl": "Drongen"
     },
     "m": 2470,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-oekwbxdzvnfk": {
@@ -10633,16 +10759,16 @@
    "halte": {
     "naam": "Gent Vlaamsekaai",
     "m": 140,
-    "per_richting": 2.4,
-    "per_uur": 7.1,
+    "per_richting": 2.6,
+    "per_uur": 7.2,
     "tram": false
    },
    "haltes_binnen": 19,
    "bus": {
     "naam": "Gent Vlaamsekaai",
     "m": 140,
-    "per_richting": 2.4,
-    "per_uur": 7.1
+    "per_richting": 2.6,
+    "per_uur": 7.2
    },
    "tram": {
     "naam": "Gent Keizerpoort (Brusselsepoortstraat)",
@@ -10666,15 +10792,15 @@
    "halte": {
     "naam": "Gentbrugge Tennisstraat",
     "m": 140,
-    "per_richting": 15.8,
+    "per_richting": 15.9,
     "per_uur": 31.8,
     "tram": true
    },
-   "haltes_binnen": 7,
+   "haltes_binnen": 10,
    "bus": {
     "naam": "Gentbrugge Tennisstraat",
     "m": 140,
-    "per_richting": 8.2,
+    "per_richting": 8.1,
     "per_uur": 16.2
    },
    "tram": {
@@ -10699,16 +10825,16 @@
    "halte": {
     "naam": "Kessel-Lo H.Hartkerk",
     "m": 170,
-    "per_richting": 6.3,
-    "per_uur": 12.6,
+    "per_richting": 6.4,
+    "per_uur": 12.7,
     "tram": false
    },
    "haltes_binnen": 25,
    "bus": {
     "naam": "Kessel-Lo H.Hartkerk",
     "m": 170,
-    "per_richting": 6.3,
-    "per_uur": 12.6
+    "per_richting": 6.4,
+    "per_uur": 12.7
    },
    "trein": {
     "naam": {
@@ -10717,8 +10843,8 @@
      "nl": "Leuven"
     },
     "m": 570,
-    "per_uur": 26.2,
-    "per_richting": 13.1
+    "per_uur": 26.1,
+    "per_richting": 13.0
    }
   },
   "st-ohxbtjnnmyyx": {
@@ -10726,16 +10852,16 @@
    "halte": {
     "naam": "Merelbeke Koekoeksdreef",
     "m": 120,
-    "per_richting": 0.3,
-    "per_uur": 0.6,
+    "per_richting": 0.5,
+    "per_uur": 0.8,
     "tram": false
    },
    "haltes_binnen": 2,
    "bus": {
     "naam": "Merelbeke Koekoeksdreef",
     "m": 120,
-    "per_richting": 0.3,
-    "per_uur": 0.6
+    "per_richting": 0.5,
+    "per_uur": 0.8
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -10759,16 +10885,16 @@
    "halte": {
     "naam": "Zwijnaarde Campusstraat",
     "m": 140,
-    "per_richting": 2.8,
-    "per_uur": 5.6,
+    "per_richting": 3.1,
+    "per_uur": 6.0,
     "tram": false
    },
    "haltes_binnen": 10,
    "bus": {
     "naam": "Zwijnaarde Campusstraat",
     "m": 140,
-    "per_richting": 2.8,
-    "per_uur": 5.6
+    "per_richting": 3.1,
+    "per_uur": 6.0
    },
    "tram": {
     "naam": "Gent M. Middelares - Maalte",
@@ -10783,8 +10909,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 3360,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-ojaqixtsdiry": {
@@ -10810,7 +10936,7 @@
      "nl": "Brugge-Sint-Pieters"
     },
     "m": 1850,
-    "per_uur": 2.3,
+    "per_uur": 2.4,
     "per_richting": 1.2
    }
   },
@@ -10820,7 +10946,7 @@
     "naam": "Kortrijk Meensepoort",
     "m": 210,
     "per_richting": 13.8,
-    "per_uur": 27.2,
+    "per_uur": 27.1,
     "tram": false
    },
    "haltes_binnen": 7,
@@ -10828,7 +10954,7 @@
     "naam": "Kortrijk Meensepoort",
     "m": 210,
     "per_richting": 13.8,
-    "per_uur": 27.2
+    "per_uur": 27.1
    },
    "trein": {
     "naam": {
@@ -10837,7 +10963,7 @@
      "nl": "Kortrijk"
     },
     "m": 1280,
-    "per_uur": 12.1,
+    "per_uur": 11.9,
     "per_richting": 6.0
    }
   },
@@ -10912,16 +11038,16 @@
    "halte": {
     "naam": "Sint-Amandsberg Heernisplein",
     "m": 170,
-    "per_richting": 9.1,
-    "per_uur": 18.2,
+    "per_richting": 9.2,
+    "per_uur": 18.3,
     "tram": false
    },
    "haltes_binnen": 26,
    "bus": {
     "naam": "Sint-Amandsberg Heernisplein",
     "m": 170,
-    "per_richting": 9.1,
-    "per_uur": 18.2
+    "per_richting": 9.2,
+    "per_uur": 18.3
    },
    "tram": {
     "naam": "Gent Lippensplein",
@@ -11035,8 +11161,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1190,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-ovwwikpgsoih": {
@@ -11078,7 +11204,7 @@
     "naam": "Mariakerke Kerk",
     "m": 490,
     "per_richting": 0.2,
-    "per_uur": 0.2,
+    "per_uur": 0.3,
     "tram": false
    },
    "haltes_binnen": 6,
@@ -11086,7 +11212,7 @@
     "naam": "Mariakerke Kerk",
     "m": 490,
     "per_richting": 0.2,
-    "per_uur": 0.2
+    "per_uur": 0.3
    },
    "tram": {
     "naam": "Gent Guislainstraat",
@@ -11101,8 +11227,8 @@
      "nl": "Drongen"
     },
     "m": 2730,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-oxajgrjwukln": {
@@ -11134,8 +11260,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2700,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-oxqsbmbuatwv": {
@@ -11143,16 +11269,16 @@
    "halte": {
     "naam": "Ledeberg Ledebergplein",
     "m": 90,
-    "per_richting": 11.5,
-    "per_uur": 23.0,
+    "per_richting": 11.8,
+    "per_uur": 23.3,
     "tram": false
    },
    "haltes_binnen": 14,
    "bus": {
     "naam": "Ledeberg Ledebergplein",
     "m": 90,
-    "per_richting": 11.5,
-    "per_uur": 23.0
+    "per_richting": 11.8,
+    "per_uur": 23.3
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -11180,7 +11306,7 @@
     "per_uur": 21.3,
     "tram": false
    },
-   "haltes_binnen": 15,
+   "haltes_binnen": 14,
    "bus": {
     "naam": "Borgerhout Te Boelaarlei",
     "m": 90,
@@ -11200,8 +11326,8 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 1570,
-    "per_uur": 45.1,
-    "per_richting": 22.5
+    "per_uur": 45.7,
+    "per_richting": 22.8
    }
   },
   "st-padvfykryosv": {
@@ -11242,7 +11368,7 @@
    "halte": {
     "naam": "Kessel-Lo Groeneweg",
     "m": 130,
-    "per_richting": 0.1,
+    "per_richting": 0.2,
     "per_uur": 0.2,
     "tram": false
    },
@@ -11250,7 +11376,7 @@
    "bus": {
     "naam": "Kessel-Lo Groeneweg",
     "m": 130,
-    "per_richting": 0.1,
+    "per_richting": 0.2,
     "per_uur": 0.2
    },
    "trein": {
@@ -11260,8 +11386,8 @@
      "nl": "Leuven"
     },
     "m": 2280,
-    "per_uur": 26.2,
-    "per_richting": 13.1
+    "per_uur": 26.1,
+    "per_richting": 13.0
    }
   },
   "st-pamlouktfmlm": {
@@ -11269,16 +11395,16 @@
    "halte": {
     "naam": "Melle Klaverstraat",
     "m": 180,
-    "per_richting": 0.2,
-    "per_uur": 0.3,
+    "per_richting": 0.3,
+    "per_uur": 0.4,
     "tram": false
    },
    "haltes_binnen": 6,
    "bus": {
     "naam": "Melle Klaverstraat",
     "m": 180,
-    "per_richting": 0.2,
-    "per_uur": 0.3
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -11326,8 +11452,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1670,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-pbggbbcfgxkq": {
@@ -11362,16 +11488,16 @@
    "halte": {
     "naam": "Gent Forelstraat",
     "m": 60,
-    "per_richting": 2.4,
-    "per_uur": 4.8,
+    "per_richting": 2.6,
+    "per_uur": 4.9,
     "tram": false
    },
    "haltes_binnen": 21,
    "bus": {
     "naam": "Gent Forelstraat",
     "m": 60,
-    "per_richting": 2.4,
-    "per_uur": 4.8
+    "per_richting": 2.6,
+    "per_uur": 4.9
    },
    "tram": {
     "naam": "Gent Zuid perron 1",
@@ -11419,8 +11545,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2600,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-pdtxmprobrmz": {
@@ -11428,16 +11554,16 @@
    "halte": {
     "naam": "Moerbrugge Kerk",
     "m": 30,
-    "per_richting": 0.3,
-    "per_uur": 0.5,
+    "per_richting": 0.5,
+    "per_uur": 0.7,
     "tram": false
    },
    "haltes_binnen": 3,
    "bus": {
     "naam": "Moerbrugge Kerk",
     "m": 30,
-    "per_richting": 0.3,
-    "per_uur": 0.5
+    "per_richting": 0.5,
+    "per_uur": 0.7
    },
    "trein": {
     "naam": {
@@ -11446,7 +11572,7 @@
      "nl": "Oostkamp"
     },
     "m": 910,
-    "per_uur": 2.5,
+    "per_uur": 2.3,
     "per_richting": 1.2
    }
   },
@@ -11455,16 +11581,16 @@
    "halte": {
     "naam": "Petegem-aan-de-Leie Machelenstraat",
     "m": 360,
-    "per_richting": 2.3,
-    "per_uur": 4.5,
+    "per_richting": 2.2,
+    "per_uur": 4.3,
     "tram": false
    },
    "haltes_binnen": 11,
    "bus": {
     "naam": "Petegem-aan-de-Leie Machelenstraat",
     "m": 360,
-    "per_richting": 2.3,
-    "per_uur": 4.5
+    "per_richting": 2.2,
+    "per_uur": 4.3
    },
    "trein": {
     "naam": {
@@ -11643,8 +11769,8 @@
    "bus": {
     "naam": "Oostende Petit Paris",
     "m": 220,
-    "per_richting": 11.2,
-    "per_uur": 34.2
+    "per_richting": 11.7,
+    "per_uur": 35.2
    },
    "tram": {
     "naam": "Oostende Koninginnelaan",
@@ -11669,7 +11795,7 @@
     "naam": "Sint-Niklaas Plezantstraat",
     "m": 190,
     "per_richting": 3.2,
-    "per_uur": 6.2,
+    "per_uur": 6.3,
     "tram": false
    },
    "haltes_binnen": 7,
@@ -11677,7 +11803,7 @@
     "naam": "Sint-Niklaas Plezantstraat",
     "m": 190,
     "per_richting": 3.2,
-    "per_uur": 6.2
+    "per_uur": 6.3
    },
    "trein": {
     "naam": {
@@ -11729,7 +11855,7 @@
     "naam": "Scheldewindeke Keerken",
     "m": 2140,
     "per_richting": 0.2,
-    "per_uur": 0.2,
+    "per_uur": 0.3,
     "tram": false
    },
    "haltes_binnen": 0,
@@ -11737,7 +11863,7 @@
     "naam": "Scheldewindeke Keerken",
     "m": 2140,
     "per_richting": 0.2,
-    "per_uur": 0.2
+    "per_uur": 0.3
    },
    "trein": {
     "naam": {
@@ -11796,8 +11922,8 @@
    "bus": {
     "naam": "Antwerpen Van Den Nestlei",
     "m": 90,
-    "per_richting": 5.6,
-    "per_uur": 5.6
+    "per_richting": 5.9,
+    "per_uur": 11.5
    },
    "tram": {
     "naam": "Antwerpen Plantin & Moretus",
@@ -11812,8 +11938,8 @@
      "nl": "Antwerpen-Centraal"
     },
     "m": 820,
-    "per_uur": 28.8,
-    "per_richting": 14.4
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-poqckigwhfqr": {
@@ -11839,8 +11965,8 @@
      "nl": "Brugge"
     },
     "m": 4640,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-potaeeaiknvi": {
@@ -11848,7 +11974,7 @@
    "halte": {
     "naam": "Poesele Beentjesstraat",
     "m": 370,
-    "per_richting": 0.1,
+    "per_richting": 0.2,
     "per_uur": 0.2,
     "tram": false
    },
@@ -11856,7 +11982,7 @@
    "bus": {
     "naam": "Poesele Beentjesstraat",
     "m": 370,
-    "per_richting": 0.1,
+    "per_richting": 0.2,
     "per_uur": 0.2
    },
    "trein": {
@@ -11866,8 +11992,8 @@
      "nl": "Hansbeke"
     },
     "m": 4540,
-    "per_uur": 2.7,
-    "per_richting": 1.3
+    "per_uur": 2.5,
+    "per_richting": 1.2
    }
   },
   "st-ppqwjzzsksax": {
@@ -11875,16 +12001,16 @@
    "halte": {
     "naam": "Sint-Niklaas Camiel Huysmanslaan",
     "m": 570,
-    "per_richting": 2.5,
-    "per_uur": 4.9,
+    "per_richting": 2.7,
+    "per_uur": 5.1,
     "tram": false
    },
    "haltes_binnen": 3,
    "bus": {
     "naam": "Sint-Niklaas Camiel Huysmanslaan",
     "m": 570,
-    "per_richting": 2.5,
-    "per_uur": 4.9
+    "per_richting": 2.7,
+    "per_uur": 5.1
    },
    "trein": {
     "naam": {
@@ -11926,8 +12052,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2640,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-ptpblszgvmzf": {
@@ -11959,8 +12085,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2620,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-puiikcgpcvxm": {
@@ -11968,16 +12094,16 @@
    "halte": {
     "naam": "Oostkamp E. Welvaertstraat",
     "m": 160,
-    "per_richting": 2.5,
-    "per_uur": 4.9,
+    "per_richting": 2.7,
+    "per_uur": 5.1,
     "tram": false
    },
    "haltes_binnen": 3,
    "bus": {
     "naam": "Oostkamp E. Welvaertstraat",
     "m": 160,
-    "per_richting": 2.5,
-    "per_uur": 4.9
+    "per_richting": 2.7,
+    "per_uur": 5.1
    },
    "trein": {
     "naam": {
@@ -11986,7 +12112,7 @@
      "nl": "Oostkamp"
     },
     "m": 1810,
-    "per_uur": 2.5,
+    "per_uur": 2.3,
     "per_richting": 1.2
    }
   },
@@ -12026,18 +12152,18 @@
   "st-purlnghtsqcl": {
    "mobiscore": 7.8,
    "halte": {
-    "naam": "Sint-Amandsberg Achtendries",
-    "m": 590,
-    "per_richting": 1.9,
-    "per_uur": 1.9,
+    "naam": "Destelbergen Stationsstraat",
+    "m": 430,
+    "per_richting": 0.2,
+    "per_uur": 0.2,
     "tram": false
    },
-   "haltes_binnen": 1,
+   "haltes_binnen": 4,
    "bus": {
-    "naam": "Sint-Amandsberg Achtendries",
-    "m": 590,
-    "per_richting": 1.9,
-    "per_uur": 1.9
+    "naam": "Destelbergen Stationsstraat",
+    "m": 430,
+    "per_richting": 0.2,
+    "per_uur": 0.2
    },
    "tram": {
     "naam": "Gentbrugge P+R E17",
@@ -12061,16 +12187,16 @@
    "halte": {
     "naam": "Petegem-aan-de-Leie Industrielaan",
     "m": 520,
-    "per_richting": 2.3,
-    "per_uur": 4.5,
+    "per_richting": 2.2,
+    "per_uur": 4.3,
     "tram": false
    },
    "haltes_binnen": 3,
    "bus": {
     "naam": "Petegem-aan-de-Leie Industrielaan",
     "m": 520,
-    "per_richting": 2.3,
-    "per_uur": 4.5
+    "per_richting": 2.2,
+    "per_uur": 4.3
    },
    "trein": {
     "naam": {
@@ -12086,18 +12212,18 @@
   "st-qazewlvdbrwr": {
    "mobiscore": 8.8,
    "halte": {
-    "naam": "Gentbrugge Schooldreef",
-    "m": 450,
-    "per_richting": 8.2,
-    "per_uur": 39.0,
-    "tram": true
+    "naam": "Gentbrugge Werkhuizenstraat",
+    "m": 140,
+    "per_richting": 0.3,
+    "per_uur": 0.4,
+    "tram": false
    },
-   "haltes_binnen": 7,
+   "haltes_binnen": 10,
    "bus": {
-    "naam": "Gentbrugge Schooldreef",
-    "m": 450,
-    "per_richting": 8.2,
-    "per_uur": 23.2
+    "naam": "Gentbrugge Werkhuizenstraat",
+    "m": 140,
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Gentbrugge Schooldreef",
@@ -12122,7 +12248,7 @@
     "naam": "Poperinge Boeschepestraat",
     "m": 660,
     "per_richting": 0.2,
-    "per_uur": 0.2,
+    "per_uur": 0.3,
     "tram": false
    },
    "haltes_binnen": 3,
@@ -12130,7 +12256,7 @@
     "naam": "Poperinge Boeschepestraat",
     "m": 660,
     "per_richting": 0.2,
-    "per_uur": 0.2
+    "per_uur": 0.3
    },
    "trein": {
     "naam": {
@@ -12148,16 +12274,16 @@
    "halte": {
     "naam": "Merelbeke Van Goethemstraat",
     "m": 250,
-    "per_richting": 5.2,
-    "per_uur": 10.2,
+    "per_richting": 5.4,
+    "per_uur": 10.7,
     "tram": false
    },
    "haltes_binnen": 5,
    "bus": {
     "naam": "Merelbeke Van Goethemstraat",
     "m": 250,
-    "per_richting": 5.2,
-    "per_uur": 10.2
+    "per_richting": 5.4,
+    "per_uur": 10.7
    },
    "tram": {
     "naam": "Gentbrugge Tennisstraat",
@@ -12182,7 +12308,7 @@
     "naam": "Drongen Rotonde",
     "m": 160,
     "per_richting": 6.2,
-    "per_uur": 12.2,
+    "per_uur": 12.4,
     "tram": false
    },
    "haltes_binnen": 4,
@@ -12190,7 +12316,7 @@
     "naam": "Drongen Rotonde",
     "m": 160,
     "per_richting": 6.2,
-    "per_uur": 12.2
+    "per_uur": 12.4
    },
    "tram": {
     "naam": "Gent Guislainstraat",
@@ -12205,8 +12331,8 @@
      "nl": "Drongen"
     },
     "m": 1080,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-qgbldonfuhhw": {
@@ -12214,16 +12340,16 @@
    "halte": {
     "naam": "Kortrijk Sint-Janskerk",
     "m": 120,
-    "per_richting": 2.2,
-    "per_uur": 4.5,
+    "per_richting": 2.3,
+    "per_uur": 4.7,
     "tram": false
    },
    "haltes_binnen": 10,
    "bus": {
     "naam": "Kortrijk Sint-Janskerk",
     "m": 120,
-    "per_richting": 2.2,
-    "per_uur": 4.5
+    "per_richting": 2.3,
+    "per_uur": 4.7
    },
    "trein": {
     "naam": {
@@ -12232,7 +12358,7 @@
      "nl": "Kortrijk"
     },
     "m": 1400,
-    "per_uur": 12.1,
+    "per_uur": 11.9,
     "per_richting": 6.0
    }
   },
@@ -12241,16 +12367,16 @@
    "halte": {
     "naam": "Merelbeke Koestraat",
     "m": 120,
-    "per_richting": 5.2,
-    "per_uur": 10.2,
+    "per_richting": 5.4,
+    "per_uur": 10.7,
     "tram": false
    },
-   "haltes_binnen": 4,
+   "haltes_binnen": 5,
    "bus": {
     "naam": "Merelbeke Koestraat",
     "m": 120,
-    "per_richting": 5.2,
-    "per_uur": 10.2
+    "per_richting": 5.4,
+    "per_uur": 10.7
    },
    "tram": {
     "naam": "Gentbrugge Schooldreef",
@@ -12274,16 +12400,16 @@
    "halte": {
     "naam": "Sint-Amandsberg Heernisplein",
     "m": 240,
-    "per_richting": 9.1,
-    "per_uur": 18.2,
+    "per_richting": 9.2,
+    "per_uur": 18.3,
     "tram": false
    },
    "haltes_binnen": 22,
    "bus": {
     "naam": "Sint-Amandsberg Heernisplein",
     "m": 240,
-    "per_richting": 9.1,
-    "per_uur": 18.2
+    "per_richting": 9.2,
+    "per_uur": 18.3
    },
    "tram": {
     "naam": "Gent Keizerpoort (Brusselsepoortstraat)",
@@ -12367,16 +12493,16 @@
    "halte": {
     "naam": "Gent Vlaamsekaai",
     "m": 270,
-    "per_richting": 2.4,
-    "per_uur": 7.1,
+    "per_richting": 2.6,
+    "per_uur": 7.2,
     "tram": false
    },
    "haltes_binnen": 27,
    "bus": {
     "naam": "Gent Vlaamsekaai",
     "m": 270,
-    "per_richting": 2.4,
-    "per_uur": 7.1
+    "per_richting": 2.6,
+    "per_uur": 7.2
    },
    "tram": {
     "naam": "Gent Keizerpoort (Brusselsepoortstraat)",
@@ -12400,16 +12526,16 @@
    "halte": {
     "naam": "Ledeberg Botermarkt",
     "m": 230,
-    "per_richting": 5.2,
-    "per_uur": 10.2,
+    "per_richting": 5.3,
+    "per_uur": 10.7,
     "tram": false
    },
    "haltes_binnen": 11,
    "bus": {
     "naam": "Ledeberg Botermarkt",
     "m": 230,
-    "per_richting": 5.2,
-    "per_uur": 10.2
+    "per_richting": 5.3,
+    "per_uur": 10.7
    },
    "tram": {
     "naam": "Gentbrugge Stelplaats",
@@ -12433,16 +12559,16 @@
    "halte": {
     "naam": "Sint-Kruis Kerk",
     "m": 130,
-    "per_richting": 6.3,
-    "per_uur": 12.7,
+    "per_richting": 6.4,
+    "per_uur": 12.8,
     "tram": false
    },
    "haltes_binnen": 11,
    "bus": {
     "naam": "Sint-Kruis Kerk",
     "m": 130,
-    "per_richting": 6.3,
-    "per_uur": 12.7
+    "per_richting": 6.4,
+    "per_uur": 12.8
    },
    "trein": {
     "naam": {
@@ -12451,8 +12577,8 @@
      "nl": "Brugge"
     },
     "m": 3140,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-qrknwahtopkh": {
@@ -12460,16 +12586,16 @@
    "halte": {
     "naam": "Wetteren Kerkhof",
     "m": 150,
-    "per_richting": 0.8,
-    "per_uur": 1.5,
+    "per_richting": 1.0,
+    "per_uur": 1.8,
     "tram": false
    },
    "haltes_binnen": 6,
    "bus": {
     "naam": "Wetteren Kerkhof",
     "m": 150,
-    "per_richting": 0.8,
-    "per_uur": 1.5
+    "per_richting": 1.0,
+    "per_uur": 1.8
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -12484,8 +12610,8 @@
      "nl": "Wetteren"
     },
     "m": 1010,
-    "per_uur": 8.6,
-    "per_richting": 4.3
+    "per_uur": 8.5,
+    "per_richting": 4.2
    }
   },
   "st-qtgmulviemyt": {
@@ -12577,8 +12703,8 @@
      "nl": "Brugge"
     },
     "m": 1590,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-qzzskhsfqgqh": {
@@ -12610,8 +12736,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1400,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-raiglqgvmpkl": {
@@ -12643,8 +12769,8 @@
      "nl": "Wetteren"
     },
     "m": 1300,
-    "per_uur": 8.6,
-    "per_richting": 4.3
+    "per_uur": 8.5,
+    "per_richting": 4.2
    }
   },
   "st-rblptqksvwjy": {
@@ -12683,18 +12809,18 @@
   "st-rboncnrjgbro": {
    "mobiscore": 8.6,
    "halte": {
-    "naam": "Gentbrugge Merelbeke Station",
-    "m": 330,
-    "per_richting": 4.2,
-    "per_uur": 4.6,
+    "naam": "Gentbrugge Henri Van Daelestraat",
+    "m": 70,
+    "per_richting": 0.3,
+    "per_uur": 0.4,
     "tram": false
    },
-   "haltes_binnen": 10,
+   "haltes_binnen": 13,
    "bus": {
-    "naam": "Gentbrugge Merelbeke Station",
-    "m": 330,
-    "per_richting": 4.2,
-    "per_uur": 4.6
+    "naam": "Gentbrugge Henri Van Daelestraat",
+    "m": 70,
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -12742,8 +12868,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1860,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-reohxtzgrfjo": {
@@ -12775,8 +12901,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 3120,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-rfcdfztxtntg": {
@@ -12874,8 +13000,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1700,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-rhiimjwjeolz": {
@@ -12916,16 +13042,16 @@
    "halte": {
     "naam": "Ledeberg P+R Ledeberg (Hundelgemsesteenweg)",
     "m": 170,
-    "per_richting": 11.5,
-    "per_uur": 23.0,
+    "per_richting": 11.8,
+    "per_uur": 23.3,
     "tram": false
    },
    "haltes_binnen": 14,
    "bus": {
     "naam": "Ledeberg P+R Ledeberg (Hundelgemsesteenweg)",
     "m": 170,
-    "per_richting": 11.5,
-    "per_uur": 23.0
+    "per_richting": 11.8,
+    "per_uur": 23.3
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -13006,8 +13132,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1610,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-rmsmjxosacxw": {
@@ -13015,16 +13141,16 @@
    "halte": {
     "naam": "Melle College",
     "m": 110,
-    "per_richting": 2.7,
-    "per_uur": 7.0,
+    "per_richting": 2.8,
+    "per_uur": 7.4,
     "tram": false
    },
    "haltes_binnen": 2,
    "bus": {
     "naam": "Melle College",
     "m": 110,
-    "per_richting": 2.7,
-    "per_uur": 7.0
+    "per_richting": 2.8,
+    "per_uur": 7.4
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -13106,18 +13232,18 @@
   "st-rpvxmcpuqgca": {
    "mobiscore": 8.7,
    "halte": {
-    "naam": "Merelbeke Koestraat",
-    "m": 420,
-    "per_richting": 5.2,
-    "per_uur": 10.2,
+    "naam": "Gentbrugge Werkhuizenstraat",
+    "m": 380,
+    "per_richting": 0.3,
+    "per_uur": 0.4,
     "tram": false
    },
-   "haltes_binnen": 6,
+   "haltes_binnen": 8,
    "bus": {
-    "naam": "Merelbeke Koestraat",
-    "m": 420,
-    "per_richting": 5.2,
-    "per_uur": 10.2
+    "naam": "Gentbrugge Werkhuizenstraat",
+    "m": 380,
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Gentbrugge Schooldreef",
@@ -13142,15 +13268,15 @@
     "naam": "Gentbrugge Stelplaats",
     "m": 250,
     "per_richting": 14.8,
-    "per_uur": 45.7,
+    "per_uur": 46.1,
     "tram": true
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 260,
-    "per_richting": 0.2,
-    "per_uur": 0.3
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Gentbrugge Stelplaats",
@@ -13174,16 +13300,16 @@
    "halte": {
     "naam": "Gent Vlaamsekaai",
     "m": 310,
-    "per_richting": 2.4,
-    "per_uur": 7.1,
+    "per_richting": 2.6,
+    "per_uur": 7.2,
     "tram": false
    },
    "haltes_binnen": 13,
    "bus": {
     "naam": "Gent Vlaamsekaai",
     "m": 310,
-    "per_richting": 2.4,
-    "per_uur": 7.1
+    "per_richting": 2.6,
+    "per_uur": 7.2
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -13207,16 +13333,16 @@
    "halte": {
     "naam": "Gent Forelstraat",
     "m": 170,
-    "per_richting": 2.4,
-    "per_uur": 4.8,
+    "per_richting": 2.6,
+    "per_uur": 4.9,
     "tram": false
    },
    "haltes_binnen": 18,
    "bus": {
     "naam": "Gent Forelstraat",
     "m": 170,
-    "per_richting": 2.4,
-    "per_uur": 4.8
+    "per_richting": 2.6,
+    "per_uur": 4.9
    },
    "tram": {
     "naam": "Gent Keizerpoort (Brusselsepoortstraat)",
@@ -13240,16 +13366,16 @@
    "halte": {
     "naam": "Vinderhoute Neerstraat",
     "m": 190,
-    "per_richting": 2.2,
-    "per_uur": 4.4,
+    "per_richting": 2.3,
+    "per_uur": 4.5,
     "tram": false
    },
    "haltes_binnen": 1,
    "bus": {
     "naam": "Vinderhoute Neerstraat",
     "m": 190,
-    "per_richting": 2.2,
-    "per_uur": 4.4
+    "per_richting": 2.3,
+    "per_uur": 4.5
    },
    "tram": {
     "naam": "Gent Hortensiastraat",
@@ -13264,8 +13390,8 @@
      "nl": "Drongen"
     },
     "m": 4670,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-rtwqjvcklipb": {
@@ -13277,7 +13403,7 @@
     "per_uur": 22.2,
     "tram": true
    },
-   "haltes_binnen": 13,
+   "haltes_binnen": 12,
    "bus": {
     "naam": "Deurne Lunden",
     "m": 250,
@@ -13297,8 +13423,8 @@
      "nl": "Antwerpen-Centraal"
     },
     "m": 3220,
-    "per_uur": 28.8,
-    "per_richting": 14.4
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-rvunkirmdehs": {
@@ -13306,16 +13432,16 @@
    "halte": {
     "naam": "Sint-Amandsberg Visitatiestraat",
     "m": 250,
-    "per_richting": 4.8,
-    "per_uur": 9.5,
+    "per_richting": 5.0,
+    "per_uur": 9.8,
     "tram": false
    },
    "haltes_binnen": 7,
    "bus": {
     "naam": "Sint-Amandsberg Visitatiestraat",
     "m": 250,
-    "per_richting": 4.8,
-    "per_uur": 9.5
+    "per_richting": 5.0,
+    "per_uur": 9.8
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -13372,16 +13498,16 @@
    "halte": {
     "naam": "Destelbergen Lossystraat",
     "m": 350,
-    "per_richting": 4.3,
-    "per_uur": 8.5,
+    "per_richting": 4.5,
+    "per_uur": 8.7,
     "tram": false
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Destelbergen Lossystraat",
     "m": 350,
-    "per_richting": 4.3,
-    "per_uur": 8.5
+    "per_richting": 4.5,
+    "per_uur": 8.7
    },
    "tram": {
     "naam": "Gentbrugge Stelplaats",
@@ -13406,7 +13532,7 @@
     "naam": "Sint-Amandsberg Baeyensstraat",
     "m": 160,
     "per_richting": 6.5,
-    "per_uur": 13.1,
+    "per_uur": 13.2,
     "tram": false
    },
    "haltes_binnen": 13,
@@ -13414,7 +13540,7 @@
     "naam": "Sint-Amandsberg Baeyensstraat",
     "m": 160,
     "per_richting": 6.5,
-    "per_uur": 13.1
+    "per_uur": 13.2
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -13438,16 +13564,16 @@
    "halte": {
     "naam": "Gent Parkplein (Burggravenlaan)",
     "m": 140,
-    "per_richting": 22.8,
-    "per_uur": 45.7,
+    "per_richting": 23.2,
+    "per_uur": 46.3,
     "tram": false
    },
    "haltes_binnen": 22,
    "bus": {
     "naam": "Gent Parkplein (Burggravenlaan)",
     "m": 140,
-    "per_richting": 22.8,
-    "per_uur": 45.7
+    "per_richting": 23.2,
+    "per_uur": 46.3
    },
    "tram": {
     "naam": "Gent Sint-Pietersstation perron 18",
@@ -13462,8 +13588,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 310,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-sagaeeeufexy": {
@@ -13471,16 +13597,16 @@
    "halte": {
     "naam": "Landegem Dorp",
     "m": 320,
-    "per_richting": 0.3,
-    "per_uur": 0.5,
+    "per_richting": 0.5,
+    "per_uur": 0.7,
     "tram": false
    },
    "haltes_binnen": 1,
    "bus": {
     "naam": "Landegem Dorp",
     "m": 320,
-    "per_richting": 0.3,
-    "per_uur": 0.5
+    "per_richting": 0.5,
+    "per_uur": 0.7
    },
    "tram": {
     "naam": "Sint-Denijs-Westrem P+R Flanders Expo",
@@ -13495,8 +13621,8 @@
      "nl": "Landegem"
     },
     "m": 920,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-samffwmctzdd": {
@@ -13505,15 +13631,15 @@
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 140,
     "per_richting": 14.2,
-    "per_uur": 28.4,
+    "per_uur": 28.5,
     "tram": true
    },
    "haltes_binnen": 12,
    "bus": {
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 140,
-    "per_richting": 0.2,
-    "per_uur": 0.3
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -13561,8 +13687,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1890,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-sbdffawhadar": {
@@ -13588,7 +13714,7 @@
      "nl": "Kortrijk"
     },
     "m": 1520,
-    "per_uur": 12.1,
+    "per_uur": 11.9,
     "per_richting": 6.0
    }
   },
@@ -13631,7 +13757,7 @@
     "naam": "Merelbeke Polderstraat",
     "m": 140,
     "per_richting": 2.6,
-    "per_uur": 5.0,
+    "per_uur": 5.2,
     "tram": false
    },
    "haltes_binnen": 7,
@@ -13639,7 +13765,7 @@
     "naam": "Merelbeke Polderstraat",
     "m": 140,
     "per_richting": 2.6,
-    "per_uur": 5.0
+    "per_uur": 5.2
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -13696,16 +13822,16 @@
    "halte": {
     "naam": "Destelbergen Stelplaats",
     "m": 360,
-    "per_richting": 4.3,
-    "per_uur": 8.5,
+    "per_richting": 4.5,
+    "per_uur": 8.7,
     "tram": false
    },
    "haltes_binnen": 7,
    "bus": {
     "naam": "Destelbergen Stelplaats",
     "m": 360,
-    "per_richting": 4.3,
-    "per_uur": 8.5
+    "per_richting": 4.5,
+    "per_uur": 8.7
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -13753,8 +13879,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2780,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-slqkmmavolhp": {
@@ -13795,16 +13921,16 @@
    "halte": {
     "naam": "Gent Bernadette Kerk",
     "m": 400,
-    "per_richting": 4.8,
-    "per_uur": 9.5,
+    "per_richting": 5.1,
+    "per_uur": 9.8,
     "tram": false
    },
    "haltes_binnen": 6,
    "bus": {
     "naam": "Gent Bernadette Kerk",
     "m": 400,
-    "per_richting": 4.8,
-    "per_uur": 9.5
+    "per_richting": 5.1,
+    "per_uur": 9.8
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -13885,8 +14011,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1920,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-spyymttzclwl": {
@@ -13894,15 +14020,15 @@
    "halte": {
     "naam": "Gentbrugge Tennisstraat",
     "m": 150,
-    "per_richting": 15.8,
+    "per_richting": 15.9,
     "per_uur": 31.8,
     "tram": true
    },
-   "haltes_binnen": 6,
+   "haltes_binnen": 9,
    "bus": {
     "naam": "Gentbrugge Pecherstraat",
     "m": 170,
-    "per_richting": 8.2,
+    "per_richting": 8.1,
     "per_uur": 16.2
    },
    "tram": {
@@ -13927,16 +14053,16 @@
    "halte": {
     "naam": "Gent La Sapinière",
     "m": 140,
-    "per_richting": 4.8,
-    "per_uur": 9.5,
+    "per_richting": 5.1,
+    "per_uur": 9.8,
     "tram": false
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Gent La Sapinière",
     "m": 140,
-    "per_richting": 4.8,
-    "per_uur": 9.5
+    "per_richting": 5.1,
+    "per_uur": 9.8
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -13993,16 +14119,16 @@
    "halte": {
     "naam": "Destelbergen Lossystraat",
     "m": 100,
-    "per_richting": 4.3,
-    "per_uur": 8.5,
+    "per_richting": 4.5,
+    "per_uur": 8.7,
     "tram": false
    },
    "haltes_binnen": 11,
    "bus": {
     "naam": "Destelbergen Lossystraat",
     "m": 100,
-    "per_richting": 4.3,
-    "per_uur": 8.5
+    "per_richting": 4.5,
+    "per_uur": 8.7
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -14083,8 +14209,8 @@
      "nl": "Antwerpen-Centraal"
     },
     "m": 1600,
-    "per_uur": 28.8,
-    "per_richting": 14.4
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-tbzinrgfveqk": {
@@ -14119,16 +14245,16 @@
    "halte": {
     "naam": "Brugge Komvest",
     "m": 70,
-    "per_richting": 13.6,
-    "per_uur": 27.2,
+    "per_richting": 13.7,
+    "per_uur": 27.3,
     "tram": false
    },
    "haltes_binnen": 11,
    "bus": {
     "naam": "Brugge Komvest",
     "m": 70,
-    "per_richting": 13.6,
-    "per_uur": 27.2
+    "per_richting": 13.7,
+    "per_uur": 27.3
    },
    "trein": {
     "naam": {
@@ -14137,7 +14263,7 @@
      "nl": "Brugge-Sint-Pieters"
     },
     "m": 1780,
-    "per_uur": 2.3,
+    "per_uur": 2.4,
     "per_richting": 1.2
    }
   },
@@ -14147,7 +14273,7 @@
     "naam": "Schelderode Kerk",
     "m": 510,
     "per_richting": 2.6,
-    "per_uur": 5.0,
+    "per_uur": 5.2,
     "tram": false
    },
    "haltes_binnen": 1,
@@ -14155,7 +14281,7 @@
     "naam": "Schelderode Kerk",
     "m": 510,
     "per_richting": 2.6,
-    "per_uur": 5.0
+    "per_uur": 5.2
    },
    "tram": {
     "naam": "Gent M. Middelares - Maalte",
@@ -14183,7 +14309,7 @@
     "per_uur": 21.3,
     "tram": false
    },
-   "haltes_binnen": 15,
+   "haltes_binnen": 13,
    "bus": {
     "naam": "Deurne Boekenberglei",
     "m": 170,
@@ -14203,41 +14329,8 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 1840,
-    "per_uur": 45.1,
-    "per_richting": 22.5
-   }
-  },
-  "st-tdxgehfxvxoq": {
-   "mobiscore": 7.1,
-   "halte": {
-    "naam": "Wijnegem H. Meeusstraat",
-    "m": 750,
-    "per_richting": 4.9,
-    "per_uur": 9.4,
-    "tram": false
-   },
-   "haltes_binnen": 1,
-   "bus": {
-    "naam": "Wijnegem H. Meeusstraat",
-    "m": 750,
-    "per_richting": 4.9,
-    "per_uur": 9.4
-   },
-   "tram": {
-    "naam": "Wijnegem Fortveld",
-    "m": 2200,
-    "per_richting": 13.5,
-    "per_uur": 13.5
-   },
-   "trein": {
-    "naam": {
-     "fr": "Boechout",
-     "en": "Boechout",
-     "nl": "Boechout"
-    },
-    "m": 7300,
-    "per_uur": 4.4,
-    "per_richting": 2.2
+    "per_uur": 45.7,
+    "per_richting": 22.8
    }
   },
   "st-tfbpdolppeqs": {
@@ -14302,8 +14395,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2710,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-thwkxyjqnhwj": {
@@ -14372,7 +14465,7 @@
     "naam": "Heule Watermolenkerk",
     "m": 90,
     "per_richting": 2.0,
-    "per_uur": 4.0,
+    "per_uur": 3.8,
     "tram": false
    },
    "haltes_binnen": 7,
@@ -14380,7 +14473,7 @@
     "naam": "Heule Watermolenkerk",
     "m": 90,
     "per_richting": 2.0,
-    "per_uur": 4.0
+    "per_uur": 3.8
    },
    "trein": {
     "naam": {
@@ -14389,7 +14482,7 @@
      "nl": "Kortrijk"
     },
     "m": 2000,
-    "per_uur": 12.1,
+    "per_uur": 11.9,
     "per_richting": 6.0
    }
   },
@@ -14399,7 +14492,7 @@
     "naam": "Mariakerke Driesdreef",
     "m": 260,
     "per_richting": 0.2,
-    "per_uur": 0.2,
+    "per_uur": 0.3,
     "tram": false
    },
    "haltes_binnen": 3,
@@ -14407,7 +14500,7 @@
     "naam": "Mariakerke Driesdreef",
     "m": 260,
     "per_richting": 0.2,
-    "per_uur": 0.2
+    "per_uur": 0.3
    },
    "tram": {
     "naam": "Gent Guislainstraat",
@@ -14422,8 +14515,8 @@
      "nl": "Drongen"
     },
     "m": 3070,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-tmypfvtscpxa": {
@@ -14455,8 +14548,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1490,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-tmyxohskjugn": {
@@ -14488,8 +14581,8 @@
      "nl": "Drongen"
     },
     "m": 2910,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-tqioxerduqls": {
@@ -14557,16 +14650,16 @@
    "halte": {
     "naam": "Gent Bernadette Kerk",
     "m": 250,
-    "per_richting": 4.8,
-    "per_uur": 9.5,
+    "per_richting": 5.1,
+    "per_uur": 9.8,
     "tram": false
    },
    "haltes_binnen": 5,
    "bus": {
     "naam": "Gent Bernadette Kerk",
     "m": 250,
-    "per_richting": 4.8,
-    "per_uur": 9.5
+    "per_richting": 5.1,
+    "per_uur": 9.8
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -14647,8 +14740,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2430,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-ttlmzllifirt": {
@@ -14656,15 +14749,15 @@
    "halte": {
     "naam": "Destelbergen Dorekenswegel",
     "m": 50,
-    "per_richting": 0.1,
+    "per_richting": 0.2,
     "per_uur": 0.2,
     "tram": false
    },
-   "haltes_binnen": 4,
+   "haltes_binnen": 7,
    "bus": {
     "naam": "Destelbergen Dorekenswegel",
     "m": 50,
-    "per_richting": 0.1,
+    "per_richting": 0.2,
     "per_uur": 0.2
    },
    "tram": {
@@ -14722,16 +14815,16 @@
    "halte": {
     "naam": "Gent Parkplein (Burggravenlaan)",
     "m": 450,
-    "per_richting": 22.8,
-    "per_uur": 45.7,
+    "per_richting": 23.2,
+    "per_uur": 46.3,
     "tram": false
    },
    "haltes_binnen": 24,
    "bus": {
     "naam": "Gent Parkplein (Burggravenlaan)",
     "m": 450,
-    "per_richting": 22.8,
-    "per_uur": 45.7
+    "per_richting": 23.2,
+    "per_uur": 46.3
    },
    "tram": {
     "naam": "Gent Flamingostraat",
@@ -14746,8 +14839,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 650,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-tvqhyrkzppaa": {
@@ -14756,7 +14849,7 @@
     "naam": "Mariakerke Verschansingsstraat",
     "m": 140,
     "per_richting": 0.2,
-    "per_uur": 0.2,
+    "per_uur": 0.3,
     "tram": false
    },
    "haltes_binnen": 7,
@@ -14764,7 +14857,7 @@
     "naam": "Mariakerke Verschansingsstraat",
     "m": 140,
     "per_richting": 0.2,
-    "per_uur": 0.2
+    "per_uur": 0.3
    },
    "tram": {
     "naam": "Gent Hortensiastraat",
@@ -14779,8 +14872,8 @@
      "nl": "Drongen"
     },
     "m": 3370,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-tvvxrdsjbfld": {
@@ -14845,8 +14938,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1450,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-tyfrzchmeemi": {
@@ -14854,16 +14947,16 @@
    "halte": {
     "naam": "Temse Kleine Dweersstraat",
     "m": 750,
-    "per_richting": 0.6,
-    "per_uur": 1.0,
+    "per_richting": 0.7,
+    "per_uur": 1.2,
     "tram": false
    },
    "haltes_binnen": 1,
    "bus": {
     "naam": "Temse Kleine Dweersstraat",
     "m": 750,
-    "per_richting": 0.6,
-    "per_uur": 1.0
+    "per_richting": 0.7,
+    "per_uur": 1.2
    },
    "trein": {
     "naam": {
@@ -14882,7 +14975,7 @@
     "naam": "Mariakerke Molenwalstraat",
     "m": 170,
     "per_richting": 3.8,
-    "per_uur": 7.4,
+    "per_uur": 7.5,
     "tram": false
    },
    "haltes_binnen": 12,
@@ -14890,7 +14983,7 @@
     "naam": "Mariakerke Molenwalstraat",
     "m": 170,
     "per_richting": 3.8,
-    "per_uur": 7.4
+    "per_uur": 7.5
    },
    "tram": {
     "naam": "Gent Hortensiastraat",
@@ -14948,7 +15041,7 @@
     "naam": "Zwijnaarde Molen",
     "m": 100,
     "per_richting": 7.6,
-    "per_uur": 20.8,
+    "per_uur": 21.2,
     "tram": false
    },
    "haltes_binnen": 9,
@@ -14956,7 +15049,7 @@
     "naam": "Zwijnaarde Molen",
     "m": 100,
     "per_richting": 7.6,
-    "per_uur": 20.8
+    "per_uur": 21.2
    },
    "tram": {
     "naam": "Gent Maaltebruggestraat",
@@ -14971,8 +15064,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 3330,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-ufzasocialff": {
@@ -15004,8 +15097,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 3010,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-ugodyyvlnccw": {
@@ -15037,8 +15130,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1460,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-ugvzcbbnpqtn": {
@@ -15046,16 +15139,16 @@
    "halte": {
     "naam": "Ledeberg P+R Ledeberg (Hundelgemsesteenweg)",
     "m": 150,
-    "per_richting": 11.5,
-    "per_uur": 23.0,
+    "per_richting": 11.8,
+    "per_uur": 23.3,
     "tram": false
    },
    "haltes_binnen": 15,
    "bus": {
     "naam": "Ledeberg P+R Ledeberg (Hundelgemsesteenweg)",
     "m": 150,
-    "per_richting": 11.5,
-    "per_uur": 23.0
+    "per_richting": 11.8,
+    "per_uur": 23.3
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -15107,6 +15200,33 @@
     "per_richting": 1.2
    }
   },
+  "st-uikjcdajbqxn": {
+   "mobiscore": 9.6,
+   "halte": {
+    "naam": "Leuven Delvauxwijk",
+    "m": 130,
+    "per_richting": 4.2,
+    "per_uur": 8.3,
+    "tram": false
+   },
+   "haltes_binnen": 19,
+   "bus": {
+    "naam": "Leuven Delvauxwijk",
+    "m": 130,
+    "per_richting": 4.2,
+    "per_uur": 8.3
+   },
+   "trein": {
+    "naam": {
+     "fr": "Louvain",
+     "en": "Louvain",
+     "nl": "Leuven"
+    },
+    "m": 1530,
+    "per_uur": 26.1,
+    "per_richting": 13.0
+   }
+  },
   "st-ujkepwdkfvne": {
    "mobiscore": 8.0,
    "halte": {
@@ -15145,16 +15265,16 @@
    "halte": {
     "naam": "Sint-Katelijne-Waver Pasbrug",
     "m": 70,
-    "per_richting": 6.1,
-    "per_uur": 6.1,
+    "per_richting": 6.2,
+    "per_uur": 6.2,
     "tram": false
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Sint-Katelijne-Waver Pasbrug",
     "m": 70,
-    "per_richting": 6.1,
-    "per_uur": 6.1
+    "per_richting": 6.2,
+    "per_uur": 6.2
    },
    "trein": {
     "naam": {
@@ -15172,16 +15292,16 @@
    "halte": {
     "naam": "Sint-Michiels Vogelzang",
     "m": 310,
-    "per_richting": 3.8,
-    "per_uur": 7.5,
+    "per_richting": 4.1,
+    "per_uur": 7.9,
     "tram": false
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Sint-Michiels Vogelzang",
     "m": 310,
-    "per_richting": 3.8,
-    "per_uur": 7.5
+    "per_richting": 4.1,
+    "per_uur": 7.9
    },
    "trein": {
     "naam": {
@@ -15190,8 +15310,8 @@
      "nl": "Brugge"
     },
     "m": 1670,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-unzqeecsrrib": {
@@ -15316,8 +15436,8 @@
      "nl": "Antwerpen-Centraal"
     },
     "m": 1430,
-    "per_uur": 28.8,
-    "per_richting": 14.4
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-uytvzxraccxs": {
@@ -15391,16 +15511,16 @@
    "halte": {
     "naam": "Deinze Station perron 1",
     "m": 160,
-    "per_richting": 2.8,
-    "per_uur": 2.8,
+    "per_richting": 3.0,
+    "per_uur": 3.0,
     "tram": false
    },
    "haltes_binnen": 9,
    "bus": {
     "naam": "Deinze Station perron 1",
     "m": 160,
-    "per_richting": 2.8,
-    "per_uur": 2.8
+    "per_richting": 3.0,
+    "per_uur": 3.0
    },
    "trein": {
     "naam": {
@@ -15452,7 +15572,7 @@
     "naam": "Borgerhout Station Oost",
     "m": 190,
     "per_richting": 9.8,
-    "per_uur": 14.2,
+    "per_uur": 14.3,
     "tram": false
    },
    "haltes_binnen": 18,
@@ -15460,7 +15580,7 @@
     "naam": "Borgerhout Station Oost",
     "m": 190,
     "per_richting": 9.8,
-    "per_uur": 14.2
+    "per_uur": 14.3
    },
    "tram": {
     "naam": "Borgerhout De Roma",
@@ -15475,8 +15595,8 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 1290,
-    "per_uur": 45.1,
-    "per_richting": 22.5
+    "per_uur": 45.7,
+    "per_richting": 22.8
    }
   },
   "st-vemexeqadaba": {
@@ -15502,8 +15622,41 @@
      "nl": "Brugge"
     },
     "m": 1770,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
+   }
+  },
+  "st-venujyzectxr": {
+   "mobiscore": 9.1,
+   "halte": {
+    "naam": "Oostende Ooievaarslaan",
+    "m": 60,
+    "per_richting": 4.2,
+    "per_uur": 8.3,
+    "tram": false
+   },
+   "haltes_binnen": 16,
+   "bus": {
+    "naam": "Oostende Ooievaarslaan",
+    "m": 60,
+    "per_richting": 4.2,
+    "per_uur": 8.3
+   },
+   "tram": {
+    "naam": "Oostende Koninginnelaan",
+    "m": 1110,
+    "per_richting": 3.1,
+    "per_uur": 6.1
+   },
+   "trein": {
+    "naam": {
+     "fr": "Ostende",
+     "en": "Ostende",
+     "nl": "Oostende"
+    },
+    "m": 1350,
+    "per_uur": 3.2,
+    "per_richting": 1.6
    }
   },
   "st-vfucqcbrbgxq": {
@@ -15511,16 +15664,16 @@
    "halte": {
     "naam": "Veltem-Beisem Dorpsplein",
     "m": 100,
-    "per_richting": 2.7,
-    "per_uur": 5.2,
+    "per_richting": 2.8,
+    "per_uur": 5.4,
     "tram": false
    },
    "haltes_binnen": 4,
    "bus": {
     "naam": "Veltem-Beisem Dorpsplein",
     "m": 100,
-    "per_richting": 2.7,
-    "per_uur": 5.2
+    "per_richting": 2.8,
+    "per_uur": 5.4
    },
    "trein": {
     "naam": {
@@ -15556,8 +15709,8 @@
      "nl": "Brugge"
     },
     "m": 3800,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-vigfohlghoxs": {
@@ -15565,7 +15718,7 @@
    "halte": {
     "naam": "Poesele Beentjesstraat",
     "m": 190,
-    "per_richting": 0.1,
+    "per_richting": 0.2,
     "per_uur": 0.2,
     "tram": false
    },
@@ -15573,7 +15726,7 @@
    "bus": {
     "naam": "Poesele Beentjesstraat",
     "m": 190,
-    "per_richting": 0.1,
+    "per_richting": 0.2,
     "per_uur": 0.2
    },
    "trein": {
@@ -15583,8 +15736,8 @@
      "nl": "Hansbeke"
     },
     "m": 4360,
-    "per_uur": 2.7,
-    "per_richting": 1.3
+    "per_uur": 2.5,
+    "per_richting": 1.2
    }
   },
   "st-viqbszgikyyc": {
@@ -15592,16 +15745,16 @@
    "halte": {
     "naam": "Sint-Amandsberg Dienstencentrum",
     "m": 160,
-    "per_richting": 13.2,
-    "per_uur": 26.1,
+    "per_richting": 13.5,
+    "per_uur": 26.4,
     "tram": false
    },
    "haltes_binnen": 10,
    "bus": {
     "naam": "Sint-Amandsberg Dienstencentrum",
     "m": 160,
-    "per_richting": 13.2,
-    "per_uur": 26.1
+    "per_richting": 13.5,
+    "per_uur": 26.4
    },
    "tram": {
     "naam": "Gent Heilig-Kerst",
@@ -15691,16 +15844,16 @@
    "halte": {
     "naam": "Sint-Amandsberg Halvemaanstraat",
     "m": 120,
-    "per_richting": 13.2,
-    "per_uur": 26.1,
+    "per_richting": 13.5,
+    "per_uur": 26.4,
     "tram": false
    },
    "haltes_binnen": 22,
    "bus": {
     "naam": "Sint-Amandsberg Halvemaanstraat",
     "m": 120,
-    "per_richting": 13.2,
-    "per_uur": 26.1
+    "per_richting": 13.5,
+    "per_uur": 26.4
    },
    "tram": {
     "naam": "Gent Heilig-Kerst",
@@ -15748,8 +15901,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1240,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-vlzivdfdlozp": {
@@ -15808,8 +15961,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1930,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-vnwemxppmpwk": {
@@ -15916,16 +16069,16 @@
    "halte": {
     "naam": "Roeselare Gentpoort",
     "m": 310,
-    "per_richting": 1.4,
-    "per_uur": 2.8,
+    "per_richting": 1.6,
+    "per_uur": 3.1,
     "tram": false
    },
    "haltes_binnen": 15,
    "bus": {
     "naam": "Roeselare Gentpoort",
     "m": 310,
-    "per_richting": 1.4,
-    "per_uur": 2.8
+    "per_richting": 1.6,
+    "per_uur": 3.1
    },
    "trein": {
     "naam": {
@@ -15943,16 +16096,16 @@
    "halte": {
     "naam": "Bonheiden Tramweg",
     "m": 80,
-    "per_richting": 2.3,
-    "per_uur": 4.7,
+    "per_richting": 2.4,
+    "per_uur": 4.8,
     "tram": false
    },
    "haltes_binnen": 4,
    "bus": {
     "naam": "Bonheiden Tramweg",
     "m": 80,
-    "per_richting": 2.3,
-    "per_uur": 4.7
+    "per_richting": 2.4,
+    "per_uur": 4.8
    },
    "trein": {
     "naam": {
@@ -15971,7 +16124,7 @@
     "naam": "Mariakerke Kerk",
     "m": 440,
     "per_richting": 0.2,
-    "per_uur": 0.2,
+    "per_uur": 0.3,
     "tram": false
    },
    "haltes_binnen": 6,
@@ -15979,7 +16132,7 @@
     "naam": "Mariakerke Kerk",
     "m": 440,
     "per_richting": 0.2,
-    "per_uur": 0.2
+    "per_uur": 0.3
    },
    "tram": {
     "naam": "Gent Guislainstraat",
@@ -15994,8 +16147,8 @@
      "nl": "Drongen"
     },
     "m": 2810,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-vsqaujtbknbp": {
@@ -16003,16 +16156,16 @@
    "halte": {
     "naam": "Gent Ottogracht",
     "m": 150,
-    "per_richting": 19.2,
-    "per_uur": 38.2,
+    "per_richting": 19.4,
+    "per_uur": 38.6,
     "tram": false
    },
    "haltes_binnen": 26,
    "bus": {
     "naam": "Gent Ottogracht",
     "m": 150,
-    "per_richting": 19.2,
-    "per_uur": 38.2
+    "per_richting": 19.4,
+    "per_uur": 38.6
    },
    "tram": {
     "naam": "Gent Sluizeken",
@@ -16087,8 +16240,8 @@
      "nl": "Antwerpen-Centraal"
     },
     "m": 3980,
-    "per_uur": 28.8,
-    "per_richting": 14.4
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-vwghibyamtze": {
@@ -16097,7 +16250,7 @@
     "naam": "Brugge Vlamingdam",
     "m": 160,
     "per_richting": 7.8,
-    "per_uur": 15.4,
+    "per_uur": 15.5,
     "tram": false
    },
    "haltes_binnen": 12,
@@ -16105,7 +16258,7 @@
     "naam": "Brugge Vlamingdam",
     "m": 160,
     "per_richting": 7.8,
-    "per_uur": 15.4
+    "per_uur": 15.5
    },
    "trein": {
     "naam": {
@@ -16114,7 +16267,7 @@
      "nl": "Brugge-Sint-Pieters"
     },
     "m": 1210,
-    "per_uur": 2.3,
+    "per_uur": 2.4,
     "per_richting": 1.2
    }
   },
@@ -16156,16 +16309,16 @@
    "halte": {
     "naam": "Deerlijk Sint-Rochusstraat",
     "m": 150,
-    "per_richting": 0.2,
-    "per_uur": 0.2,
+    "per_richting": 0.3,
+    "per_uur": 0.3,
     "tram": false
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Deerlijk Sint-Rochusstraat",
     "m": 150,
-    "per_richting": 0.2,
-    "per_uur": 0.2
+    "per_richting": 0.3,
+    "per_uur": 0.3
    },
    "trein": {
     "naam": {
@@ -16207,8 +16360,8 @@
      "nl": "Drongen"
     },
     "m": 3000,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-wbchugrwnqhz": {
@@ -16273,8 +16426,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1600,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-wbpdlpcvvkci": {
@@ -16381,16 +16534,16 @@
    "halte": {
     "naam": "Assebroek Brugs-Kerkhofstraat",
     "m": 70,
-    "per_richting": 10.5,
-    "per_uur": 20.5,
+    "per_richting": 11.0,
+    "per_uur": 21.1,
     "tram": false
    },
    "haltes_binnen": 10,
    "bus": {
     "naam": "Assebroek Brugs-Kerkhofstraat",
     "m": 70,
-    "per_richting": 10.5,
-    "per_uur": 20.5
+    "per_richting": 11.0,
+    "per_uur": 21.1
    },
    "trein": {
     "naam": {
@@ -16399,8 +16552,8 @@
      "nl": "Brugge"
     },
     "m": 1210,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-wfkziicznfqr": {
@@ -16408,16 +16561,16 @@
    "halte": {
     "naam": "Gent Parkplein (Burggravenlaan)",
     "m": 230,
-    "per_richting": 22.8,
-    "per_uur": 45.7,
+    "per_richting": 23.2,
+    "per_uur": 46.3,
     "tram": false
    },
    "haltes_binnen": 16,
    "bus": {
     "naam": "Gent Parkplein (Burggravenlaan)",
     "m": 230,
-    "per_richting": 22.8,
-    "per_uur": 45.7
+    "per_richting": 23.2,
+    "per_uur": 46.3
    },
    "tram": {
     "naam": "Gent Sint-Pietersstation perron 18",
@@ -16432,8 +16585,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 720,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-wjrpnasbeydh": {
@@ -16475,7 +16628,7 @@
     "naam": "Mariakerke Damstraat",
     "m": 100,
     "per_richting": 3.8,
-    "per_uur": 7.4,
+    "per_uur": 7.5,
     "tram": false
    },
    "haltes_binnen": 9,
@@ -16483,7 +16636,7 @@
     "naam": "Mariakerke Damstraat",
     "m": 100,
     "per_richting": 3.8,
-    "per_uur": 7.4
+    "per_uur": 7.5
    },
    "tram": {
     "naam": "Gent Hortensiastraat",
@@ -16508,7 +16661,7 @@
     "naam": "Merelbeke Notelaarstraat",
     "m": 120,
     "per_richting": 2.6,
-    "per_uur": 5.0,
+    "per_uur": 5.2,
     "tram": false
    },
    "haltes_binnen": 3,
@@ -16516,7 +16669,7 @@
     "naam": "Merelbeke Notelaarstraat",
     "m": 120,
     "per_richting": 2.6,
-    "per_uur": 5.0
+    "per_uur": 5.2
    },
    "tram": {
     "naam": "Gent Maaltebruggestraat",
@@ -16540,16 +16693,16 @@
    "halte": {
     "naam": "Destelbergen Stelplaats",
     "m": 170,
-    "per_richting": 4.3,
-    "per_uur": 8.5,
+    "per_richting": 4.5,
+    "per_uur": 8.7,
     "tram": false
    },
    "haltes_binnen": 3,
    "bus": {
     "naam": "Destelbergen Stelplaats",
     "m": 170,
-    "per_richting": 4.3,
-    "per_uur": 8.5
+    "per_richting": 4.5,
+    "per_uur": 8.7
    },
    "tram": {
     "naam": "Gentbrugge Stelplaats",
@@ -16633,16 +16786,16 @@
    "halte": {
     "naam": "Oostkamp Centrum",
     "m": 380,
-    "per_richting": 2.5,
-    "per_uur": 4.9,
+    "per_richting": 2.7,
+    "per_uur": 5.1,
     "tram": false
    },
    "haltes_binnen": 4,
    "bus": {
     "naam": "Oostkamp Centrum",
     "m": 380,
-    "per_richting": 2.5,
-    "per_uur": 4.9
+    "per_richting": 2.7,
+    "per_uur": 5.1
    },
    "trein": {
     "naam": {
@@ -16651,7 +16804,7 @@
      "nl": "Oostkamp"
     },
     "m": 1900,
-    "per_uur": 2.5,
+    "per_uur": 2.3,
     "per_richting": 1.2
    }
   },
@@ -16694,7 +16847,7 @@
     "naam": "Sint-Andries Lange Munt",
     "m": 110,
     "per_richting": 6.2,
-    "per_uur": 12.2,
+    "per_uur": 12.3,
     "tram": false
    },
    "haltes_binnen": 10,
@@ -16702,7 +16855,7 @@
     "naam": "Sint-Andries Lange Munt",
     "m": 110,
     "per_richting": 6.2,
-    "per_uur": 12.2
+    "per_uur": 12.3
    },
    "trein": {
     "naam": {
@@ -16711,8 +16864,8 @@
      "nl": "Brugge"
     },
     "m": 1200,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-wvpckmxugbst": {
@@ -16748,54 +16901,21 @@
     "per_richting": 4.4
    }
   },
-  "st-wwxlamdjhebv": {
-   "mobiscore": 9.2,
-   "halte": {
-    "naam": "Gent Zomerstraat",
-    "m": 110,
-    "per_richting": 30.8,
-    "per_uur": 43.0,
-    "tram": false
-   },
-   "haltes_binnen": 12,
-   "bus": {
-    "naam": "Gent Zomerstraat",
-    "m": 110,
-    "per_richting": 30.8,
-    "per_uur": 43.0
-   },
-   "tram": {
-    "naam": "Gent Sint-Pietersstation perron 18",
-    "m": 1370,
-    "per_richting": 6.8,
-    "per_uur": 6.8
-   },
-   "trein": {
-    "naam": {
-     "fr": "Gand-Saint-Pierre",
-     "en": "Gand-Saint-Pierre",
-     "nl": "Gent-Sint-Pieters"
-    },
-    "m": 1390,
-    "per_uur": 28.4,
-    "per_richting": 14.2
-   }
-  },
   "st-wxsdiqvprahv": {
    "mobiscore": 9.2,
    "halte": {
     "naam": "Destelbergen Stelplaats",
     "m": 350,
-    "per_richting": 4.3,
-    "per_uur": 8.5,
+    "per_richting": 4.5,
+    "per_uur": 8.7,
     "tram": false
    },
    "haltes_binnen": 7,
    "bus": {
     "naam": "Destelbergen Stelplaats",
     "m": 350,
-    "per_richting": 4.3,
-    "per_uur": 8.5
+    "per_richting": 4.5,
+    "per_uur": 8.7
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -16819,16 +16939,16 @@
    "halte": {
     "naam": "Nieuwkerken Turkyen",
     "m": 330,
-    "per_richting": 3.1,
-    "per_uur": 6.1,
+    "per_richting": 3.2,
+    "per_uur": 6.2,
     "tram": false
    },
    "haltes_binnen": 4,
    "bus": {
     "naam": "Nieuwkerken Turkyen",
     "m": 330,
-    "per_richting": 3.1,
-    "per_uur": 6.1
+    "per_richting": 3.2,
+    "per_uur": 6.2
    },
    "trein": {
     "naam": {
@@ -16846,16 +16966,16 @@
    "halte": {
     "naam": "Oostakker Onze-Lieve-Vrouwstraat",
     "m": 70,
-    "per_richting": 0.8,
-    "per_uur": 1.6,
+    "per_richting": 1.1,
+    "per_uur": 1.9,
     "tram": false
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Oostakker Onze-Lieve-Vrouwstraat",
     "m": 70,
-    "per_richting": 0.8,
-    "per_uur": 1.6
+    "per_richting": 1.1,
+    "per_uur": 1.9
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -16872,6 +16992,33 @@
     "m": 3190,
     "per_uur": 12.2,
     "per_richting": 6.1
+   }
+  },
+  "st-xadgfemgcfan": {
+   "mobiscore": 8.6,
+   "halte": {
+    "naam": "Assebroek Odegemstraat",
+    "m": 90,
+    "per_richting": 3.0,
+    "per_uur": 6.0,
+    "tram": false
+   },
+   "haltes_binnen": 8,
+   "bus": {
+    "naam": "Assebroek Odegemstraat",
+    "m": 90,
+    "per_richting": 3.0,
+    "per_uur": 6.0
+   },
+   "trein": {
+    "naam": {
+     "fr": "Bruges",
+     "en": "Bruges",
+     "nl": "Brugge"
+    },
+    "m": 2160,
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-xcfwrmeyjiuv": {
@@ -17035,8 +17182,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1090,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-xkcjnunsujgc": {
@@ -17044,16 +17191,16 @@
    "halte": {
     "naam": "Gent Sint-Pietersstation perron 23",
     "m": 180,
-    "per_richting": 0.7,
-    "per_uur": 0.7,
+    "per_richting": 0.8,
+    "per_uur": 0.8,
     "tram": false
    },
    "haltes_binnen": 20,
    "bus": {
     "naam": "Gent Sint-Pietersstation perron 23",
     "m": 180,
-    "per_richting": 0.7,
-    "per_uur": 0.7
+    "per_richting": 0.8,
+    "per_uur": 0.8
    },
    "tram": {
     "naam": "Gent Tuinwijklaan",
@@ -17068,8 +17215,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 280,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-xnammwgohzxf": {
@@ -17101,8 +17248,8 @@
      "nl": "Drongen"
     },
     "m": 2260,
-    "per_uur": 2.9,
-    "per_richting": 1.5
+    "per_uur": 2.8,
+    "per_richting": 1.4
    }
   },
   "st-xoyctkbtklet": {
@@ -17111,15 +17258,15 @@
     "naam": "Borgerhout Morckhoven",
     "m": 290,
     "per_richting": 6.2,
-    "per_uur": 20.6,
+    "per_uur": 20.7,
     "tram": true
    },
    "haltes_binnen": 14,
    "bus": {
     "naam": "Borgerhout Morckhoven",
     "m": 300,
-    "per_richting": 4.3,
-    "per_uur": 8.5
+    "per_richting": 4.4,
+    "per_uur": 8.6
    },
    "tram": {
     "naam": "Borgerhout Morckhoven",
@@ -17134,8 +17281,8 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 2200,
-    "per_uur": 45.1,
-    "per_richting": 22.5
+    "per_uur": 45.7,
+    "per_richting": 22.8
    }
   },
   "st-xqloqpqogikh": {
@@ -17143,16 +17290,16 @@
    "halte": {
     "naam": "Brugge Hoefijzer",
     "m": 260,
-    "per_richting": 24.9,
-    "per_uur": 49.8,
+    "per_richting": 25.1,
+    "per_uur": 49.9,
     "tram": false
    },
    "haltes_binnen": 18,
    "bus": {
     "naam": "Brugge Hoefijzer",
     "m": 260,
-    "per_richting": 24.9,
-    "per_uur": 49.8
+    "per_richting": 25.1,
+    "per_uur": 49.9
    },
    "trein": {
     "naam": {
@@ -17161,8 +17308,8 @@
      "nl": "Brugge"
     },
     "m": 1310,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-xqtojzeqehxt": {
@@ -17170,16 +17317,16 @@
    "halte": {
     "naam": "Oostakker Dorp",
     "m": 110,
-    "per_richting": 6.3,
-    "per_uur": 9.2,
+    "per_richting": 6.4,
+    "per_uur": 9.6,
     "tram": false
    },
    "haltes_binnen": 8,
    "bus": {
     "naam": "Oostakker Dorp",
     "m": 110,
-    "per_richting": 6.3,
-    "per_uur": 9.2
+    "per_richting": 6.4,
+    "per_uur": 9.6
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -17302,16 +17449,16 @@
    "halte": {
     "naam": "Merelbeke Kon. Elisabethlaan",
     "m": 100,
-    "per_richting": 0.3,
-    "per_uur": 0.6,
+    "per_richting": 0.5,
+    "per_uur": 0.8,
     "tram": false
    },
    "haltes_binnen": 10,
    "bus": {
     "naam": "Merelbeke Kon. Elisabethlaan",
     "m": 100,
-    "per_richting": 0.3,
-    "per_uur": 0.6
+    "per_richting": 0.5,
+    "per_uur": 0.8
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -17425,8 +17572,8 @@
      "nl": "Antwerpen-Centraal"
     },
     "m": 1650,
-    "per_uur": 28.8,
-    "per_richting": 14.4
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-ydjxqdhxwdgd": {
@@ -17452,8 +17599,8 @@
      "nl": "Brussel-Zuid"
     },
     "m": 1120,
-    "per_uur": 58.1,
-    "per_richting": 29.0
+    "per_uur": 57.5,
+    "per_richting": 28.8
    }
   },
   "st-yefaxahfaidu": {
@@ -17512,8 +17659,8 @@
      "nl": "Brugge"
     },
     "m": 1400,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-yiqklzcqcanr": {
@@ -17522,7 +17669,7 @@
     "naam": "Mariakerke Losweg",
     "m": 170,
     "per_richting": 3.8,
-    "per_uur": 7.4,
+    "per_uur": 7.5,
     "tram": false
    },
    "haltes_binnen": 8,
@@ -17530,7 +17677,7 @@
     "naam": "Mariakerke Losweg",
     "m": 170,
     "per_richting": 3.8,
-    "per_uur": 7.4
+    "per_uur": 7.5
    },
    "tram": {
     "naam": "Gent Hortensiastraat",
@@ -17554,16 +17701,16 @@
    "halte": {
     "naam": "Melle OCMW",
     "m": 280,
-    "per_richting": 1.5,
-    "per_uur": 2.8,
+    "per_richting": 1.6,
+    "per_uur": 2.9,
     "tram": false
    },
    "haltes_binnen": 5,
    "bus": {
     "naam": "Melle OCMW",
     "m": 280,
-    "per_richting": 1.5,
-    "per_uur": 2.8
+    "per_richting": 1.6,
+    "per_uur": 2.9
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -17587,16 +17734,16 @@
    "halte": {
     "naam": "Ledeberg Ledebergplein",
     "m": 250,
-    "per_richting": 11.5,
-    "per_uur": 23.0,
+    "per_richting": 11.8,
+    "per_uur": 23.3,
     "tram": false
    },
    "haltes_binnen": 12,
    "bus": {
     "naam": "Ledeberg Ledebergplein",
     "m": 250,
-    "per_richting": 11.5,
-    "per_uur": 23.0
+    "per_richting": 11.8,
+    "per_uur": 23.3
    },
    "tram": {
     "naam": "Gentbrugge Stelplaats",
@@ -17621,7 +17768,7 @@
     "naam": "Merelbeke Hebbelynckstraat",
     "m": 200,
     "per_richting": 4.8,
-    "per_uur": 9.3,
+    "per_uur": 9.5,
     "tram": false
    },
    "haltes_binnen": 6,
@@ -17629,7 +17776,7 @@
     "naam": "Merelbeke Hebbelynckstraat",
     "m": 200,
     "per_richting": 4.8,
-    "per_uur": 9.3
+    "per_uur": 9.5
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -17719,16 +17866,16 @@
    "halte": {
     "naam": "Gent Vlaamsekaai",
     "m": 80,
-    "per_richting": 2.4,
-    "per_uur": 7.1,
+    "per_richting": 2.6,
+    "per_uur": 7.2,
     "tram": false
    },
    "haltes_binnen": 18,
    "bus": {
     "naam": "Gent Vlaamsekaai",
     "m": 80,
-    "per_richting": 2.4,
-    "per_uur": 7.1
+    "per_richting": 2.6,
+    "per_uur": 7.2
    },
    "tram": {
     "naam": "Gent Keizerpoort (Brusselsepoortstraat)",
@@ -17776,8 +17923,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 1750,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-yugbormhsfkx": {
@@ -17818,16 +17965,16 @@
    "halte": {
     "naam": "Sint-Amandsberg Visitatiestraat",
     "m": 140,
-    "per_richting": 4.8,
-    "per_uur": 9.5,
+    "per_richting": 5.0,
+    "per_uur": 9.8,
     "tram": false
    },
    "haltes_binnen": 7,
    "bus": {
     "naam": "Sint-Amandsberg Visitatiestraat",
     "m": 140,
-    "per_richting": 4.8,
-    "per_uur": 9.5
+    "per_richting": 5.0,
+    "per_uur": 9.8
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -17869,8 +18016,8 @@
      "nl": "Brugge"
     },
     "m": 1010,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-yxzmmwuwyken": {
@@ -17878,16 +18025,16 @@
    "halte": {
     "naam": "Grotenberge Kerk",
     "m": 170,
-    "per_richting": 0.2,
-    "per_uur": 0.5,
+    "per_richting": 0.3,
+    "per_uur": 0.7,
     "tram": false
    },
    "haltes_binnen": 3,
    "bus": {
     "naam": "Grotenberge Kerk",
     "m": 170,
-    "per_richting": 0.2,
-    "per_uur": 0.5
+    "per_richting": 0.3,
+    "per_uur": 0.7
    },
    "trein": {
     "naam": {
@@ -17896,8 +18043,8 @@
      "nl": "Zottegem"
     },
     "m": 1430,
-    "per_uur": 10.5,
-    "per_richting": 5.2
+    "per_uur": 10.2,
+    "per_richting": 5.1
    }
   },
   "st-yycmnursxlzt": {
@@ -17905,16 +18052,16 @@
    "halte": {
     "naam": "Semmerzake Schokkaartstraat",
     "m": 290,
-    "per_richting": 2.7,
-    "per_uur": 5.2,
+    "per_richting": 2.8,
+    "per_uur": 5.5,
     "tram": false
    },
    "haltes_binnen": 3,
    "bus": {
     "naam": "Semmerzake Schokkaartstraat",
     "m": 290,
-    "per_richting": 2.7,
-    "per_uur": 5.2
+    "per_richting": 2.8,
+    "per_uur": 5.5
    },
    "tram": {
     "naam": "Gent M. Middelares - Maalte",
@@ -17938,16 +18085,16 @@
    "halte": {
     "naam": "Merelbeke Kerk Flora",
     "m": 220,
-    "per_richting": 0.8,
-    "per_uur": 1.5,
+    "per_richting": 1.2,
+    "per_uur": 1.9,
     "tram": false
    },
-   "haltes_binnen": 9,
+   "haltes_binnen": 12,
    "bus": {
     "naam": "Merelbeke Kerk Flora",
     "m": 220,
-    "per_richting": 0.8,
-    "per_uur": 1.5
+    "per_richting": 1.2,
+    "per_uur": 1.9
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -17995,8 +18142,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2340,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-zcexvorykevf": {
@@ -18004,16 +18151,16 @@
    "halte": {
     "naam": "Oostende Mac Leodplein",
     "m": 210,
-    "per_richting": 9.1,
-    "per_uur": 18.0,
+    "per_richting": 9.4,
+    "per_uur": 18.8,
     "tram": false
    },
    "haltes_binnen": 16,
    "bus": {
     "naam": "Oostende Mac Leodplein",
     "m": 210,
-    "per_richting": 9.1,
-    "per_uur": 18.0
+    "per_richting": 9.4,
+    "per_uur": 18.8
    },
    "tram": {
     "naam": "Oostende Koninginnelaan",
@@ -18071,7 +18218,7 @@
     "naam": "Lembeke Rotonde",
     "m": 260,
     "per_richting": 2.0,
-    "per_uur": 4.2,
+    "per_uur": 4.3,
     "tram": false
    },
    "haltes_binnen": 4,
@@ -18079,7 +18226,7 @@
     "naam": "Lembeke Rotonde",
     "m": 260,
     "per_richting": 2.0,
-    "per_uur": 4.2
+    "per_uur": 4.3
    },
    "trein": {
     "naam": {
@@ -18092,21 +18239,54 @@
     "per_richting": 1.1
    }
   },
+  "st-zgfenjghvmim": {
+   "mobiscore": 9.6,
+   "halte": {
+    "naam": "Antwerpen Sint-Gummarus",
+    "m": 250,
+    "per_richting": 6.0,
+    "per_uur": 12.0,
+    "tram": true
+   },
+   "haltes_binnen": 21,
+   "bus": {
+    "naam": "Antwerpen Tunnelplaats",
+    "m": 280,
+    "per_richting": 2.3,
+    "per_uur": 2.3
+   },
+   "tram": {
+    "naam": "Antwerpen Sint-Gummarus",
+    "m": 250,
+    "per_richting": 6.0,
+    "per_uur": 12.0
+   },
+   "trein": {
+    "naam": {
+     "fr": "Anvers-Central",
+     "en": "Anvers-Central",
+     "nl": "Antwerpen-Centraal"
+    },
+    "m": 1080,
+    "per_uur": 28.2,
+    "per_richting": 14.1
+   }
+  },
   "st-zhhsjycoctgj": {
    "mobiscore": 9.1,
    "halte": {
     "naam": "Sint-Amandsberg Visitatiestraat",
     "m": 50,
-    "per_richting": 4.8,
-    "per_uur": 9.5,
+    "per_richting": 5.0,
+    "per_uur": 9.8,
     "tram": false
    },
    "haltes_binnen": 6,
    "bus": {
     "naam": "Sint-Amandsberg Visitatiestraat",
     "m": 50,
-    "per_richting": 4.8,
-    "per_uur": 9.5
+    "per_richting": 5.0,
+    "per_uur": 9.8
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -18163,16 +18343,16 @@
    "halte": {
     "naam": "Ledeberg Botermarkt",
     "m": 170,
-    "per_richting": 5.2,
-    "per_uur": 10.2,
+    "per_richting": 5.3,
+    "per_uur": 10.7,
     "tram": false
    },
    "haltes_binnen": 12,
    "bus": {
     "naam": "Ledeberg Botermarkt",
     "m": 170,
-    "per_richting": 5.2,
-    "per_uur": 10.2
+    "per_richting": 5.3,
+    "per_uur": 10.7
    },
    "tram": {
     "naam": "Gentbrugge Stelplaats",
@@ -18262,16 +18442,16 @@
    "halte": {
     "naam": "Ledeberg Loskaai (Moriaanstraat)",
     "m": 120,
-    "per_richting": 4.7,
-    "per_uur": 9.2,
+    "per_richting": 4.8,
+    "per_uur": 9.4,
     "tram": false
    },
    "haltes_binnen": 7,
    "bus": {
     "naam": "Ledeberg Loskaai (Moriaanstraat)",
     "m": 120,
-    "per_richting": 4.7,
-    "per_uur": 9.2
+    "per_richting": 4.8,
+    "per_uur": 9.4
    },
    "tram": {
     "naam": "Gentbrugge Stelplaats",
@@ -18296,15 +18476,15 @@
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 90,
     "per_richting": 14.2,
-    "per_uur": 28.4,
+    "per_uur": 28.5,
     "tram": true
    },
    "haltes_binnen": 13,
    "bus": {
     "naam": "Ledeberg Van Lokerenstraat",
     "m": 90,
-    "per_richting": 0.2,
-    "per_uur": 0.3
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Ledeberg Van Lokerenstraat",
@@ -18362,7 +18542,7 @@
     "naam": "Schelderode Kerk",
     "m": 410,
     "per_richting": 2.6,
-    "per_uur": 5.0,
+    "per_uur": 5.2,
     "tram": false
    },
    "haltes_binnen": 2,
@@ -18370,7 +18550,7 @@
     "naam": "Schelderode Kerk",
     "m": 410,
     "per_richting": 2.6,
-    "per_uur": 5.0
+    "per_uur": 5.2
    },
    "tram": {
     "naam": "Gent M. Middelares - Maalte",
@@ -18418,8 +18598,8 @@
      "nl": "Gent-Sint-Pieters"
     },
     "m": 2950,
-    "per_uur": 28.4,
-    "per_richting": 14.2
+    "per_uur": 28.2,
+    "per_richting": 14.1
    }
   },
   "st-zryoserjkhls": {
@@ -18428,7 +18608,7 @@
     "naam": "Roeselare Runenstraat",
     "m": 590,
     "per_richting": 2.5,
-    "per_uur": 4.8,
+    "per_uur": 4.9,
     "tram": false
    },
    "haltes_binnen": 1,
@@ -18436,7 +18616,7 @@
     "naam": "Roeselare Runenstraat",
     "m": 590,
     "per_richting": 2.5,
-    "per_uur": 4.8
+    "per_uur": 4.9
    },
    "trein": {
     "naam": {
@@ -18454,16 +18634,16 @@
    "halte": {
     "naam": "Gontrode Kerk",
     "m": 760,
-    "per_richting": 0.2,
-    "per_uur": 0.3,
+    "per_richting": 0.3,
+    "per_uur": 0.4,
     "tram": false
    },
    "haltes_binnen": 1,
    "bus": {
     "naam": "Gontrode Kerk",
     "m": 760,
-    "per_richting": 0.2,
-    "per_uur": 0.3
+    "per_richting": 0.3,
+    "per_uur": 0.4
    },
    "tram": {
     "naam": "Melle Leeuw",
@@ -18487,16 +18667,16 @@
    "halte": {
     "naam": "Brugge Hoefijzer",
     "m": 80,
-    "per_richting": 24.9,
-    "per_uur": 49.8,
+    "per_richting": 25.1,
+    "per_uur": 49.9,
     "tram": false
    },
    "haltes_binnen": 21,
    "bus": {
     "naam": "Brugge Hoefijzer",
     "m": 80,
-    "per_richting": 24.9,
-    "per_uur": 49.8
+    "per_richting": 25.1,
+    "per_uur": 49.9
    },
    "trein": {
     "naam": {
@@ -18505,8 +18685,8 @@
      "nl": "Brugge"
     },
     "m": 1190,
-    "per_uur": 14.7,
-    "per_richting": 7.3
+    "per_uur": 14.8,
+    "per_richting": 7.4
    }
   },
   "st-zvliqzuzxltk": {
@@ -18514,7 +18694,7 @@
    "halte": {
     "naam": "Poesele Beentjesstraat",
     "m": 160,
-    "per_richting": 0.1,
+    "per_richting": 0.2,
     "per_uur": 0.2,
     "tram": false
    },
@@ -18522,7 +18702,7 @@
    "bus": {
     "naam": "Poesele Beentjesstraat",
     "m": 160,
-    "per_richting": 0.1,
+    "per_richting": 0.2,
     "per_uur": 0.2
    },
    "trein": {
@@ -18532,8 +18712,8 @@
      "nl": "Hansbeke"
     },
     "m": 4320,
-    "per_uur": 2.7,
-    "per_richting": 1.3
+    "per_uur": 2.5,
+    "per_richting": 1.2
    }
   },
   "st-zxysnclxwkmz": {
