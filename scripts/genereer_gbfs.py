@@ -517,7 +517,8 @@ def vul_carrosserie_aan(vloot: list[dict], merk_map: dict, model_map: dict,
         zeg()
         zeg(f"  LET OP: {len(ontbreekt)} model(len) staan niet in {pad.name}. Er wordt niets")
         zeg("  gevraagd en niets geraden: die wagens krijgen geen carrosserie tot iemand ze")
-        zeg("  indeelt (draai bijwerken.py met de hand, of vul de lijst aan):")
+        zeg("  indeelt. De geplande run vraagt het in een issue; met de hand kan ook")
+        zeg("  (bijwerken.py zonder --no-interactive, of vul de lijst aan):")
         for s in ontbreekt:
             zeg(f"    {s}   ({aantallen[s]} wagens)")
         zeg()

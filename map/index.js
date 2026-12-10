@@ -58,7 +58,7 @@ const OV_BESTAND = "ov.json";
 
 /* De live vloot van Dégage: welke auto's er NU zijn en waar ze staan. Dit is de bron van
    waarheid voor het bestaan en de plaats van een auto; de feed levert alleen nog de
-   details erbij. Zie "de live vloot" hieronder en FUNCTIONEEL.md. Antwoordt deze bron
+   details erbij. Zie "de live vloot" hieronder en docs/FUNCTIONEEL.md. Antwoordt deze bron
    niet binnen VLOOT_WACHTTIJD_MS, dan toont de kaart gewoon de feed. */
 const VLOOT_API = "https://degapp.be/api/v1/public/cars";
 const VLOOT_WACHTTIJD_MS = 8000;

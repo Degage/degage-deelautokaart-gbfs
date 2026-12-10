@@ -11,19 +11,21 @@ de internationale standaard voor deelmobiliteit. Twee dingen dus:
 Alles is statisch en staat op GitHub Pages. Het enige stuk dat op een server draait, is een
 kleine Cloudflare Worker achter het meldformulier.
 
-**De feed bijwerken?** Dubbelklik op `BIJWERKEN.bat`, of `py scripts/bijwerken.py`. Wat je
-vooraf nodig hebt en wat er gebeurt, staat in [`BEDIENING.md`](BEDIENING.md).
+**De feed bijwerken?** Hoeft niet: dat gebeurt elke nacht vanzelf, het openbaar vervoer
+elke zondag. Wat er vanzelf gebeurt en wanneer je toch iets moet doen, staat in
+[`BEDIENING.md`](docs/BEDIENING.md). Zelf bijwerken kan ook, met
+`py scripts/bijwerken.py` — zie [`HANDMATIG.md`](docs/HANDMATIG.md).
 
 ## De onderdelen
 
 **1. De bouwer — `scripts/`, dagelijks (gepland) of met de hand.**
-`bijwerken.py` (of `BIJWERKEN.bat`) draait vier stappen in een vaste volgorde:
+`bijwerken.py` draait vier stappen in een vaste volgorde:
 `genereer_gbfs.py` maakt van de vloot uit de publieke API van Dégage,
 [`degapp.be/api/v1/public/cars`](https://degapp.be/api/v1/public/cars) (opgehaald via de
 interne repo), de feed in `gbfs/`, met elke standplaats vervaagd. Daarna halen `haal_stockfotos.py`,
 `haal_bereik.py` en `haal_ov.py` de modelfoto's, het rijbereik en het openbaar vervoer op,
 in `map/fotos/`, `map/bereik.json` en `map/ov.json`. Die drie lezen uit de feed, vandaar de
-vaste volgorde. Publiceren gebeurt pas als je "ja" typt.
+vaste volgorde. De geplande run publiceert meteen; met de hand gebeurt dat pas als je "ja" typt.
 
 **2. De feed — `gbfs/`.** Standaard GBFS v3.0 voor partners, plus `degage_vehicles.json`:
 de Dégage-uitbreiding met de details per auto (merk, model, brandstof, toebehoren...). De
@@ -82,40 +84,14 @@ degapp.be (live vloot) ────────────────▶ kaart
   kaart de feed. Is de Worker plat, dan krijgt de melder de link naar GitHub. Antwoordt
   `/instellingen` niet, dan staan alle filters er.
 
-## Wat waar staat
-
-| pad | waarvoor |
-|---|---|
-| `map/index.html` | de kaartpagina: structuur en pictogrammen |
-| `map/index.css` | de opmaak van de kaart |
-| `map/index.js` | de logica van de kaart |
-| `map/taal/` | de teksten, één bestand per taal (`nl.js`, `fr.js`, `en.js`) |
-| `map/config.js` | instellingen zonder code: waar de kaart de Worker vindt |
-| `map/fotos/` | modelfoto's van Wikimedia Commons + `fotos.json` met licentie en auteur |
-| `feedback-worker/` | het tussenstuk dat een melding van de kaart als issue op GitHub zet, zodat je er geen GitHub-account voor nodig hebt; bewaart ook, apart en niet publiek, het mailadres van wie een antwoord wil (beheerpagina `/beheer`) |
-| `.github/ISSUE_TEMPLATE/feedback-{nl,fr,en}.yml` | hetzelfde formulier op GitHub zelf, één per taal, voor wie er wél een account heeft |
-| `gbfs/` | de gegenereerde feed + de officiële JSON Schemas |
-| `gbfs/index.html` | instappagina voor aggregatoren: instapadres, bestanden, wat de feed niet belooft |
-| `index.html` | doorverwijzing: de root naar de kaart |
-| `admin/index.html` | doorverwijzing: `/admin` naar de beheerpagina op de Worker |
-| `favicon.png`, `favicon-32.png` | het pictogram in het tabblad, op elke pagina van de site (512 px en 32 px) |
-| `BIJWERKEN.bat` | **dubbelklik hierop om alles bij te werken** (Windows) |
-| `scripts/bijwerken.py` | hetzelfde, vanaf de opdrachtregel: roept de vier scripts hieronder in de juiste volgorde aan |
-| `scripts/genereer_gbfs.py` | de bouwer: lijst wagens → feed (het ophalen bij de API gebeurt in de interne repo) |
-| `scripts/voorbeeld_vloot.json` | een verzonnen vloot om de bouwer zonder de interne repo te proberen |
-| `scripts/carrosserie.json` | handmatige lijst: personenwagen of bestelwagen, per model |
-| `scripts/districten.json` | handmatige lijst: contactadres per lokale groep |
-| `scripts/haal_stockfotos.py` | haalt één vrij gelicentieerde modelfoto per merk+model |
-| `scripts/haal_bereik.py` | zoekt het rijbereik van de elektrische modellen op → `map/bereik.json` |
-| `scripts/haal_ov.py` | haalt de Mobiscore op en telt het openbaar vervoer → `map/ov.json` |
-
 ## Documentatie
 
 | document | beantwoordt |
 |---|---|
-| [`BEDIENING.md`](BEDIENING.md) | **hoe bedien ik het gereedschap** — bijwerken, publiceren, hosten, per script wat je kunt bijstellen |
-| [`FUNCTIONEEL.md`](FUNCTIONEEL.md) | **wat doet de kaart** — wat een bezoeker ziet en kan, en waarom. Zonder code |
-| [`TECHNIEK.md`](TECHNIEK.md) | **hoe zit de kaart in elkaar** — datastroom, de talen, wat je waar moet aanpassen |
+| [`BEDIENING.md`](docs/BEDIENING.md) | **wat draait er vanzelf, en wanneer moet ik iets doen** — de planning, wat er op de beheerpagina opduikt, foto's en bereik bijstellen, hosten |
+| [`HANDMATIG.md`](docs/HANDMATIG.md) | **hoe werk ik zelf bij** — de scripts draaien, publiceren, de vlaggen, per script wat het doet |
+| [`FUNCTIONEEL.md`](docs/FUNCTIONEEL.md) | **wat doet de kaart** — wat een bezoeker ziet en kan, en waarom. Zonder code |
+| [`TECHNIEK.md`](docs/TECHNIEK.md) | **hoe zit de kaart in elkaar** — datastroom, de talen, wat je waar moet aanpassen |
 | [`feedback-worker/README.md`](feedback-worker/README.md) | **het meldformulier en de beheerpagina** — de Worker opzetten en instellen |
 
 > **Een deel van de documentatie is intern en wordt niet publiek gedeeld:** `SCOPE.md`
@@ -124,7 +100,7 @@ degapp.be (live vloot) ────────────────▶ kaart
 > Verwijzingen naar `SCOPE.md` en `FEEDSPEC.md` in de code slaan daarop.
 > Interne notities die niet in deze repo horen, staan in de map
 > `degage-deelautokaart-gbfs-private` naast deze map; "de interne notities" in de code en
-> in `TECHNIEK.md` slaan daarop.
+> in `docs/TECHNIEK.md` slaan daarop.
 
 ## Voor aggregatoren en partners
 
@@ -144,8 +120,34 @@ bestandsmaten kloppen dus altijd, ook na een verversing. Ze controleert ook of d
 die `gbfs.json` adverteert overeenkomen met waar de bestanden werkelijk staan, en
 waarschuwt als dat niet zo is — want auto-discovery volgt die URL's.
 
-De kaart zelf inbedden: zie [Hosting](BEDIENING.md#hosting) — de iframe heeft
+De kaart zelf inbedden: zie [Hosting](docs/BEDIENING.md#hosting) — de iframe heeft
 `allow="geolocation"` nodig.
+
+## Wat waar staat
+
+| pad | waarvoor |
+|---|---|
+| `map/index.html` | de kaartpagina: structuur en pictogrammen |
+| `map/index.css` | de opmaak van de kaart |
+| `map/index.js` | de logica van de kaart |
+| `map/taal/` | de teksten, één bestand per taal (`nl.js`, `fr.js`, `en.js`) |
+| `map/config.js` | instellingen zonder code: waar de kaart de Worker vindt |
+| `map/fotos/` | modelfoto's van Wikimedia Commons + `fotos.json` met licentie en auteur |
+| `feedback-worker/` | het tussenstuk dat een melding van de kaart als issue op GitHub zet, zodat je er geen GitHub-account voor nodig hebt; bewaart ook, apart en niet publiek, het mailadres van wie een antwoord wil (beheerpagina `/beheer`) |
+| `.github/ISSUE_TEMPLATE/feedback-{nl,fr,en}.yml` | hetzelfde formulier op GitHub zelf, één per taal, voor wie er wél een account heeft |
+| `gbfs/` | de gegenereerde feed + de officiële JSON Schemas |
+| `gbfs/index.html` | instappagina voor aggregatoren: instapadres, bestanden, wat de feed niet belooft |
+| `index.html` | doorverwijzing: de root naar de kaart |
+| `admin/index.html` | doorverwijzing: `/admin` naar de beheerpagina op de Worker |
+| `favicon.png`, `favicon-32.png` | het pictogram in het tabblad, op elke pagina van de site (512 px en 32 px) |
+| `scripts/bijwerken.py` | alles in één keer bijwerken, met de hand of in de geplande run: roept de vier scripts hieronder in de juiste volgorde aan |
+| `scripts/genereer_gbfs.py` | de bouwer: lijst wagens → feed (het ophalen bij de API gebeurt in de interne repo) |
+| `scripts/voorbeeld_vloot.json` | een verzonnen vloot om de bouwer zonder de interne repo te proberen |
+| `scripts/carrosserie.json` | handmatige lijst: personenwagen of bestelwagen, per model |
+| `scripts/districten.json` | handmatige lijst: contactadres per lokale groep |
+| `scripts/haal_stockfotos.py` | haalt één vrij gelicentieerde modelfoto per merk+model |
+| `scripts/haal_bereik.py` | zoekt het rijbereik van de elektrische modellen op → `map/bereik.json` |
+| `scripts/haal_ov.py` | haalt de Mobiscore op en telt het openbaar vervoer → `map/ov.json` |
 
 ---
 

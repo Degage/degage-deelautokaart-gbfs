@@ -8,7 +8,7 @@ waarom, staat in [`FUNCTIONEEL.md`](FUNCTIONEEL.md) — de regels achter de filt
 en de talen worden daar uitgelegd en hier niet herhaald. Het gaat ook niet over de feed:
 wat daarin staat leest een partner op `gbfs/index.html` en in de
 [GBFS-specificatie](https://github.com/MobilityData/gbfs). Voor het bedienen van het
-gereedschap is `BEDIENING.md` de plek; hoe alle onderdelen samenhangen staat in `README.md`.
+gereedschap zijn `BEDIENING.md` en `HANDMATIG.md` de plek; hoe alle onderdelen samenhangen staat in `README.md`.
 
 ---
 
@@ -281,7 +281,7 @@ Dat klinkt duur en is het niet: het gaat om een paar honderd markers, en de eenv
 "één plek die tekent" is meer waard dan het verschil.
 
 Filterwaarden worden **uit de data afgeleid, niet vastgelegd**. Duikt er in een volgende
-dump een achtste brandstof op, dan verschijnt die vanzelf in het filter. Alleen het label
+feed een achtste brandstof op, dan verschijnt die vanzelf in het filter. Alleen het label
 moet je bijwerken — zie "Iets wijzigen".
 
 ## 5. Het stationsmodel
@@ -289,7 +289,8 @@ moet je bijwerken — zie "Iets wijzigen".
 Een station is één uniek coördinaat, niet één adresrij. In de brondata heeft elke auto
 zijn eigen adresrij, ook waar twee auto's fysiek op hetzelfde punt staan; groeperen op
 adres zou die twee uit elkaar trekken. De feed lost dat op, de kaart erft het resultaat:
-**568 auto's op 565 stations**, drie stations dragen er twee.
+in de feed van 10-12-2026 stonden **591 auto's op 589 stations**, en twee stations
+droegen er twee.
 
 In de code zie je dat terug in `popupHtml()`: elke auto draagt zijn **eigen plaatsnaam**
 tussen haakjes achter zijn naam (op hetzelfde punt dus "Ledeberg" bij de ene en "Gent"
@@ -383,7 +384,7 @@ reeks om nooit te botsen als er ooit een echte Euro 7 komt. Deze afspraak leeft
 
 **Clusterbol.** `iconCreateFunction` telt `m.options.actief` over de kindermarkers, zodat de
 bol het aantal *passende* standplaatsen toont en niet het aantal markers dat er toevallig
-in zit. Anders zou een cluster "47" zeggen terwijl het paneel "12 van 568" meldt.
+in zit. Anders zou een cluster "47" zeggen terwijl het paneel "12 van 591" meldt.
 
 **Naamlabels.** De autonaam staat onder de pin zodra er hoogstens `NAMEN_MAX_IN_BEELD` (40)
 losse, passende pins in beeld staan, en altijd vanaf `NAAM_ZOOM` (14). `toonNamen()` telt
@@ -659,7 +660,7 @@ zonder hem aan iedereen te geven. De Worker meldt zich aan als **GitHub App** va
 organisatie: met de privésleutel van de app maakt hij zelf een token aan die een uur
 geldig is. Er is dus geen token die verloopt en die iemand moet vernieuwen, en de issues
 staan op naam van de app (`…[bot]`), niet van een persoon. Opzetten doe je één keer; dat
-staat in [`feedback-worker/README.md`](feedback-worker/README.md). Zonder `melden.url`
+staat in [`feedback-worker/README.md`](../feedback-worker/README.md). Zonder `melden.url`
 verandert er niets en blijft de knop een link.
 
 **Wat de bezoeker te zien krijgt**, in alle drie de talen: bovenaan in een gele kader dat
@@ -681,7 +682,7 @@ beheerders zien de adressen op `/beheer` van de Worker. Daar meld je je aan met 
 binnen mag wie schrijfrechten op de repo heeft. Een nachtelijke taak wist een adres 30
 dagen nadat zijn issue gesloten is. Lukt het bewaren niet, dan staat het issue er wel, en
 zegt het bedankscherm dat er geen antwoord per mail komt. Alles over de opzet staat in
-[`feedback-worker/README.md`](feedback-worker/README.md), stap 5.
+[`feedback-worker/README.md`](../feedback-worker/README.md), stap 5.
 
 **De knop naar de beheerpagina** op de kaart (`.beheer-knop`, onder de ⓘ) staat er alleen
 in de browser van een beheerder. De kaart kan de sessie van `/beheer` niet zien: dat

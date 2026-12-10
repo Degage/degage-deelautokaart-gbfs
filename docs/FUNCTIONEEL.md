@@ -37,7 +37,7 @@ zijn actueel. De soort auto, het contactadres, de foto's, het rijbereik en het o
 vervoer zijn bijgewerkt op 27 november 2026."*
 
 Lukt het live opvragen niet, dan toont de kaart gewoon dat bestand. Dan is heel het beeld
-van die datum, en staat ze wél naast de teller: *"577 auto's · bijgewerkt 31 juli 2026"*.
+van die datum, en staat ze wél naast de teller: *"591 auto's · bijgewerkt 10 december 2026"*.
 
 ## De live vloot: welke auto's er zijn
 
@@ -70,7 +70,7 @@ zelfs het merk niet, dan staat er in de popup een groen label **"Nieuwe auto"** 
 merk en model staan.
 
 **Het openbaar vervoer is de uitzondering**, want dat hangt aan de plek en niet aan de
-auto, en het wordt niet elke nacht maar af en toe met de hand bijgewerkt. Daarbij wordt
+auto, en het wordt niet elke nacht maar één keer per week bijgewerkt, op zondag. Daarbij wordt
 ook de live lijst opgevraagd, en voor elke plek waar een nieuwe of verhuisde auto staat,
 worden de Mobiscore en de afstand tot de dichtste halte en het dichtste station berekend.
 Een auto die pas ná die laatste OV-bijwerking verscheen of verhuisde, heeft nog geen
@@ -435,7 +435,7 @@ zie je allebei. Tussen groepen is het "en" — een bestelwagen op diesel moet aa
 voldoen. De toebehoren zijn de uitzondering: daar geldt ook binnen de groep "en", want
 "met trekhaak én fietsdrager" is wat je bedoelt als je die twee aanvinkt.
 
-De teller bovenaan zegt hoeveel er overblijven: *"12 van 568 auto's"*. Blijft er niets
+De teller bovenaan zegt hoeveel er overblijven: *"12 van 591 auto's"*. Blijft er niets
 over, dan staat dat er ook. Zodra er iets te wissen valt, verschijnt rechts naast die teller
 — onder de minimaliseerknop — een trechter met een kruisje: **"Filters wissen"**. Zijn
 plaats blijft ook leeg bewaard als er niets te wissen valt, zodat er niets verspringt.
