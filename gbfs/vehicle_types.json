@@ -1,9 +1,22 @@
 {
-  "last_updated": "2026-11-29T00:00:00+01:00",
+  "last_updated": "2026-12-10T00:00:00+01:00",
   "ttl": 86400,
   "version": "3.0",
   "data": {
     "vehicle_types": [
+      {
+        "vehicle_type_id": "car-combustion-5",
+        "form_factor": "car",
+        "propulsion_type": "combustion",
+        "max_range_meters": 400000,
+        "name": [
+          {
+            "text": "Benzine of gas, 5 zitplaatsen",
+            "language": "nl"
+          }
+        ],
+        "rider_capacity": 5
+      },
       {
         "vehicle_type_id": "car-combustion-passenger-2",
         "form_factor": "car",
@@ -289,6 +302,19 @@
           }
         ],
         "rider_capacity": 9
+      },
+      {
+        "vehicle_type_id": "car-electric-5",
+        "form_factor": "car",
+        "propulsion_type": "electric",
+        "max_range_meters": 100000,
+        "name": [
+          {
+            "text": "Elektrisch, 5 zitplaatsen",
+            "language": "nl"
+          }
+        ],
+        "rider_capacity": 5
       },
       {
         "vehicle_type_id": "car-electric-passenger-4",

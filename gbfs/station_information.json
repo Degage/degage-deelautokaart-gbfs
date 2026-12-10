@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T00:00:00+01:00",
+  "last_updated": "2026-12-10T00:00:00+01:00",
   "ttl": 86400,
   "version": "3.0",
   "data": {
@@ -678,6 +678,19 @@
         "lat": 51.052392,
         "lon": 3.702546,
         "post_code": "9000",
+        "is_virtual_station": true
+      },
+      {
+        "station_id": "st-bnmgvgxdbgxz",
+        "name": [
+          {
+            "text": "BlackJack",
+            "language": "nl"
+          }
+        ],
+        "lat": 51.086137,
+        "lon": 3.774205,
+        "post_code": "9041",
         "is_virtual_station": true
       },
       {
@@ -2423,19 +2436,6 @@
         "is_virtual_station": true
       },
       {
-        "station_id": "st-wwxlamdjhebv",
-        "name": [
-          {
-            "text": "Fiesta",
-            "language": "nl"
-          }
-        ],
-        "lat": 51.03068,
-        "lon": 3.728697,
-        "post_code": "9000",
-        "is_virtual_station": true
-      },
-      {
         "station_id": "st-gcbkeoltqebo",
         "name": [
           {
@@ -2797,6 +2797,19 @@
         "lat": 51.208511,
         "lon": 3.2113,
         "post_code": "8200",
+        "is_virtual_station": true
+      },
+      {
+        "station_id": "st-venujyzectxr",
+        "name": [
+          {
+            "text": "GOCAR",
+            "language": "nl"
+          }
+        ],
+        "lat": 51.217986,
+        "lon": 2.915295,
+        "post_code": "8400",
         "is_virtual_station": true
       },
       {
@@ -3437,6 +3450,19 @@
         "is_virtual_station": true
       },
       {
+        "station_id": "st-mhxxeanbnywz",
+        "name": [
+          {
+            "text": "KardinaalTiegie",
+            "language": "nl"
+          }
+        ],
+        "lat": 51.035212,
+        "lon": 3.743947,
+        "post_code": "9050",
+        "is_virtual_station": true
+      },
+      {
         "station_id": "st-oczpsytoyoqf",
         "name": [
           {
@@ -3486,6 +3512,19 @@
         "lat": 51.062589,
         "lon": 3.751404,
         "post_code": "9040",
+        "is_virtual_station": true
+      },
+      {
+        "station_id": "st-cthxdapzggve",
+        "name": [
+          {
+            "text": "Kelly",
+            "language": "nl"
+          }
+        ],
+        "lat": 51.103087,
+        "lon": 3.761288,
+        "post_code": "9041",
         "is_virtual_station": true
       },
       {
@@ -4672,6 +4711,19 @@
         "is_virtual_station": true
       },
       {
+        "station_id": "st-xadgfemgcfan",
+        "name": [
+          {
+            "text": "Nikita",
+            "language": "nl"
+          }
+        ],
+        "lat": 51.188793,
+        "lon": 3.244574,
+        "post_code": "8310",
+        "is_virtual_station": true
+      },
+      {
         "station_id": "st-jzagxsrftlar",
         "name": [
           {
@@ -4708,6 +4760,19 @@
         "lat": 51.006657,
         "lon": 3.76344,
         "post_code": "9820",
+        "is_virtual_station": true
+      },
+      {
+        "station_id": "st-eepxhhxivuda",
+        "name": [
+          {
+            "text": "NiYaLimobiel",
+            "language": "nl"
+          }
+        ],
+        "lat": 51.027173,
+        "lon": 4.534201,
+        "post_code": "2820",
         "is_virtual_station": true
       },
       {
@@ -5072,6 +5137,19 @@
         "lat": 51.091324,
         "lon": 3.711424,
         "post_code": "9032",
+        "is_virtual_station": true
+      },
+      {
+        "station_id": "st-uikjcdajbqxn",
+        "name": [
+          {
+            "text": "Panda3000",
+            "language": "nl"
+          }
+        ],
+        "lat": 50.884241,
+        "lon": 4.694306,
+        "post_code": "3000",
         "is_virtual_station": true
       },
       {
@@ -6284,6 +6362,19 @@
         "is_virtual_station": true
       },
       {
+        "station_id": "st-jdvgwvsylnys",
+        "name": [
+          {
+            "text": "Stafke",
+            "language": "nl"
+          }
+        ],
+        "lat": 51.068652,
+        "lon": 3.751538,
+        "post_code": "9040",
+        "is_virtual_station": true
+      },
+      {
         "station_id": "st-ixfgcasnvvak",
         "name": [
           {
@@ -6436,19 +6527,6 @@
         ],
         "lat": 51.04433,
         "lon": 3.754887,
-        "post_code": "9050",
-        "is_virtual_station": true
-      },
-      {
-        "station_id": "st-dzujrbsqzsqu",
-        "name": [
-          {
-            "text": "TheEmeraldQueen",
-            "language": "nl"
-          }
-        ],
-        "lat": 51.030337,
-        "lon": 3.770713,
         "post_code": "9050",
         "is_virtual_station": true
       },
@@ -6775,6 +6853,19 @@
         "lat": 50.874343,
         "lon": 4.32496,
         "post_code": "1090",
+        "is_virtual_station": true
+      },
+      {
+        "station_id": "st-zgfenjghvmim",
+        "name": [
+          {
+            "text": "Twixie",
+            "language": "nl"
+          }
+        ],
+        "lat": 51.226874,
+        "lon": 4.419709,
+        "post_code": "2060",
         "is_virtual_station": true
       },
       {
@@ -7529,19 +7620,6 @@
         "lat": 51.222862,
         "lon": 4.274558,
         "post_code": "9120",
-        "is_virtual_station": true
-      },
-      {
-        "station_id": "st-tdxgehfxvxoq",
-        "name": [
-          {
-            "text": "ZoeZevenbunder",
-            "language": "nl"
-          }
-        ],
-        "lat": 51.221715,
-        "lon": 4.542617,
-        "post_code": "2110",
         "is_virtual_station": true
       },
       {

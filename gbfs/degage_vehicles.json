@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T00:00:00+01:00",
+  "last_updated": "2026-12-10T00:00:00+01:00",
   "ttl": 86400,
   "version": "1.0",
   "toelichting": [
@@ -1102,6 +1102,26 @@
         "postcode": "9000",
         "district": "Gent - Watersportbaan Ekkergem",
         "contact": "gent.watersportbaan-ekkergem@degage.be"
+      },
+      {
+        "station_id": "st-bnmgvgxdbgxz",
+        "vehicle_type_id": "car-electric-5",
+        "naam": "BlackJack",
+        "merk": "Jaecoo",
+        "model": "5 EV Exclusive",
+        "brandstof": "elektrisch",
+        "zitplaatsen": 5,
+        "versnellingsbak": "automatisch",
+        "bouwjaar": 2026,
+        "klasse": "A",
+        "toebehoren": {
+          "gps": true,
+          "huisdieren": true
+        },
+        "plaats": "Oostakker",
+        "postcode": "9041",
+        "district": "Gent - Oostakker",
+        "contact": "gent.oostakker@degage.be"
       },
       {
         "station_id": "st-mivbrhdwfdbg",
@@ -3506,7 +3526,9 @@
         "versnellingsbak": "automatisch",
         "bouwjaar": 2022,
         "klasse": "A",
-        "toebehoren": {},
+        "toebehoren": {
+          "kinderzitje": true
+        },
         "plaats": "Gent",
         "postcode": "9000",
         "district": "Gent - Brugse Poort",
@@ -3684,7 +3706,10 @@
         "bouwjaar": 2015,
         "klasse": "A",
         "euronorm": "Euro 5",
-        "toebehoren": {},
+        "toebehoren": {
+          "huisdieren": true,
+          "leren_autorijden": true
+        },
         "plaats": "Gentbrugge",
         "postcode": "9050",
         "district": "Gent - Gentbrugge",
@@ -3810,6 +3835,7 @@
         "euronorm": "Euro 5",
         "toebehoren": {
           "gps": true,
+          "trekhaak": true,
           "huisdieren": true,
           "kinderzitje": true,
           "leren_autorijden": true
@@ -3938,25 +3964,6 @@
         "toebehoren": {},
         "plaats": "Deerlijk",
         "postcode": "8540",
-        "district": "Kortrijk",
-        "contact": "kortrijk@degage.be"
-      },
-      {
-        "station_id": "st-wwxlamdjhebv",
-        "vehicle_type_id": "car-combustion-passenger-5",
-        "naam": "Fiesta",
-        "merk": "Ford",
-        "model": "Fiesta",
-        "carrosserie": "Personenwagen",
-        "brandstof": "benzine",
-        "zitplaatsen": 5,
-        "versnellingsbak": "manueel",
-        "bouwjaar": 2018,
-        "klasse": "A",
-        "euronorm": "Euro 6",
-        "toebehoren": {},
-        "plaats": "Gent",
-        "postcode": "9000",
         "district": "Kortrijk",
         "contact": "kortrijk@degage.be"
       },
@@ -4544,6 +4551,25 @@
         "postcode": "8200",
         "district": "Brugge-Oostkamp",
         "contact": "brugge@degage.be"
+      },
+      {
+        "station_id": "st-venujyzectxr",
+        "vehicle_type_id": "car-combustion-van-5",
+        "naam": "GOCAR",
+        "merk": "Renault",
+        "model": "Kangoo",
+        "carrosserie": "Bestelwagen",
+        "brandstof": "benzine",
+        "zitplaatsen": 5,
+        "versnellingsbak": "manueel",
+        "bouwjaar": 2019,
+        "klasse": "A",
+        "euronorm": "Euro 6",
+        "toebehoren": {},
+        "plaats": "Oostende",
+        "postcode": "8400",
+        "district": "Oostende",
+        "contact": "oostende@degage.be"
       },
       {
         "station_id": "st-aorwwipglwpu",
@@ -5589,6 +5615,28 @@
         "contact": "gent.brugsepoortrooigem@degage.be"
       },
       {
+        "station_id": "st-mhxxeanbnywz",
+        "vehicle_type_id": "car-combustion-passenger-5",
+        "naam": "KardinaalTiegie",
+        "merk": "Citroën",
+        "model": "C3",
+        "carrosserie": "Personenwagen",
+        "brandstof": "benzine",
+        "zitplaatsen": 5,
+        "versnellingsbak": "automatisch",
+        "bouwjaar": 2019,
+        "klasse": "A",
+        "euronorm": "Euro 6",
+        "toebehoren": {
+          "gps": true,
+          "huisdieren": true
+        },
+        "plaats": "Ledeberg",
+        "postcode": "9050",
+        "district": "Gent - Ledeberg",
+        "contact": "gent.oud-gentbrugge@degage.be"
+      },
+      {
         "station_id": "st-oczpsytoyoqf",
         "vehicle_type_id": "car-combustion-van-5",
         "naam": "Karekiet",
@@ -5671,6 +5719,25 @@
         "postcode": "9040",
         "district": "Dégage Sint-Amandsberg",
         "contact": "gent.sint-amandsberg@degage.be"
+      },
+      {
+        "station_id": "st-cthxdapzggve",
+        "vehicle_type_id": "car-combustion-passenger-5",
+        "naam": "Kelly",
+        "merk": "Volvo",
+        "model": "V40",
+        "carrosserie": "Personenwagen",
+        "brandstof": "benzine",
+        "zitplaatsen": 5,
+        "versnellingsbak": "automatisch",
+        "bouwjaar": 2019,
+        "klasse": "A",
+        "euronorm": "Euro 6",
+        "toebehoren": {},
+        "plaats": "Oostakker",
+        "postcode": "9041",
+        "district": "Gent - Oostakker",
+        "contact": "gent.oostakker@degage.be"
       },
       {
         "station_id": "st-grhxblnkxryz",
@@ -7208,9 +7275,7 @@
         "bouwjaar": 2019,
         "klasse": "A",
         "euronorm": "Euro 6",
-        "toebehoren": {
-          "kinderzitje": true
-        },
+        "toebehoren": {},
         "plaats": "Gent",
         "postcode": "9000",
         "district": "Gent - Watersportbaan Ekkergem",
@@ -7591,6 +7656,25 @@
         "contact": "gent.wondelgem@degage.be"
       },
       {
+        "station_id": "st-xadgfemgcfan",
+        "vehicle_type_id": "car-combustion-passenger-5",
+        "naam": "Nikita",
+        "merk": "Peugeot",
+        "model": "208",
+        "carrosserie": "Personenwagen",
+        "brandstof": "benzine",
+        "zitplaatsen": 5,
+        "versnellingsbak": "manueel",
+        "bouwjaar": 2014,
+        "klasse": "A",
+        "euronorm": "Euro 5",
+        "toebehoren": {},
+        "plaats": "Assebroek-Brugge",
+        "postcode": "8310",
+        "district": "Brugge-Oostkamp",
+        "contact": "brugge@degage.be"
+      },
+      {
         "station_id": "st-jzagxsrftlar",
         "vehicle_type_id": "car-electric-passenger-5",
         "naam": "Nikola",
@@ -7651,6 +7735,24 @@
         "postcode": "9820",
         "district": "Merelbeke",
         "contact": "merelbeke@degage.be"
+      },
+      {
+        "station_id": "st-eepxhhxivuda",
+        "vehicle_type_id": "car-combustion-5",
+        "naam": "NiYaLimobiel",
+        "merk": "Opel",
+        "model": "Grandland x",
+        "brandstof": "benzine",
+        "zitplaatsen": 5,
+        "versnellingsbak": "manueel",
+        "bouwjaar": 2018,
+        "klasse": "A",
+        "euronorm": "Euro 6",
+        "toebehoren": {},
+        "plaats": "Bonheiden",
+        "postcode": "2820",
+        "district": "Mechelen",
+        "contact": "mechelen@degage.be"
       },
       {
         "station_id": "st-gjahjdfubxkx",
@@ -8245,6 +8347,25 @@
         "postcode": "9032",
         "district": "Gent - Wondelgem",
         "contact": "gent.wondelgem@degage.be"
+      },
+      {
+        "station_id": "st-uikjcdajbqxn",
+        "vehicle_type_id": "car-combustion-passenger-4",
+        "naam": "Panda3000",
+        "merk": "Fiat",
+        "model": "Panda",
+        "carrosserie": "Personenwagen",
+        "brandstof": "benzine",
+        "zitplaatsen": 4,
+        "versnellingsbak": "manueel",
+        "bouwjaar": 2019,
+        "klasse": "A",
+        "euronorm": "Euro 6",
+        "toebehoren": {},
+        "plaats": "Leuven",
+        "postcode": "3000",
+        "district": "Leuven",
+        "contact": "leuven@degage.be"
       },
       {
         "station_id": "st-tfbpdolppeqs",
@@ -10037,9 +10158,7 @@
         "versnellingsbak": "automatisch",
         "bouwjaar": 2023,
         "klasse": "A",
-        "toebehoren": {
-          "kinderzitje": true
-        },
+        "toebehoren": {},
         "plaats": "Sint-Andries",
         "postcode": "8200",
         "district": "Brugge-Oostkamp",
@@ -10205,6 +10324,27 @@
         "postcode": "9040",
         "district": "Gent - Oostakker",
         "contact": "gent.oostakker@degage.be"
+      },
+      {
+        "station_id": "st-jdvgwvsylnys",
+        "vehicle_type_id": "car-combustion-passenger-5",
+        "naam": "Stafke",
+        "merk": "Kia",
+        "model": "Ceed",
+        "carrosserie": "Personenwagen",
+        "brandstof": "benzine",
+        "zitplaatsen": 5,
+        "versnellingsbak": "manueel",
+        "bouwjaar": 2019,
+        "klasse": "A",
+        "euronorm": "Euro 6",
+        "toebehoren": {
+          "trekhaak": true
+        },
+        "plaats": "Sint-Amandsberg",
+        "postcode": "9040",
+        "district": "Dégage Sint-Amandsberg",
+        "contact": "gent.sint-amandsberg@degage.be"
       },
       {
         "station_id": "st-ixfgcasnvvak",
@@ -10458,25 +10598,6 @@
         "postcode": "9050",
         "district": "Gent - Oud-Gentbrugge",
         "contact": "gent.oud-gentbrugge@degage.be"
-      },
-      {
-        "station_id": "st-dzujrbsqzsqu",
-        "vehicle_type_id": "car-combustion-passenger-5",
-        "naam": "TheEmeraldQueen",
-        "merk": "Peugeot",
-        "model": "2008",
-        "carrosserie": "Personenwagen",
-        "brandstof": "benzine",
-        "zitplaatsen": 5,
-        "versnellingsbak": "manueel",
-        "bouwjaar": 2017,
-        "klasse": "A",
-        "euronorm": "Euro 6",
-        "toebehoren": {},
-        "plaats": "Gentbrugge",
-        "postcode": "9050",
-        "district": "Gent - Moscou-Vogelhoek",
-        "contact": "gent.moscou-vogelhoek@degage.be"
       },
       {
         "station_id": "st-diqodufvlcle",
@@ -11005,6 +11126,25 @@
         "postcode": "1090",
         "district": "Brussel",
         "contact": "info@degage.be"
+      },
+      {
+        "station_id": "st-zgfenjghvmim",
+        "vehicle_type_id": "car-combustion-passenger-5",
+        "naam": "Twixie",
+        "merk": "Hyundai",
+        "model": "I10",
+        "carrosserie": "Personenwagen",
+        "brandstof": "benzine",
+        "zitplaatsen": 5,
+        "versnellingsbak": "manueel",
+        "bouwjaar": 2019,
+        "klasse": "A",
+        "euronorm": "Euro 6",
+        "toebehoren": {},
+        "plaats": "Antwerpen",
+        "postcode": "2060",
+        "district": "Dégage Antwerpen",
+        "contact": "antwerpen@degage.be"
       },
       {
         "station_id": "st-tvvxrdsjbfld",
@@ -12228,28 +12368,6 @@
         "postcode": "9120",
         "district": "Beveren",
         "contact": "melsele@degage.be"
-      },
-      {
-        "station_id": "st-tdxgehfxvxoq",
-        "vehicle_type_id": "car-electric-passenger-5",
-        "naam": "ZoeZevenbunder",
-        "merk": "Renault",
-        "model": "Zoe",
-        "carrosserie": "Personenwagen",
-        "brandstof": "elektrisch",
-        "zitplaatsen": 5,
-        "versnellingsbak": "automatisch",
-        "bouwjaar": 2016,
-        "klasse": "A",
-        "toebehoren": {
-          "gps": true,
-          "kinderzitje": true,
-          "leren_autorijden": true
-        },
-        "plaats": "Wijnegem",
-        "postcode": "2110",
-        "district": "Dégage Antwerpen",
-        "contact": "antwerpen@degage.be"
       },
       {
         "station_id": "st-wmpbbtlaemvo",

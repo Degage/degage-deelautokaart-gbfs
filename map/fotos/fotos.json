@@ -1,5 +1,5 @@
 {
-  "bijgewerkt": "2026-11-27",
+  "bijgewerkt": "2026-12-10",
   "bron": "Wikimedia Commons",
   "fotos": {
     "Alfa Romeo|Giulia": {
@@ -1258,6 +1258,21 @@
       "titel": "File:Hyundai ix20 1.4 Classic – Frontansicht, 13. Juni 2011, Heiligenhaus.jpg",
       "verhouding": 1.556
     },
+    "Jaecoo|5 EV Exclusive": {
+      "auteur": "Retired electrician",
+      "bestand": "jaecoo-5-ev-exclusive.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Moscow,_rental_Delimobil_Jaecoo_J7_(5).jpg",
+      "categorieen": [
+        "Category:Automobiles in Moscow photographed in 2025",
+        "Category:Delimobil in Moscow",
+        "Category:Jaecoo 7",
+        "Category:Jaecoo automobiles in Moscow"
+      ],
+      "gezocht_op": "5",
+      "licentie": "CC0",
+      "titel": "File:Moscow, rental Delimobil Jaecoo J7 (5).jpg",
+      "verhouding": 1.503
+    },
     "Kia|Cee'd": {
       "auteur": "M 93",
       "bestand": "kia-cee-d.jpg",
@@ -1844,6 +1859,21 @@
       "titel": "File:Opel Crossland X 1.2T Innovation 2019 (46758321811).jpg",
       "verhouding": 1.667
     },
+    "Opel|Grandland x": {
+      "auteur": "Retired electrician",
+      "bestand": "opel-grandland-x.jpg",
+      "bronpagina": "https://commons.wikimedia.org/wiki/File:Moscow,_Opel_Grandland_X,_June_2026_01.jpg",
+      "categorieen": [
+        "Category:Automobiles in Moscow photographed in 2026",
+        "Category:Blue Opel SUVs",
+        "Category:Opel Grandland X",
+        "Category:Opel automobiles in Moscow"
+      ],
+      "gezocht_op": "Grandland x",
+      "licentie": "CC0",
+      "titel": "File:Moscow, Opel Grandland X, June 2026 01.jpg",
+      "verhouding": 1.407
+    },
     "Opel|Insignia Grand Sport": {
       "auteur": "Matti Blume",
       "bestand": "opel-insignia-grand-sport.jpg",
@@ -2019,22 +2049,6 @@
       "licentie": "CC BY-SA 4.0",
       "titel": "File:2018 Peugeot 108 Collection 1.0 Front (1).jpg",
       "verhouding": 1.646
-    },
-    "Peugeot|2008": {
-      "auteur": "M 93",
-      "bestand": "peugeot-2008.jpg",
-      "bronpagina": "https://commons.wikimedia.org/wiki/File:Peugeot_2008_82_VTi_Access_%E2%80%93_Frontansicht,_28._Mai_2014,_D%C3%BCsseldorf.jpg",
-      "categorieen": [
-        "Category:Information field template with formatting",
-        "Category:Peugeot 2008 A",
-        "Category:Self-published work",
-        "Category:Taken with Nikon Coolpix P7000",
-        "Category:White Peugeot SUVs"
-      ],
-      "gezocht_op": "Peugeot 2008 A",
-      "licentie": "CC BY-SA 3.0 de",
-      "titel": "File:Peugeot 2008 82 VTi Access – Frontansicht, 28. Mai 2014, Düsseldorf.jpg",
-      "verhouding": 1.681
     },
     "Peugeot|2008 active pack automatic": {
       "auteur": "Cutlass",
