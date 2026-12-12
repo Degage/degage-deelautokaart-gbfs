@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T00:00:00+01:00",
+  "last_updated": "2026-12-12T00:00:00+01:00",
   "ttl": 86400,
   "version": "1.0",
   "toelichting": [
@@ -1105,10 +1105,11 @@
       },
       {
         "station_id": "st-bnmgvgxdbgxz",
-        "vehicle_type_id": "car-electric-5-jaecoo-5-ev-exclusive-automatic-nav",
+        "vehicle_type_id": "car-electric-passenger-5-jaecoo-5-ev-exclusive-automatic-nav",
         "naam": "BlackJack",
         "merk": "Jaecoo",
         "model": "5 EV Exclusive",
+        "carrosserie": "Personenwagen",
         "brandstof": "elektrisch",
         "zitplaatsen": 5,
         "versnellingsbak": "automatisch",
@@ -7738,10 +7739,11 @@
       },
       {
         "station_id": "st-eepxhhxivuda",
-        "vehicle_type_id": "car-combustion-5-opel-grandland-x-manual",
+        "vehicle_type_id": "car-combustion-passenger-5-opel-grandland-x-manual",
         "naam": "NiYaLimobiel",
         "merk": "Opel",
         "model": "Grandland x",
+        "carrosserie": "Personenwagen",
         "brandstof": "benzine",
         "zitplaatsen": 5,
         "versnellingsbak": "manueel",

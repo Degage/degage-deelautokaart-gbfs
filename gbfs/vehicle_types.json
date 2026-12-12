@@ -1,77 +1,9 @@
 {
-  "last_updated": "2026-12-10T00:00:00+01:00",
+  "last_updated": "2026-12-12T00:00:00+01:00",
   "ttl": 86400,
   "version": "3.0",
   "data": {
     "vehicle_types": [
-      {
-        "vehicle_type_id": "car-combustion-5-opel-grandland-x-manual",
-        "form_factor": "car",
-        "rider_capacity": 5,
-        "propulsion_type": "combustion",
-        "max_range_meters": 400000,
-        "name": [
-          {
-            "text": "Opel Grandland x",
-            "language": "nl"
-          },
-          {
-            "text": "Opel Grandland x",
-            "language": "fr"
-          },
-          {
-            "text": "Opel Grandland x",
-            "language": "en"
-          }
-        ],
-        "vehicle_accessories": [
-          "manual"
-        ],
-        "make": [
-          {
-            "text": "Opel",
-            "language": "nl"
-          },
-          {
-            "text": "Opel",
-            "language": "fr"
-          },
-          {
-            "text": "Opel",
-            "language": "en"
-          }
-        ],
-        "model": [
-          {
-            "text": "Grandland x",
-            "language": "nl"
-          },
-          {
-            "text": "Grandland x",
-            "language": "fr"
-          },
-          {
-            "text": "Grandland x",
-            "language": "en"
-          }
-        ],
-        "description": [
-          {
-            "text": "Benzine of gas, 5 zitplaatsen, manuele versnellingsbak",
-            "language": "nl"
-          },
-          {
-            "text": "Essence ou gaz, 5 places, boîte manuelle",
-            "language": "fr"
-          },
-          {
-            "text": "Petrol or gas, 5 seats, manual gearbox",
-            "language": "en"
-          }
-        ],
-        "wheel_count": 4,
-        "return_constraint": "roundtrip_station"
-      },
       {
         "vehicle_type_id": "car-combustion-passenger-2-mercedes-benz-a-170-manual",
         "form_factor": "car",
@@ -8530,6 +8462,74 @@
           },
           {
             "text": "Crossland X",
+            "language": "en"
+          }
+        ],
+        "description": [
+          {
+            "text": "Personenwagen, benzine of gas, 5 zitplaatsen, manuele versnellingsbak",
+            "language": "nl"
+          },
+          {
+            "text": "Voiture, essence ou gaz, 5 places, boîte manuelle",
+            "language": "fr"
+          },
+          {
+            "text": "Passenger car, petrol or gas, 5 seats, manual gearbox",
+            "language": "en"
+          }
+        ],
+        "wheel_count": 4,
+        "return_constraint": "roundtrip_station"
+      },
+      {
+        "vehicle_type_id": "car-combustion-passenger-5-opel-grandland-x-manual",
+        "form_factor": "car",
+        "rider_capacity": 5,
+        "propulsion_type": "combustion",
+        "max_range_meters": 400000,
+        "name": [
+          {
+            "text": "Opel Grandland x",
+            "language": "nl"
+          },
+          {
+            "text": "Opel Grandland x",
+            "language": "fr"
+          },
+          {
+            "text": "Opel Grandland x",
+            "language": "en"
+          }
+        ],
+        "vehicle_accessories": [
+          "manual"
+        ],
+        "make": [
+          {
+            "text": "Opel",
+            "language": "nl"
+          },
+          {
+            "text": "Opel",
+            "language": "fr"
+          },
+          {
+            "text": "Opel",
+            "language": "en"
+          }
+        ],
+        "model": [
+          {
+            "text": "Grandland x",
+            "language": "nl"
+          },
+          {
+            "text": "Grandland x",
+            "language": "fr"
+          },
+          {
+            "text": "Grandland x",
             "language": "en"
           }
         ],
@@ -23683,75 +23683,6 @@
         "return_constraint": "roundtrip_station"
       },
       {
-        "vehicle_type_id": "car-electric-5-jaecoo-5-ev-exclusive-automatic-nav",
-        "form_factor": "car",
-        "rider_capacity": 5,
-        "propulsion_type": "electric",
-        "max_range_meters": 100000,
-        "name": [
-          {
-            "text": "Jaecoo 5 EV Exclusive",
-            "language": "nl"
-          },
-          {
-            "text": "Jaecoo 5 EV Exclusive",
-            "language": "fr"
-          },
-          {
-            "text": "Jaecoo 5 EV Exclusive",
-            "language": "en"
-          }
-        ],
-        "vehicle_accessories": [
-          "automatic",
-          "navigation"
-        ],
-        "make": [
-          {
-            "text": "Jaecoo",
-            "language": "nl"
-          },
-          {
-            "text": "Jaecoo",
-            "language": "fr"
-          },
-          {
-            "text": "Jaecoo",
-            "language": "en"
-          }
-        ],
-        "model": [
-          {
-            "text": "5 EV Exclusive",
-            "language": "nl"
-          },
-          {
-            "text": "5 EV Exclusive",
-            "language": "fr"
-          },
-          {
-            "text": "5 EV Exclusive",
-            "language": "en"
-          }
-        ],
-        "description": [
-          {
-            "text": "Elektrisch, 5 zitplaatsen, automatische versnellingsbak, met gps",
-            "language": "nl"
-          },
-          {
-            "text": "Électrique, 5 places, boîte automatique, avec GPS",
-            "language": "fr"
-          },
-          {
-            "text": "Electric, 5 seats, automatic gearbox, with GPS",
-            "language": "en"
-          }
-        ],
-        "wheel_count": 4,
-        "return_constraint": "roundtrip_station"
-      },
-      {
         "vehicle_type_id": "car-electric-passenger-4-dacia-spring-automatic",
         "form_factor": "car",
         "rider_capacity": 4,
@@ -24414,6 +24345,75 @@
           },
           {
             "text": "Kona Kauai",
+            "language": "en"
+          }
+        ],
+        "description": [
+          {
+            "text": "Personenwagen, elektrisch, 5 zitplaatsen, automatische versnellingsbak, met gps",
+            "language": "nl"
+          },
+          {
+            "text": "Voiture, électrique, 5 places, boîte automatique, avec GPS",
+            "language": "fr"
+          },
+          {
+            "text": "Passenger car, electric, 5 seats, automatic gearbox, with GPS",
+            "language": "en"
+          }
+        ],
+        "wheel_count": 4,
+        "return_constraint": "roundtrip_station"
+      },
+      {
+        "vehicle_type_id": "car-electric-passenger-5-jaecoo-5-ev-exclusive-automatic-nav",
+        "form_factor": "car",
+        "rider_capacity": 5,
+        "propulsion_type": "electric",
+        "max_range_meters": 100000,
+        "name": [
+          {
+            "text": "Jaecoo 5 EV Exclusive",
+            "language": "nl"
+          },
+          {
+            "text": "Jaecoo 5 EV Exclusive",
+            "language": "fr"
+          },
+          {
+            "text": "Jaecoo 5 EV Exclusive",
+            "language": "en"
+          }
+        ],
+        "vehicle_accessories": [
+          "automatic",
+          "navigation"
+        ],
+        "make": [
+          {
+            "text": "Jaecoo",
+            "language": "nl"
+          },
+          {
+            "text": "Jaecoo",
+            "language": "fr"
+          },
+          {
+            "text": "Jaecoo",
+            "language": "en"
+          }
+        ],
+        "model": [
+          {
+            "text": "5 EV Exclusive",
+            "language": "nl"
+          },
+          {
+            "text": "5 EV Exclusive",
+            "language": "fr"
+          },
+          {
+            "text": "5 EV Exclusive",
             "language": "en"
           }
         ],

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T00:00:00+01:00",
+  "last_updated": "2026-12-12T00:00:00+01:00",
   "ttl": 86400,
   "version": "3.0",
   "data": {
@@ -16,7 +16,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-kmdhoxrvjzlt",
@@ -30,7 +30,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-kwvhafwrhuac",
@@ -44,7 +44,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ofapcuostneg",
@@ -58,7 +58,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nngocmwasrjo",
@@ -72,7 +72,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-btrhuoyuqoka",
@@ -86,7 +86,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ealnshqoraph",
@@ -100,7 +100,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vtmzudhjklnu",
@@ -114,7 +114,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-twgoiuhmjqzi",
@@ -128,7 +128,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fvcysmoltffz",
@@ -142,7 +142,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-yomztbjvadqo",
@@ -156,7 +156,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wunaxakbijbg",
@@ -170,7 +170,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ntkqjtnictuj",
@@ -184,7 +184,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qrknwahtopkh",
@@ -198,7 +198,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-defroyqozhyg",
@@ -212,7 +212,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cpuhrfbhaxtr",
@@ -226,7 +226,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-dfyuxzgamtuo",
@@ -240,7 +240,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fcagemfjjxlw",
@@ -254,7 +254,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ktjnyoiurbtj",
@@ -268,7 +268,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mixnsoeuzuec",
@@ -282,7 +282,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zpzkrubnhnrh",
@@ -296,7 +296,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-dihwymrwvuev",
@@ -310,7 +310,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cpnbbojkmehp",
@@ -324,7 +324,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ptpblszgvmzf",
@@ -338,7 +338,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cabfjxifuqmk",
@@ -352,7 +352,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wdvuimsxwmzp",
@@ -366,7 +366,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-flhlwrnuiheq",
@@ -380,7 +380,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-aqxtfblwuonq",
@@ -394,7 +394,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ikjqpyywitfv",
@@ -408,7 +408,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pldrmfmsndwq",
@@ -422,7 +422,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-chiphgylezrw",
@@ -436,7 +436,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gcmpbsgilxzd",
@@ -450,7 +450,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nsfrdsdwptha",
@@ -464,7 +464,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-kzxxzvkjkfmj",
@@ -478,7 +478,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vawdwffahftf",
@@ -492,7 +492,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-stzcmezmvces",
@@ -506,7 +506,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-slxspwjtyjxb",
@@ -520,7 +520,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rxslcdeoxulx",
@@ -534,7 +534,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-adffqdgqhtjb",
@@ -548,7 +548,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nsbdmunlbhjj",
@@ -562,7 +562,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hzdcmbfaowcc",
@@ -576,7 +576,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mrimuqcafuwp",
@@ -590,7 +590,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-kylvijbabtua",
@@ -604,7 +604,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tsuglkyjcgii",
@@ -618,7 +618,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-korbzcnonigc",
@@ -632,7 +632,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-costmxlocykk",
@@ -646,7 +646,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qznaydrfhhvf",
@@ -660,7 +660,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rblptqksvwjy",
@@ -674,7 +674,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-snwynrybpvpu",
@@ -688,7 +688,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tdtiprdxnmbn",
@@ -702,7 +702,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vmaexjsgahoo",
@@ -716,7 +716,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-spnojeehpgaf",
@@ -730,21 +730,21 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-bnmgvgxdbgxz",
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-electric-5-jaecoo-5-ev-exclusive-automatic-nav",
+            "vehicle_type_id": "car-electric-passenger-5-jaecoo-5-ev-exclusive-automatic-nav",
             "count": 1
           }
         ],
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mivbrhdwfdbg",
@@ -758,7 +758,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-xsiznopaiqoj",
@@ -772,7 +772,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gputuqnsqpzc",
@@ -786,7 +786,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-bispuktspjqo",
@@ -800,7 +800,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qoxjusrpdgsk",
@@ -814,7 +814,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ossazlxwhses",
@@ -828,7 +828,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-aigmgypwjxei",
@@ -842,7 +842,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ijtfbjhjerye",
@@ -856,7 +856,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zjhzmspikhhf",
@@ -870,7 +870,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vfucqcbrbgxq",
@@ -884,7 +884,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-xzuechfrqitx",
@@ -898,7 +898,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ujswffunteoi",
@@ -912,7 +912,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nrmclbwwguay",
@@ -926,7 +926,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vsfjwaxojstz",
@@ -940,7 +940,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wdbiwghftqrs",
@@ -954,7 +954,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ogrpytialvno",
@@ -968,7 +968,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-riawrvtmcekt",
@@ -982,7 +982,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tasvjnwdmoig",
@@ -996,7 +996,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-lnujbosgonyj",
@@ -1010,7 +1010,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-coryyltxgxah",
@@ -1024,7 +1024,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-trkjmagpknyd",
@@ -1038,7 +1038,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qtgmulviemyt",
@@ -1052,7 +1052,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-kmehxwwvhuea",
@@ -1066,7 +1066,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-igxwtfwlnqrh",
@@ -1080,7 +1080,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-purlnghtsqcl",
@@ -1094,7 +1094,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-trfiiuvwcifv",
@@ -1108,7 +1108,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-axybuhltjmgj",
@@ -1122,7 +1122,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-apsllhxlwpzd",
@@ -1136,7 +1136,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-najqtnoabgvd",
@@ -1150,7 +1150,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ndfppaoccuvn",
@@ -1164,7 +1164,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ozacithvfgte",
@@ -1178,7 +1178,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mlvcdonkqevm",
@@ -1192,7 +1192,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-uqwndvseqvqb",
@@ -1206,7 +1206,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-obbjwpbzntiv",
@@ -1220,7 +1220,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fbyglrlsnqmg",
@@ -1234,7 +1234,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jzhtumymfrab",
@@ -1248,7 +1248,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wbpdlpcvvkci",
@@ -1262,7 +1262,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tvjjtefjptch",
@@ -1276,7 +1276,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-srojyyvqtvzx",
@@ -1290,7 +1290,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-myuolpvtwflt",
@@ -1304,7 +1304,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cywwszekptxn",
@@ -1318,7 +1318,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zpftwjewedow",
@@ -1332,7 +1332,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-potaeeaiknvi",
@@ -1346,7 +1346,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pkvpaxfvwwfi",
@@ -1360,7 +1360,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hoyiahatajlu",
@@ -1374,7 +1374,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gasqjpkpgqpe",
@@ -1388,7 +1388,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-edovvudjxzhv",
@@ -1402,7 +1402,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qdofgsomfbhz",
@@ -1416,7 +1416,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fvqeiiaplkpg",
@@ -1430,7 +1430,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-clcxxhibcqdl",
@@ -1444,7 +1444,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jckqjtxrwret",
@@ -1458,7 +1458,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-lhduzrpyyjth",
@@ -1472,7 +1472,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hjppyhkxpdtu",
@@ -1486,7 +1486,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tqioxerduqls",
@@ -1500,7 +1500,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-koptdonabmtf",
@@ -1514,7 +1514,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nsjkvhpdzdhx",
@@ -1528,7 +1528,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zliivhwyhktu",
@@ -1542,7 +1542,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-sdrsxuusdnyg",
@@ -1556,7 +1556,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ddgqvmwoijnj",
@@ -1570,7 +1570,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-agouivpldgoh",
@@ -1584,7 +1584,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-knlrevycqiqs",
@@ -1598,7 +1598,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-kuutbwklrmxi",
@@ -1612,7 +1612,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hcyigrihuapq",
@@ -1626,7 +1626,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-kboklqazcjnq",
@@ -1640,7 +1640,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fuphpkunwyqh",
@@ -1654,7 +1654,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jnydwjehikqv",
@@ -1668,7 +1668,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-baiahuvvqvre",
@@ -1682,7 +1682,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ohyluvpuevmw",
@@ -1696,7 +1696,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-yycmnursxlzt",
@@ -1710,7 +1710,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-sagaeeeufexy",
@@ -1724,7 +1724,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tisyqlldmcid",
@@ -1738,7 +1738,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nxtpzhccybih",
@@ -1752,7 +1752,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gzvznlbrpyjs",
@@ -1766,7 +1766,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tyfrzchmeemi",
@@ -1780,7 +1780,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cbbobqfjlffb",
@@ -1794,7 +1794,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nfctbutlqjjc",
@@ -1808,7 +1808,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rdyhqoyuglpe",
@@ -1822,7 +1822,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-xcfwrmeyjiuv",
@@ -1836,7 +1836,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gglidrsrkwnd",
@@ -1850,7 +1850,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fmumjdsuxkgd",
@@ -1864,7 +1864,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tlhvagiitfvy",
@@ -1878,7 +1878,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-goxacbdjoaud",
@@ -1892,7 +1892,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tcswfsurtrag",
@@ -1906,7 +1906,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-yarfiyhnnlfm",
@@ -1920,7 +1920,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ciubrozjhmjk",
@@ -1934,7 +1934,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-dqfqmxrkabpq",
@@ -1948,7 +1948,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pamlouktfmlm",
@@ -1962,7 +1962,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-omqeijlocflv",
@@ -1976,7 +1976,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-iaaepwygobrx",
@@ -1990,7 +1990,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-msicszswriyz",
@@ -2004,7 +2004,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-penyuxofgzfq",
@@ -2018,7 +2018,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-frjxmhpfoibi",
@@ -2032,7 +2032,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rijekshdkzuw",
@@ -2046,7 +2046,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-alnjfwuojxye",
@@ -2060,7 +2060,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-oxqsbmbuatwv",
@@ -2074,7 +2074,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cvnoqzolagfj",
@@ -2088,7 +2088,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-bfdwspfyxjaa",
@@ -2102,7 +2102,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-puiikcgpcvxm",
@@ -2116,7 +2116,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-bsbalbkhfnxi",
@@ -2130,7 +2130,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cdpvginqbsoq",
@@ -2144,7 +2144,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hwloqssrcisd",
@@ -2158,7 +2158,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pldhifbuzbai",
@@ -2172,7 +2172,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-aohecnbjpquh",
@@ -2186,7 +2186,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tvqhyrkzppaa",
@@ -2200,7 +2200,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ocmdwnopvktb",
@@ -2214,7 +2214,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tawgxlxxodoh",
@@ -2228,7 +2228,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-erpmohkdfcsi",
@@ -2242,7 +2242,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jybpfulggucv",
@@ -2256,7 +2256,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-edauormviolz",
@@ -2270,7 +2270,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cjbifngxwxyz",
@@ -2284,7 +2284,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-kgexfemjupwx",
@@ -2298,7 +2298,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zxysnclxwkmz",
@@ -2312,7 +2312,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ucqwfncrvevx",
@@ -2326,7 +2326,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cwdapfaayppe",
@@ -2340,7 +2340,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hmkonpvoefjw",
@@ -2354,7 +2354,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ldjhtwawmevq",
@@ -2368,7 +2368,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-bgmhpriyitcv",
@@ -2382,7 +2382,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ktmzoipzzdkc",
@@ -2396,7 +2396,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pdtxmprobrmz",
@@ -2410,7 +2410,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-orjbglqgsfyt",
@@ -2424,7 +2424,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-znotcqryxjqu",
@@ -2438,7 +2438,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vkuomasguoqv",
@@ -2452,7 +2452,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ezxqcdjxbspu",
@@ -2466,7 +2466,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ywpauwqfnwsh",
@@ -2480,7 +2480,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wailpywfoarp",
@@ -2494,7 +2494,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ddinhonptgei",
@@ -2508,7 +2508,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mvonawwgnpyw",
@@ -2522,7 +2522,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-xqtojzeqehxt",
@@ -2536,7 +2536,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ugvzcbbnpqtn",
@@ -2550,7 +2550,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ncspqdcusmtt",
@@ -2564,7 +2564,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jztjngjftuye",
@@ -2578,7 +2578,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gssmutrpjyji",
@@ -2592,7 +2592,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fpnzmnjumkse",
@@ -2606,7 +2606,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ekhchjhxgmmw",
@@ -2620,7 +2620,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gcbkeoltqebo",
@@ -2634,7 +2634,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gqtwknxhdtvq",
@@ -2648,7 +2648,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tvanuqmenzga",
@@ -2662,7 +2662,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-evavcdofhvod",
@@ -2676,7 +2676,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-yqshnhqdhtoa",
@@ -2690,7 +2690,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gdomfrmfbkmy",
@@ -2704,7 +2704,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pqynmussvfxl",
@@ -2718,7 +2718,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ejplbiyidlgo",
@@ -2732,7 +2732,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-voblmojsitjp",
@@ -2746,7 +2746,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-poqckigwhfqr",
@@ -2760,7 +2760,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pkhfvscdsvad",
@@ -2774,7 +2774,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mvaocdbqqqwb",
@@ -2788,7 +2788,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-sbdffawhadar",
@@ -2802,7 +2802,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-lkakmzyqqugh",
@@ -2816,7 +2816,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-uytvzxraccxs",
@@ -2830,7 +2830,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-myfbqdaiphmd",
@@ -2844,7 +2844,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-iqedovmhkkeg",
@@ -2858,7 +2858,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-owfrtbhkhjxl",
@@ -2872,7 +2872,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ieeizomgijkh",
@@ -2886,7 +2886,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-exeoaxlsvbqk",
@@ -2900,7 +2900,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fytocpdalbtt",
@@ -2914,7 +2914,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nuytakyzcdgr",
@@ -2928,7 +2928,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ndpdkzmogbej",
@@ -2942,7 +2942,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rheceyznuyqi",
@@ -2956,7 +2956,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fmsvhzjgnuah",
@@ -2970,7 +2970,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-evhvzvbqfprb",
@@ -2984,7 +2984,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cqvzgnttkcvu",
@@ -2998,7 +2998,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-xqloqpqogikh",
@@ -3012,7 +3012,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-venujyzectxr",
@@ -3026,7 +3026,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-aorwwipglwpu",
@@ -3040,7 +3040,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fkwtbdujfmwv",
@@ -3054,7 +3054,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-lfhaizwbjxuk",
@@ -3068,7 +3068,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-olqfidenjfwf",
@@ -3082,7 +3082,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-eghtwbisirpc",
@@ -3096,7 +3096,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-iphudshkobor",
@@ -3110,7 +3110,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gnjrzmxpzeyv",
@@ -3124,7 +3124,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nrlrxvljqmih",
@@ -3138,7 +3138,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-yjeidhzsqnbo",
@@ -3152,7 +3152,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ldsvsthashsy",
@@ -3166,7 +3166,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ggsjbcalnusn",
@@ -3180,7 +3180,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-uwqfcqeqqujn",
@@ -3194,7 +3194,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ufzasocialff",
@@ -3208,7 +3208,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-advxmwkucyte",
@@ -3222,7 +3222,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-eyygptfvekqw",
@@ -3236,7 +3236,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vwghibyamtze",
@@ -3250,7 +3250,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-emhzmdrbyota",
@@ -3264,7 +3264,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qnbqxdytnbcz",
@@ -3278,7 +3278,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jgpujnnadybp",
@@ -3292,7 +3292,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ngktpmxpuras",
@@ -3306,7 +3306,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-asjdgvzkzqui",
@@ -3320,7 +3320,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pfbdgwdborqb",
@@ -3334,7 +3334,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ejwbrwjpjrfe",
@@ -3348,7 +3348,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qkfngrdewztd",
@@ -3362,7 +3362,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gsgsmvucxhte",
@@ -3376,7 +3376,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wtoaznkqlvnr",
@@ -3390,7 +3390,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vemexeqadaba",
@@ -3404,7 +3404,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fzroqrxiejvp",
@@ -3418,7 +3418,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-goppgsotfrod",
@@ -3432,7 +3432,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-bsuurbgchurf",
@@ -3446,7 +3446,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mtptqbxeoovz",
@@ -3460,7 +3460,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-bhvaczqzpcqe",
@@ -3474,7 +3474,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vlodhszyygyn",
@@ -3488,7 +3488,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vsgjfddrpywc",
@@ -3502,7 +3502,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-lzvglilxjxpl",
@@ -3516,7 +3516,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-bvlkbewrltrx",
@@ -3530,7 +3530,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jjeamwilhtxe",
@@ -3544,7 +3544,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ecykugconimo",
@@ -3558,7 +3558,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wpadhinomyaa",
@@ -3572,7 +3572,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gijpflkfcwpu",
@@ -3586,7 +3586,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-efeoaqsmaede",
@@ -3600,7 +3600,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-bjsanptgajjx",
@@ -3614,7 +3614,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ojinctmirivg",
@@ -3628,7 +3628,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nijpjajtzbyf",
@@ -3642,7 +3642,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hbpdmrhbacyw",
@@ -3656,7 +3656,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nrwvfvxtmvjs",
@@ -3670,7 +3670,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-bxdrxrojsjhe",
@@ -3684,7 +3684,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-myilzczitlpq",
@@ -3698,7 +3698,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qmqlljxcyrod",
@@ -3712,7 +3712,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mhxxeanbnywz",
@@ -3726,7 +3726,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-oczpsytoyoqf",
@@ -3740,7 +3740,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-egjqkusvsait",
@@ -3754,7 +3754,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-xcospkcxftfv",
@@ -3768,7 +3768,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-viqbszgikyyc",
@@ -3782,7 +3782,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cthxdapzggve",
@@ -3796,7 +3796,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-grhxblnkxryz",
@@ -3810,7 +3810,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jfjypulhhkhq",
@@ -3824,7 +3824,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zhhsjycoctgj",
@@ -3838,7 +3838,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-dqvuyebrmzsw",
@@ -3852,7 +3852,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cwtxuhoudqfq",
@@ -3866,7 +3866,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nvwhywoobanu",
@@ -3880,7 +3880,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-uyzdskufgqgi",
@@ -3894,7 +3894,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-spyymttzclwl",
@@ -3908,7 +3908,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gnahedznjwup",
@@ -3922,7 +3922,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nvzfrqcsadqh",
@@ -3936,7 +3936,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wbchugrwnqhz",
@@ -3950,7 +3950,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-phjigwjqfcdy",
@@ -3964,7 +3964,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tbzinrgfveqk",
@@ -3978,7 +3978,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qhdvubwcmzgv",
@@ -3992,7 +3992,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-kiegicbnsjyz",
@@ -4006,7 +4006,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-asvdnghkqydi",
@@ -4020,7 +4020,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tmypfvtscpxa",
@@ -4034,7 +4034,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ljrebtmdaqjs",
@@ -4048,7 +4048,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vxacbqktczzd",
@@ -4062,7 +4062,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-kkjzaomzxoer",
@@ -4076,7 +4076,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cjunjbcmxgod",
@@ -4090,7 +4090,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-isyfnpadjmso",
@@ -4104,7 +4104,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-boiiplofxvpr",
@@ -4118,7 +4118,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-inycwxktpgdo",
@@ -4132,7 +4132,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ynwocpplxffo",
@@ -4146,7 +4146,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-eiubtzomynfm",
@@ -4160,7 +4160,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wskcmscbndjx",
@@ -4174,7 +4174,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-xsfhtowtseuq",
@@ -4188,7 +4188,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jdhquthhyumm",
@@ -4202,7 +4202,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-punusbjadzut",
@@ -4216,7 +4216,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cncvrqmfsypv",
@@ -4230,7 +4230,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-laanrgcekdiw",
@@ -4244,7 +4244,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-xgetwvaceffz",
@@ -4258,7 +4258,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jkxxiwvrrzfy",
@@ -4272,7 +4272,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-bxwfwgmymxip",
@@ -4286,7 +4286,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-aozrcsgoxsdp",
@@ -4300,7 +4300,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jvlpxxehwnmy",
@@ -4314,7 +4314,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nkkpgnjocqfu",
@@ -4328,7 +4328,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-miimanthjqxy",
@@ -4342,7 +4342,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fxiszxibkjyk",
@@ -4356,7 +4356,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-yugbormhsfkx",
@@ -4370,7 +4370,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-phldmlheahgj",
@@ -4384,7 +4384,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-muvwmrtlsrck",
@@ -4398,7 +4398,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ejmascabsyje",
@@ -4412,7 +4412,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hddcjklyfews",
@@ -4426,7 +4426,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nlplmdmbzniw",
@@ -4440,7 +4440,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fawhtxmbbotw",
@@ -4454,7 +4454,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cvljnqmwmizw",
@@ -4468,7 +4468,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hkqdotryaiyk",
@@ -4482,7 +4482,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ocejqfqxruyb",
@@ -4496,7 +4496,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jzixakunsgji",
@@ -4510,7 +4510,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-slqkmmavolhp",
@@ -4524,7 +4524,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wbqaootxldtn",
@@ -4538,7 +4538,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mrqptafvlmbw",
@@ -4552,7 +4552,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-auykmnnumgoh",
@@ -4566,7 +4566,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-bcrcdkbypszv",
@@ -4580,7 +4580,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-kdfvxmlmcbkb",
@@ -4594,7 +4594,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mcosldwcpjlu",
@@ -4608,7 +4608,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ltexqnyrwgqx",
@@ -4622,7 +4622,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jiwpjacwoern",
@@ -4636,7 +4636,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-dxbgklxqiake",
@@ -4650,7 +4650,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-apjzqeqvmfrh",
@@ -4664,7 +4664,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rgdzrbssxtzp",
@@ -4678,7 +4678,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pgdnkgsjtogn",
@@ -4692,7 +4692,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gpuripcmckyp",
@@ -4706,7 +4706,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-icuhwkbrekks",
@@ -4720,7 +4720,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-yxzmmwuwyken",
@@ -4734,7 +4734,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-eyhhkqkbwhty",
@@ -4748,7 +4748,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fzgcnypborrw",
@@ -4762,7 +4762,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vlzivdfdlozp",
@@ -4776,7 +4776,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cjydviokdhrn",
@@ -4790,7 +4790,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wjrpnasbeydh",
@@ -4804,7 +4804,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ugodyyvlnccw",
@@ -4818,7 +4818,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-dvvcjzpdwjps",
@@ -4832,7 +4832,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-uhejmczeuxdw",
@@ -4846,7 +4846,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hzthdqpadtzu",
@@ -4860,7 +4860,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ngcvxeaogikd",
@@ -4874,7 +4874,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nvbsxlghfrcz",
@@ -4888,7 +4888,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cfpipkgulwwg",
@@ -4902,7 +4902,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-holcqsvipvep",
@@ -4916,7 +4916,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-lbyodglwcdbz",
@@ -4930,7 +4930,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-uffmhmabiquo",
@@ -4944,7 +4944,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-xsowwzuztbmi",
@@ -4958,7 +4958,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-padvfykryosv",
@@ -4972,7 +4972,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vovkilyvhpaq",
@@ -4986,7 +4986,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tqowwjzeqhee",
@@ -5000,7 +5000,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rrbgpptjvjpf",
@@ -5014,7 +5014,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-sgzqcvvuzldg",
@@ -5028,7 +5028,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pmowmtsiuzaw",
@@ -5042,7 +5042,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-lobgrnjcifup",
@@ -5056,7 +5056,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-yiqklzcqcanr",
@@ -5070,7 +5070,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-xadgfemgcfan",
@@ -5084,7 +5084,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jzagxsrftlar",
@@ -5098,7 +5098,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vusqxyvirgzy",
@@ -5112,7 +5112,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ohxbtjnnmyyx",
@@ -5126,21 +5126,21 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-eepxhhxivuda",
         "num_vehicles_available": 1,
         "vehicle_types_available": [
           {
-            "vehicle_type_id": "car-combustion-5-opel-grandland-x-manual",
+            "vehicle_type_id": "car-combustion-passenger-5-opel-grandland-x-manual",
             "count": 1
           }
         ],
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gjahjdfubxkx",
@@ -5154,7 +5154,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-lrexdihqzizz",
@@ -5168,7 +5168,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wkpjmxsvrucq",
@@ -5182,7 +5182,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-xoyctkbtklet",
@@ -5196,7 +5196,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wxsdiqvprahv",
@@ -5210,7 +5210,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-lbnvhmelewpm",
@@ -5224,7 +5224,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jpjaiupvtcbd",
@@ -5238,7 +5238,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-omkerjdxmkop",
@@ -5252,7 +5252,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-srmthlxeechd",
@@ -5266,7 +5266,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-eeeofzmcsflq",
@@ -5280,7 +5280,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wyivvljkessq",
@@ -5294,7 +5294,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nonqooiksekk",
@@ -5308,7 +5308,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vxgdnysaotrn",
@@ -5322,7 +5322,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wmzxwfewfjys",
@@ -5336,7 +5336,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wjvpnvrcuvjc",
@@ -5350,7 +5350,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-asfbadlfacol",
@@ -5364,7 +5364,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zpjvbczsoact",
@@ -5378,7 +5378,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-xnammwgohzxf",
@@ -5392,7 +5392,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fsvlkubcxlrd",
@@ -5406,7 +5406,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-yzyyqghbuzuk",
@@ -5420,7 +5420,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rnquetvxqwdk",
@@ -5434,7 +5434,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zryoserjkhls",
@@ -5448,7 +5448,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rqwwspuuqfhl",
@@ -5462,7 +5462,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-alihfjvwnikf",
@@ -5476,7 +5476,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-xkcjnunsujgc",
@@ -5490,7 +5490,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jbxrvdynztei",
@@ -5504,7 +5504,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-yvuiwesbghgp",
@@ -5518,7 +5518,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rwujlvbiyoik",
@@ -5532,7 +5532,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-uikjcdajbqxn",
@@ -5546,7 +5546,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tfbpdolppeqs",
@@ -5560,7 +5560,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pbdhisnfokfm",
@@ -5574,7 +5574,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ecsjtnzxcrtc",
@@ -5588,7 +5588,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ihzipurwcibn",
@@ -5602,7 +5602,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ydjxqdhxwdgd",
@@ -5616,7 +5616,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-dasjniqmesiq",
@@ -5630,7 +5630,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hwplpdoiqxdb",
@@ -5644,7 +5644,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qgbldonfuhhw",
@@ -5658,7 +5658,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rioysekxiuai",
@@ -5672,7 +5672,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zqrxipfmshcr",
@@ -5686,7 +5686,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vbgrnbjddrqc",
@@ -5700,7 +5700,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zcirafzyxsda",
@@ -5714,7 +5714,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nfulimbfsmcr",
@@ -5728,7 +5728,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ztahadjsrihs",
@@ -5742,7 +5742,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pwnblopzytuy",
@@ -5756,7 +5756,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-yzsctacgnefc",
@@ -5770,7 +5770,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zeyaemrulcoc",
@@ -5784,7 +5784,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hgkngbknlsse",
@@ -5798,7 +5798,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mtkrcjfhubfk",
@@ -5812,7 +5812,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-khtpeghcxzxh",
@@ -5826,7 +5826,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vgtdifabqmkm",
@@ -5840,7 +5840,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-grvtixncnetg",
@@ -5854,7 +5854,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-glmjhrcpepgy",
@@ -5868,7 +5868,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cxjljuiswozs",
@@ -5882,7 +5882,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cixgrmnrndjh",
@@ -5896,7 +5896,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mulfoiqbssyg",
@@ -5910,7 +5910,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pbggbbcfgxkq",
@@ -5924,7 +5924,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rfcdfztxtntg",
@@ -5938,7 +5938,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gcahchmyyhmc",
@@ -5952,7 +5952,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rmsmjxosacxw",
@@ -5966,7 +5966,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mhdlqhzegzqy",
@@ -5980,7 +5980,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zrxoqtcfxkrb",
@@ -5994,7 +5994,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tctqnulhalfm",
@@ -6008,7 +6008,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hszdoevdobhm",
@@ -6022,7 +6022,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vdzbnktltbav",
@@ -6036,7 +6036,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-dmvxfmhpkiax",
@@ -6050,7 +6050,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rnqdyhbgtonp",
@@ -6064,7 +6064,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-occvmyftakrq",
@@ -6078,7 +6078,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rrpxckzsxneg",
@@ -6096,7 +6096,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-lsvfuwjqcbfk",
@@ -6110,7 +6110,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tmyxohskjugn",
@@ -6124,7 +6124,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-adjulvegputi",
@@ -6138,7 +6138,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ncuegwtcpnlf",
@@ -6152,7 +6152,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zcexvorykevf",
@@ -6166,7 +6166,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pjdvaeezuymk",
@@ -6180,7 +6180,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jrgrzbonwjxm",
@@ -6194,7 +6194,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ibymeitwhdzd",
@@ -6208,7 +6208,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qzzskhsfqgqh",
@@ -6222,7 +6222,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-kbcjkjdtchoj",
@@ -6236,7 +6236,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cmaqckgjieks",
@@ -6250,7 +6250,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ehkxnbkevvrc",
@@ -6264,7 +6264,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-amoojvrpaweb",
@@ -6282,7 +6282,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-banyexccvsax",
@@ -6296,7 +6296,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hiwrjxlrdfjk",
@@ -6310,7 +6310,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mfwezselofhq",
@@ -6324,7 +6324,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-eummunsqvrpr",
@@ -6338,7 +6338,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-seaeorfvpsgq",
@@ -6352,7 +6352,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fvoaktuccqjl",
@@ -6366,7 +6366,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-bjorulfhsfcp",
@@ -6380,7 +6380,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hqtjamrbctcc",
@@ -6394,7 +6394,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vpaapjuzyuuk",
@@ -6408,7 +6408,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gzgxjqjdhcsm",
@@ -6422,7 +6422,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-lhiiumheqqpv",
@@ -6436,7 +6436,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-oaqiasksijbh",
@@ -6450,7 +6450,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-xdprnejkdlgh",
@@ -6464,7 +6464,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-yqfrdsbhtszj",
@@ -6478,7 +6478,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-lhomamnydqbl",
@@ -6492,7 +6492,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-chapuufkdkux",
@@ -6506,7 +6506,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mczirwsanbqj",
@@ -6520,7 +6520,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ttlmzllifirt",
@@ -6534,7 +6534,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-reohxtzgrfjo",
@@ -6548,7 +6548,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-eshgduzcbful",
@@ -6562,7 +6562,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nsxviagdtygv",
@@ -6576,7 +6576,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cyjrvcprwlef",
@@ -6590,7 +6590,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cyriryupojzu",
@@ -6604,7 +6604,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rpvxmcpuqgca",
@@ -6618,7 +6618,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-sauejqcsenlf",
@@ -6632,7 +6632,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-xtiocuhokqlo",
@@ -6646,7 +6646,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tmbictxztcsd",
@@ -6660,7 +6660,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wblnifuadkvj",
@@ -6674,7 +6674,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-uvjjgrydqqkb",
@@ -6688,7 +6688,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-oekwbxdzvnfk",
@@ -6702,7 +6702,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-skzgzwjrqkve",
@@ -6716,7 +6716,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-evcqltfwiuku",
@@ -6730,7 +6730,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jhurtvopltdl",
@@ -6744,7 +6744,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pafxsnsqafpx",
@@ -6758,7 +6758,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-buwkkvypmilm",
@@ -6772,7 +6772,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vnwemxppmpwk",
@@ -6786,7 +6786,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-opyedsahdhdq",
@@ -6800,7 +6800,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cuylfjjtoofl",
@@ -6814,7 +6814,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-yixahuhnbrbo",
@@ -6828,7 +6828,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-unzqeecsrrib",
@@ -6842,7 +6842,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gneblfoyhmjk",
@@ -6856,7 +6856,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jdvgwvsylnys",
@@ -6870,7 +6870,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ixfgcasnvvak",
@@ -6884,7 +6884,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ihjucjfeummk",
@@ -6898,7 +6898,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-lcnnmjvtlnnf",
@@ -6912,7 +6912,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-bitqdlolvbtq",
@@ -6926,7 +6926,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ojaqixtsdiry",
@@ -6940,7 +6940,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rvunkirmdehs",
@@ -6954,7 +6954,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rqajxptdahve",
@@ -6968,7 +6968,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rhiimjwjeolz",
@@ -6982,7 +6982,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fgplqajwugze",
@@ -6996,7 +6996,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-samffwmctzdd",
@@ -7010,7 +7010,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fdyijqmxdgni",
@@ -7024,7 +7024,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qwzlubgwahpd",
@@ -7038,7 +7038,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-diqodufvlcle",
@@ -7052,7 +7052,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mgczshzpkevm",
@@ -7066,7 +7066,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rboncnrjgbro",
@@ -7080,7 +7080,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cmvltqwmqngi",
@@ -7094,7 +7094,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mprfebuukcaz",
@@ -7108,7 +7108,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cffukqzxeuog",
@@ -7122,7 +7122,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-kvolynqtxcaw",
@@ -7136,7 +7136,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tywvjqvfwrar",
@@ -7150,7 +7150,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mofextrkxneu",
@@ -7164,7 +7164,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rydgmabfqsju",
@@ -7178,7 +7178,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wvpckmxugbst",
@@ -7192,7 +7192,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-imishwpofkkv",
@@ -7206,7 +7206,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qhvozatidnss",
@@ -7220,7 +7220,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-epzsokrqxbvi",
@@ -7234,7 +7234,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wfkziicznfqr",
@@ -7248,7 +7248,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-yrrlsxwcxjak",
@@ -7262,7 +7262,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ppqwjzzsksax",
@@ -7276,7 +7276,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vjfwsaharuxe",
@@ -7290,7 +7290,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hjcaiureistu",
@@ -7304,7 +7304,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ujkepwdkfvne",
@@ -7318,7 +7318,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-crduhthkltdi",
@@ -7332,7 +7332,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vlfjcymlyzuw",
@@ -7346,7 +7346,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-xiduwiqjtano",
@@ -7360,7 +7360,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hscccoqdxdjw",
@@ -7374,7 +7374,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ixngouimhzpn",
@@ -7388,7 +7388,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zgfenjghvmim",
@@ -7402,7 +7402,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tvvxrdsjbfld",
@@ -7416,7 +7416,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jgyfpqeqypsk",
@@ -7430,7 +7430,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-raiglqgvmpkl",
@@ -7444,7 +7444,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nknzjsglyhde",
@@ -7458,7 +7458,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mgvddgkwjdhz",
@@ -7472,7 +7472,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pcbrjqugqlcu",
@@ -7486,7 +7486,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ociowvhahowv",
@@ -7500,7 +7500,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pddcndewdhkz",
@@ -7514,7 +7514,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-pdvyuxtebrwc",
@@ -7528,7 +7528,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ulhlfbooweli",
@@ -7542,7 +7542,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vigfohlghoxs",
@@ -7556,7 +7556,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-dtmejlpewuon",
@@ -7570,7 +7570,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jydtfkemzjmw",
@@ -7584,7 +7584,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qdxovupplgfe",
@@ -7598,7 +7598,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zsnqyiiqeajy",
@@ -7612,7 +7612,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-sffhtncgexzj",
@@ -7626,7 +7626,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-heidslexvnmu",
@@ -7640,7 +7640,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-dnlzkdzopkij",
@@ -7654,7 +7654,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-kovqtrasuhat",
@@ -7668,7 +7668,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-djftdjrfyebi",
@@ -7682,7 +7682,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-jopflyxazlye",
@@ -7696,7 +7696,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-khnnbnvezykz",
@@ -7710,7 +7710,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-imaogqljbaxu",
@@ -7724,7 +7724,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cihcrddwqrnu",
@@ -7738,7 +7738,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ygixfrqdvxub",
@@ -7752,7 +7752,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mltdwrrodnmo",
@@ -7766,7 +7766,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-mijgqwdqawvb",
@@ -7780,7 +7780,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ktmptacvxoar",
@@ -7794,7 +7794,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fgpeurdptjyx",
@@ -7808,7 +7808,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ovwwikpgsoih",
@@ -7822,7 +7822,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gdgrivtqobhk",
@@ -7836,7 +7836,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hallfcoajslc",
@@ -7850,7 +7850,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qrgqsgtjqeuj",
@@ -7864,7 +7864,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-bfwatqishmme",
@@ -7878,7 +7878,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-thwkxyjqnhwj",
@@ -7892,7 +7892,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fvmtsrtkumjv",
@@ -7906,7 +7906,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-hamatjymsrrb",
@@ -7920,7 +7920,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-lpiizneptjjj",
@@ -7934,7 +7934,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-kmflzuaanrcf",
@@ -7948,7 +7948,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-tgvlixmzkvxj",
@@ -7962,7 +7962,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-cmrwvcyfbnwk",
@@ -7976,7 +7976,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-oxajgrjwukln",
@@ -7990,7 +7990,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-izqntoehryif",
@@ -8004,7 +8004,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-muhddkjoythb",
@@ -8018,7 +8018,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-oekyvskozjdz",
@@ -8032,7 +8032,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-vsqaujtbknbp",
@@ -8046,7 +8046,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-ntvakwkvaejf",
@@ -8060,7 +8060,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-nuiqnwzebuqk",
@@ -8074,7 +8074,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qfugqgegygqb",
@@ -8088,7 +8088,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rtwqjvcklipb",
@@ -8102,7 +8102,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-qazewlvdbrwr",
@@ -8116,7 +8116,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-glnptihuxphu",
@@ -8130,7 +8130,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zvliqzuzxltk",
@@ -8144,7 +8144,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wzjwsnratdnt",
@@ -8158,7 +8158,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-rztpvgsonaim",
@@ -8172,7 +8172,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gunzuvvicovn",
@@ -8186,7 +8186,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-zrhzvaxmcrwq",
@@ -8200,7 +8200,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-gupiqtmhpiei",
@@ -8214,7 +8214,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-wmpbbtlaemvo",
@@ -8228,7 +8228,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-fynepizktsdy",
@@ -8242,7 +8242,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       },
       {
         "station_id": "st-yefaxahfaidu",
@@ -8256,7 +8256,7 @@
         "is_installed": true,
         "is_renting": true,
         "is_returning": true,
-        "last_reported": "2026-12-10T00:00:00+01:00"
+        "last_reported": "2026-12-12T00:00:00+01:00"
       }
     ]
   }
