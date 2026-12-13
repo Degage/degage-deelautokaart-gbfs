@@ -1,6 +1,6 @@
 {
  "toelichting": "Per standplaats de Mobiscore (Departement Omgeving, Vlaamse overheid) en feiten over openbaar vervoer, door scripts/haal_ov.py. De Mobiscore is de totaalscore van de hectarecel, opgevraagd op het vervaagde punt uit de feed. De OV-feiten zijn keuzes, geen gegevens: zie de uitleg bovenaan dat script. Bussen en trams per richting (de drukste kant van de halte), treinen als totaal gedeeld door twee. `bus` en `tram` zijn de dichtste halte met alleen die soort (voor het filter en de popup); `halte` de dichtste met bus of tram, voor een kaart die dat nog verwacht; flexvervoer telt niet mee; afstanden in vogelvlucht.",
- "voor_feed": "2026-12-10T00:00:00+01:00",
+ "voor_feed": "2026-12-12T00:00:00+01:00",
  "referentiedag": "2026-12-15",
  "venster": "07:00-19:00",
  "stralen_m": {
@@ -22,13 +22,13 @@
    "naam": "De Lijn",
    "url": "https://data.gtfs.be/delijn/gtfs/be-delijn-gtfs.zip",
    "via": "data.gtfs.be",
-   "versie": "20261209_20270217_003000"
+   "versie": "20261211_20270219_003000"
   },
   "nmbs": {
    "naam": "NMBS",
    "url": "https://gtfs.irail.be/nmbs/gtfs/latest.zip",
    "via": "gtfs.irail.be",
-   "versie": "2026-12-09"
+   "versie": "2026-12-12"
   }
  },
  "stations": {
@@ -1178,7 +1178,7 @@
     "per_uur": 25.0,
     "tram": false
    },
-   "haltes_binnen": 11,
+   "haltes_binnen": 8,
    "bus": {
     "naam": "Halle Ninoofsepoort",
     "m": 30,
@@ -1628,7 +1628,7 @@
     "per_uur": 12.9,
     "tram": false
    },
-   "haltes_binnen": 9,
+   "haltes_binnen": 8,
    "bus": {
     "naam": "Sint-Amandsberg P+R Oostakker",
     "m": 160,
@@ -2908,7 +2908,7 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 2280,
-    "per_uur": 45.7,
+    "per_uur": 45.6,
     "per_richting": 22.8
    }
   },
@@ -3379,7 +3379,7 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 1900,
-    "per_uur": 45.7,
+    "per_uur": 45.6,
     "per_richting": 22.8
    }
   },
@@ -3485,16 +3485,16 @@
   "st-eummunsqvrpr": {
    "mobiscore": 8.9,
    "halte": {
-    "naam": "Gent Pauwstraat",
-    "m": 200,
+    "naam": "Gent Liverpoolstraat",
+    "m": 140,
     "per_richting": 3.8,
     "per_uur": 7.6,
     "tram": false
    },
-   "haltes_binnen": 9,
+   "haltes_binnen": 10,
    "bus": {
-    "naam": "Gent Pauwstraat",
-    "m": 200,
+    "naam": "Gent Liverpoolstraat",
+    "m": 140,
     "per_richting": 3.8,
     "per_uur": 7.6
    },
@@ -3590,7 +3590,7 @@
     "per_uur": 7.6,
     "tram": false
    },
-   "haltes_binnen": 13,
+   "haltes_binnen": 14,
    "bus": {
     "naam": "Gent Pauwstraat",
     "m": 70,
@@ -3676,7 +3676,7 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 2180,
-    "per_uur": 45.7,
+    "per_uur": 45.6,
     "per_richting": 22.8
    }
   },
@@ -4033,7 +4033,7 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 1480,
-    "per_uur": 45.7,
+    "per_uur": 45.6,
     "per_richting": 22.8
    }
   },
@@ -6524,7 +6524,7 @@
     "per_uur": 4.2,
     "tram": false
    },
-   "haltes_binnen": 13,
+   "haltes_binnen": 12,
    "bus": {
     "naam": "Sint-Rochus Kerk",
     "m": 40,
@@ -7328,18 +7328,18 @@
   "st-kboklqazcjnq": {
    "mobiscore": 8.8,
    "halte": {
-    "naam": "Gent Limbastraat",
-    "m": 190,
-    "per_richting": 7.6,
-    "per_uur": 14.7,
+    "naam": "Gent Liverpoolstraat",
+    "m": 180,
+    "per_richting": 3.8,
+    "per_uur": 7.6,
     "tram": false
    },
-   "haltes_binnen": 6,
+   "haltes_binnen": 7,
    "bus": {
-    "naam": "Gent Limbastraat",
-    "m": 190,
-    "per_richting": 7.6,
-    "per_uur": 14.7
+    "naam": "Gent Liverpoolstraat",
+    "m": 180,
+    "per_richting": 3.8,
+    "per_uur": 7.6
    },
    "tram": {
     "naam": "Gent Muidebrug",
@@ -9076,7 +9076,7 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 780,
-    "per_uur": 45.7,
+    "per_uur": 45.6,
     "per_richting": 22.8
    }
   },
@@ -9712,7 +9712,7 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 900,
-    "per_uur": 45.7,
+    "per_uur": 45.6,
     "per_richting": 22.8
    }
   },
@@ -10016,7 +10016,7 @@
     "per_uur": 7.6,
     "tram": false
    },
-   "haltes_binnen": 7,
+   "haltes_binnen": 8,
    "bus": {
     "naam": "Gent Rotterdamstraat",
     "m": 110,
@@ -10684,7 +10684,7 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 1300,
-    "per_uur": 45.7,
+    "per_uur": 45.6,
     "per_richting": 22.8
    }
   },
@@ -11326,7 +11326,7 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 1570,
-    "per_uur": 45.7,
+    "per_uur": 45.6,
     "per_richting": 22.8
    }
   },
@@ -13079,7 +13079,7 @@
     "per_uur": 7.6,
     "tram": false
    },
-   "haltes_binnen": 14,
+   "haltes_binnen": 15,
    "bus": {
     "naam": "Gent Pauwstraat",
     "m": 120,
@@ -14329,7 +14329,7 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 1840,
-    "per_uur": 45.7,
+    "per_uur": 45.6,
     "per_richting": 22.8
    }
   },
@@ -15350,7 +15350,7 @@
     "per_uur": 7.5,
     "tram": false
    },
-   "haltes_binnen": 7,
+   "haltes_binnen": 8,
    "bus": {
     "naam": "Gent Glasgowstraat",
     "m": 130,
@@ -15595,7 +15595,7 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 1290,
-    "per_uur": 45.7,
+    "per_uur": 45.6,
     "per_richting": 22.8
    }
   },
@@ -16505,7 +16505,7 @@
     "per_uur": 7.6,
     "tram": false
    },
-   "haltes_binnen": 6,
+   "haltes_binnen": 7,
    "bus": {
     "naam": "Gent Rotterdamstraat",
     "m": 90,
@@ -17281,7 +17281,7 @@
      "nl": "Antwerpen-Berchem"
     },
     "m": 2200,
-    "per_uur": 45.7,
+    "per_uur": 45.6,
     "per_richting": 22.8
    }
   },
