@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T00:00:00+01:00",
+  "last_updated": "2026-12-14T00:00:00+01:00",
   "ttl": 86400,
   "version": "3.0",
   "data": {
@@ -2154,7 +2154,7 @@
         "lon": 3.74688,
         "post_code": "9040",
         "is_virtual_station": true,
-        "region_id": "degage-antwerpen",
+        "region_id": "gent-oud-gentbrugge",
         "vehicle_types_capacity": [
           {
             "vehicle_type_ids": [
@@ -17117,36 +17117,6 @@
         ]
       },
       {
-        "station_id": "st-izqntoehryif",
-        "name": [
-          {
-            "text": "ZafiraMerelbeke",
-            "language": "nl"
-          },
-          {
-            "text": "ZafiraMerelbeke",
-            "language": "fr"
-          },
-          {
-            "text": "ZafiraMerelbeke",
-            "language": "en"
-          }
-        ],
-        "lat": 51.008374,
-        "lon": 3.754987,
-        "post_code": "9820",
-        "is_virtual_station": true,
-        "region_id": "merelbeke",
-        "vehicle_types_capacity": [
-          {
-            "vehicle_type_ids": [
-              "car-combustion-passenger-7-opel-zafira-manual-nav"
-            ],
-            "count": 1
-          }
-        ]
-      },
-      {
         "station_id": "st-muhddkjoythb",
         "name": [
           {
@@ -17381,36 +17351,6 @@
           {
             "vehicle_type_ids": [
               "car-electric-passenger-5-tesla-model-3-automatic-nav"
-            ],
-            "count": 1
-          }
-        ]
-      },
-      {
-        "station_id": "st-glnptihuxphu",
-        "name": [
-          {
-            "text": "Zetternammeke",
-            "language": "nl"
-          },
-          {
-            "text": "Zetternammeke",
-            "language": "fr"
-          },
-          {
-            "text": "Zetternammeke",
-            "language": "en"
-          }
-        ],
-        "lat": 51.028279,
-        "lon": 3.752186,
-        "post_code": "9050",
-        "is_virtual_station": true,
-        "region_id": "gent-moscou-vogelhoek",
-        "vehicle_types_capacity": [
-          {
-            "vehicle_type_ids": [
-              "car-combustion-passenger-5-citroen-c3-manual"
             ],
             "count": 1
           }

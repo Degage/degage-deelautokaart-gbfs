@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T00:00:00+01:00",
+  "last_updated": "2026-12-14T00:00:00+01:00",
   "ttl": 86400,
   "version": "1.0",
   "toelichting": [
@@ -1524,8 +1524,8 @@
         },
         "plaats": "Sint-Amandsberg",
         "postcode": "9040",
-        "district": "Dégage Antwerpen",
-        "contact": "antwerpen@degage.be"
+        "district": "Gent - Oud-Gentbrugge",
+        "contact": "gent.oud-gentbrugge@degage.be"
       },
       {
         "station_id": "st-coryyltxgxah",
@@ -12033,28 +12033,6 @@
         "contact": "gent.brugsepoortrooigem@degage.be"
       },
       {
-        "station_id": "st-izqntoehryif",
-        "vehicle_type_id": "car-combustion-passenger-7-opel-zafira-manual-nav",
-        "naam": "ZafiraMerelbeke",
-        "merk": "Opel",
-        "model": "Zafira",
-        "carrosserie": "Personenwagen",
-        "brandstof": "benzine",
-        "zitplaatsen": 7,
-        "versnellingsbak": "manueel",
-        "bouwjaar": 2014,
-        "klasse": "A",
-        "euronorm": "Euro 5",
-        "toebehoren": {
-          "gps": true,
-          "trekhaak": true
-        },
-        "plaats": "Merelbeke",
-        "postcode": "9820",
-        "district": "Merelbeke",
-        "contact": "merelbeke@degage.be"
-      },
-      {
         "station_id": "st-muhddkjoythb",
         "vehicle_type_id": "car-combustion-passenger-5-renault-clio-manual",
         "naam": "ZalmClio",
@@ -12219,27 +12197,6 @@
         "klasse": "A",
         "toebehoren": {
           "gps": true,
-          "kinderzitje": true
-        },
-        "plaats": "Gentbrugge",
-        "postcode": "9050",
-        "district": "Gent - Moscou-Vogelhoek",
-        "contact": "gent.moscou-vogelhoek@degage.be"
-      },
-      {
-        "station_id": "st-glnptihuxphu",
-        "vehicle_type_id": "car-combustion-passenger-5-citroen-c3-manual",
-        "naam": "Zetternammeke",
-        "merk": "Citroën",
-        "model": "C3",
-        "carrosserie": "Personenwagen",
-        "brandstof": "benzine",
-        "zitplaatsen": 5,
-        "versnellingsbak": "manueel",
-        "bouwjaar": 2021,
-        "klasse": "A",
-        "euronorm": "Euro 6",
-        "toebehoren": {
           "kinderzitje": true
         },
         "plaats": "Gentbrugge",
