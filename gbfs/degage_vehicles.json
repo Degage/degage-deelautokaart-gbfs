@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T00:00:00+01:00",
+  "last_updated": "2026-12-16T00:00:00+01:00",
   "ttl": 86400,
   "version": "1.0",
   "toelichting": [
@@ -321,7 +321,9 @@
         "versnellingsbak": "manueel",
         "klasse": "A",
         "euronorm": "Euro 5",
-        "toebehoren": {},
+        "toebehoren": {
+          "leren_autorijden": true
+        },
         "plaats": "Mechelen",
         "postcode": "2800",
         "district": "Mechelen",
