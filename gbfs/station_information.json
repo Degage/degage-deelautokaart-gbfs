@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T00:00:00+01:00",
+  "last_updated": "2026-12-22T00:00:00+01:00",
   "ttl": 86400,
   "version": "3.0",
   "data": {
@@ -8945,7 +8945,7 @@
         ]
       },
       {
-        "station_id": "st-xsfhtowtseuq",
+        "station_id": "st-mgfdxulkzdko",
         "name": [
           {
             "text": "Linde",
@@ -8960,9 +8960,9 @@
             "language": "en"
           }
         ],
-        "lat": 51.063751,
-        "lon": 3.761064,
-        "post_code": "9040",
+        "lat": 51.097828,
+        "lon": 3.783985,
+        "post_code": "9041",
         "is_virtual_station": true,
         "region_id": "degage-sint-amandsberg",
         "vehicle_types_capacity": [

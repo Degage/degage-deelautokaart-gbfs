@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T00:00:00+01:00",
+  "last_updated": "2026-12-22T00:00:00+01:00",
   "ttl": 86400,
   "version": "1.0",
   "toelichting": [
@@ -6309,7 +6309,7 @@
         "contact": "brugge@degage.be"
       },
       {
-        "station_id": "st-xsfhtowtseuq",
+        "station_id": "st-mgfdxulkzdko",
         "vehicle_type_id": "car-combustion-passenger-4-peugeot-108-manual-nav",
         "naam": "Linde",
         "merk": "Peugeot",
@@ -6325,8 +6325,8 @@
           "gps": true,
           "leren_autorijden": true
         },
-        "plaats": "Sint-Amandsberg",
-        "postcode": "9040",
+        "plaats": "Oostakker",
+        "postcode": "9041",
         "district": "Dégage Sint-Amandsberg",
         "contact": "gent.sint-amandsberg@degage.be"
       },
