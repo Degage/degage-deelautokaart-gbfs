@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T00:00:00+01:00",
+  "last_updated": "2026-12-23T00:00:00+01:00",
   "ttl": 86400,
   "version": "1.0",
   "toelichting": [
@@ -695,6 +695,7 @@
         "versnellingsbak": "manueel",
         "bouwjaar": 2016,
         "klasse": "A",
+        "euronorm": "Euro 6",
         "toebehoren": {
           "gps": true,
           "trekhaak": true,
@@ -6162,25 +6163,6 @@
         "contact": "info@degage.be"
       },
       {
-        "station_id": "st-cjunjbcmxgod",
-        "vehicle_type_id": "car-hybrid-passenger-4-fiat-500-312-manual",
-        "naam": "LeoDieCabrio",
-        "merk": "Fiat 500",
-        "model": "312",
-        "carrosserie": "Personenwagen",
-        "brandstof": "hybride",
-        "zitplaatsen": 4,
-        "versnellingsbak": "manueel",
-        "bouwjaar": 2022,
-        "klasse": "A",
-        "euronorm": "Euro 6",
-        "toebehoren": {},
-        "plaats": "Gentbrugge",
-        "postcode": "9050",
-        "district": "Gent - Moscou-Vogelhoek",
-        "contact": "gent.moscou-vogelhoek@degage.be"
-      },
-      {
         "station_id": "st-isyfnpadjmso",
         "vehicle_type_id": "car-combustion-passenger-5-opel-astra-ab-hatchback-manual",
         "naam": "LeonardoNiCabrio",
@@ -6327,8 +6309,8 @@
         },
         "plaats": "Oostakker",
         "postcode": "9041",
-        "district": "Dégage Sint-Amandsberg",
-        "contact": "gent.sint-amandsberg@degage.be"
+        "district": "Gent - Oostakker",
+        "contact": "gent.oostakker@degage.be"
       },
       {
         "station_id": "st-jdhquthhyumm",
@@ -9693,6 +9675,7 @@
         "versnellingsbak": "manueel",
         "bouwjaar": 2018,
         "klasse": "A",
+        "euronorm": "Euro 6",
         "toebehoren": {},
         "plaats": "Melle",
         "postcode": "9090",

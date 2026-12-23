@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T00:00:00+01:00",
+  "last_updated": "2026-12-23T00:00:00+01:00",
   "ttl": 86400,
   "version": "3.0",
   "data": {
@@ -8735,36 +8735,6 @@
         ]
       },
       {
-        "station_id": "st-cjunjbcmxgod",
-        "name": [
-          {
-            "text": "LeoDieCabrio",
-            "language": "nl"
-          },
-          {
-            "text": "LeoDieCabrio",
-            "language": "fr"
-          },
-          {
-            "text": "LeoDieCabrio",
-            "language": "en"
-          }
-        ],
-        "lat": 51.029213,
-        "lon": 3.754665,
-        "post_code": "9050",
-        "is_virtual_station": true,
-        "region_id": "gent-moscou-vogelhoek",
-        "vehicle_types_capacity": [
-          {
-            "vehicle_type_ids": [
-              "car-hybrid-passenger-4-fiat-500-312-manual"
-            ],
-            "count": 1
-          }
-        ]
-      },
-      {
         "station_id": "st-isyfnpadjmso",
         "name": [
           {
@@ -8964,7 +8934,7 @@
         "lon": 3.783985,
         "post_code": "9041",
         "is_virtual_station": true,
-        "region_id": "degage-sint-amandsberg",
+        "region_id": "gent-oostakker",
         "vehicle_types_capacity": [
           {
             "vehicle_type_ids": [

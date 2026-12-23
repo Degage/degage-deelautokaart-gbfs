@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T00:00:00+01:00",
+  "last_updated": "2026-12-23T00:00:00+01:00",
   "ttl": 86400,
   "version": "3.0",
   "data": {
@@ -27037,74 +27037,6 @@
           },
           {
             "text": "Van, electric, 5 seats, automatic gearbox",
-            "language": "en"
-          }
-        ],
-        "wheel_count": 4,
-        "return_constraint": "roundtrip_station"
-      },
-      {
-        "vehicle_type_id": "car-hybrid-passenger-4-fiat-500-312-manual",
-        "form_factor": "car",
-        "rider_capacity": 4,
-        "propulsion_type": "hybrid",
-        "max_range_meters": 400000,
-        "name": [
-          {
-            "text": "Fiat 500 312",
-            "language": "nl"
-          },
-          {
-            "text": "Fiat 500 312",
-            "language": "fr"
-          },
-          {
-            "text": "Fiat 500 312",
-            "language": "en"
-          }
-        ],
-        "vehicle_accessories": [
-          "manual"
-        ],
-        "make": [
-          {
-            "text": "Fiat 500",
-            "language": "nl"
-          },
-          {
-            "text": "Fiat 500",
-            "language": "fr"
-          },
-          {
-            "text": "Fiat 500",
-            "language": "en"
-          }
-        ],
-        "model": [
-          {
-            "text": "312",
-            "language": "nl"
-          },
-          {
-            "text": "312",
-            "language": "fr"
-          },
-          {
-            "text": "312",
-            "language": "en"
-          }
-        ],
-        "description": [
-          {
-            "text": "Personenwagen, hybride, 4 zitplaatsen, manuele versnellingsbak",
-            "language": "nl"
-          },
-          {
-            "text": "Voiture, hybride, 4 places, boîte manuelle",
-            "language": "fr"
-          },
-          {
-            "text": "Passenger car, hybrid, 4 seats, manual gearbox",
             "language": "en"
           }
         ],
