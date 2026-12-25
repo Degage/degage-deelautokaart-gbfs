@@ -66,10 +66,13 @@ dan een gok. Het script zegt bij elke run welke modellen dat zijn.
 from __future__ import annotations
 
 import json
+import os
 import re
 import statistics
 import sys
+import time
 import unicodedata
+import urllib.error
 import urllib.request
 from collections import defaultdict
 from pathlib import Path
@@ -78,6 +81,10 @@ BRON_URL = "https://raw.githubusercontent.com/KilowattApp/open-ev-data/master/da
 BRON_NAAM = "Open EV Data"
 BRON_PAGINA = "https://github.com/KilowattApp/open-ev-data"
 UA = "DegageDeelautokaart/1.0 (https://www.degage.be/; info@degage.be)"
+
+# Hapert de bron even (een 503, een time-out), dan zoveel seconden wachten voor elke
+# volgende poging.
+WACHT_S = (5, 15, 45)
 
 # Alleen volledig elektrische wagens. Een gewone hybride heeft geen elektrisch bereik om te
 # tonen, en bij een plug-in hybride zou het elektrische bereik naast een benzinetank staan —
@@ -138,11 +145,33 @@ def modelsleutel(model: str) -> str:
     return m
 
 
+class BronOnbereikbaar(Exception):
+    """De bron hapert, ook na opnieuw proberen. Dat gaat meestal vanzelf over."""
+
+
 def haal_bron() -> list[dict]:
+    """De varianten uit Open EV Data.
+
+    Alleen een voorbijgaande storing wordt opnieuw geprobeerd. Een 404 of een onleesbaar
+    antwoord gaat niet vanzelf over: dat faalt meteen, zodat iemand het ziet.
+    """
     zeg(f"bron        {BRON_URL}")
     verzoek = urllib.request.Request(BRON_URL, headers={"User-Agent": UA})
-    with urllib.request.urlopen(verzoek, timeout=120) as antwoord:
-        data = json.load(antwoord)
+    for wacht in (*WACHT_S, None):
+        try:
+            with urllib.request.urlopen(verzoek, timeout=60) as antwoord:
+                data = json.load(antwoord)
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 429 and e.code < 500:
+                raise
+            fout = e
+        except OSError as e:    # ook URLError, een time-out en een verbroken verbinding
+            fout = e
+        if wacht is None:
+            raise BronOnbereikbaar(str(fout)) from fout
+        zeg(f"            {fout} — opnieuw over {wacht} s")
+        time.sleep(wacht)
     lijst = data.get("data", data)
     zeg(f"            {len(lijst)} varianten, bijgewerkt {data.get('meta', {}).get('updated_at', '?')}")
     return lijst
@@ -233,7 +262,20 @@ def main() -> int:
     modellen = sorted({(w["merk"], w["model"], w.get("bouwjaar") or 0)
                        for w in wagens if w.get("brandstof") in BRANDSTOFFEN})
     zeg(f"feed        {len(modellen)} elektrische merk+model+bouwjaar-combinaties")
-    per_merk = varianten_per_merk(haal_bron())
+    try:
+        per_merk = varianten_per_merk(haal_bron())
+    except BronOnbereikbaar as e:
+        if not oud:
+            zeg(f"FOUT: de bron is onbereikbaar ({e}) en er is geen vorige versie van {uit}.")
+            return 1
+        # Het bereik is een extraatje: een storing daar mag de feed niet tegenhouden.
+        melding = (f"Open EV Data is onbereikbaar ({e}). map/bereik.json houdt de vorige "
+                   "versie; een nieuw elektrisch model krijgt zijn bereik bij de volgende run.")
+        zeg()
+        zeg(f"LET OP: {melding}")
+        if os.environ.get("GITHUB_ACTIONS") == "true":
+            zeg(f"::warning title=Rijbereik niet ververst::{melding}")
+        return 0
     zeg()
 
     resultaat, handmatig, niet_gevonden = {}, 0, []
