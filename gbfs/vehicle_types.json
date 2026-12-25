@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T00:00:00+01:00",
+  "last_updated": "2026-12-25T00:00:00+01:00",
   "ttl": 86400,
   "version": "3.0",
   "data": {
@@ -17995,7 +17995,7 @@
         "return_constraint": "roundtrip_station"
       },
       {
-        "vehicle_type_id": "car-combustion-van-7-peugeot-rifter-active-long-7pl-automatic",
+        "vehicle_type_id": "car-combustion-van-7-peugeot-rifter-active-long-7pl-manual-nav",
         "form_factor": "car",
         "rider_capacity": 7,
         "propulsion_type": "combustion",
@@ -18015,7 +18015,8 @@
           }
         ],
         "vehicle_accessories": [
-          "automatic"
+          "manual",
+          "navigation"
         ],
         "make": [
           {
@@ -18047,15 +18048,15 @@
         ],
         "description": [
           {
-            "text": "Bestelwagen, benzine of gas, 7 zitplaatsen, automatische versnellingsbak",
+            "text": "Bestelwagen, benzine of gas, 7 zitplaatsen, manuele versnellingsbak, met gps",
             "language": "nl"
           },
           {
-            "text": "Camionnette, essence ou gaz, 7 places, boîte automatique",
+            "text": "Camionnette, essence ou gaz, 7 places, boîte manuelle, avec GPS",
             "language": "fr"
           },
           {
-            "text": "Van, petrol or gas, 7 seats, automatic gearbox",
+            "text": "Van, petrol or gas, 7 seats, manual gearbox, with GPS",
             "language": "en"
           }
         ],

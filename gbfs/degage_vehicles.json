@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T00:00:00+01:00",
+  "last_updated": "2026-12-25T00:00:00+01:00",
   "ttl": 86400,
   "version": "1.0",
   "toelichting": [
@@ -9916,18 +9916,23 @@
       },
       {
         "station_id": "st-cyjrvcprwlef",
-        "vehicle_type_id": "car-combustion-van-7-peugeot-rifter-active-long-7pl-automatic",
+        "vehicle_type_id": "car-combustion-van-7-peugeot-rifter-active-long-7pl-manual-nav",
         "naam": "SchelderodeRifter",
         "merk": "Peugeot",
         "model": "Rifter Active Long 7pl",
         "carrosserie": "Bestelwagen",
         "brandstof": "benzine",
         "zitplaatsen": 7,
-        "versnellingsbak": "automatisch",
+        "versnellingsbak": "manueel",
         "bouwjaar": 2020,
         "klasse": "B",
         "euronorm": "Euro 6",
-        "toebehoren": {},
+        "toebehoren": {
+          "gps": true,
+          "trekhaak": true,
+          "aanhanger": true,
+          "bed": true
+        },
         "plaats": "Schelderode",
         "postcode": "9820",
         "district": "Merelbeke",

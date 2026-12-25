@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T00:00:00+01:00",
+  "last_updated": "2026-12-25T00:00:00+01:00",
   "ttl": 86400,
   "version": "3.0",
   "data": {
@@ -14080,7 +14080,7 @@
         "vehicle_types_capacity": [
           {
             "vehicle_type_ids": [
-              "car-combustion-van-7-peugeot-rifter-active-long-7pl-automatic"
+              "car-combustion-van-7-peugeot-rifter-active-long-7pl-manual-nav"
             ],
             "count": 1
           }
