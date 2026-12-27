@@ -1,6 +1,6 @@
 {
  "toelichting": "Per standplaats de Mobiscore (Departement Omgeving, Vlaamse overheid) en feiten over openbaar vervoer, door scripts/haal_ov.py. De Mobiscore is de totaalscore van de hectarecel, opgevraagd op het vervaagde punt uit de feed. De OV-feiten zijn keuzes, geen gegevens: zie de uitleg bovenaan dat script. Bussen en trams per richting (de drukste kant van de halte), treinen als totaal gedeeld door twee. `bus` en `tram` zijn de dichtste halte met alleen die soort (voor het filter en de popup); `halte` de dichtste met bus of tram, voor een kaart die dat nog verwacht; flexvervoer telt niet mee; afstanden in vogelvlucht.",
- "voor_feed": "2026-12-20T00:00:00+01:00",
+ "voor_feed": "2026-12-25T00:00:00+01:00",
  "referentiedag": "2026-12-29",
  "venster": "07:00-19:00",
  "stralen_m": {
@@ -22,13 +22,13 @@
    "naam": "De Lijn",
    "url": "https://data.gtfs.be/delijn/gtfs/be-delijn-gtfs.zip",
    "via": "data.gtfs.be",
-   "versie": "20261218_20270226_003000"
+   "versie": "20261226_20270228_003000"
   },
   "nmbs": {
    "naam": "NMBS",
    "url": "https://gtfs.irail.be/nmbs/gtfs/latest.zip",
    "via": "gtfs.irail.be",
-   "versie": "2026-12-19"
+   "versie": "2026-12-26"
   }
  },
  "stations": {
@@ -1178,7 +1178,7 @@
     "per_uur": 17.6,
     "tram": false
    },
-   "haltes_binnen": 11,
+   "haltes_binnen": 8,
    "bus": {
     "naam": "Halle Ninoofsepoort",
     "m": 30,
@@ -1650,39 +1650,6 @@
     "m": 3420,
     "per_uur": 11.9,
     "per_richting": 6.0
-   }
-  },
-  "st-cjunjbcmxgod": {
-   "mobiscore": 8.8,
-   "halte": {
-    "naam": "Gentbrugge Arsenaal",
-    "m": 490,
-    "per_richting": 11.7,
-    "per_uur": 23.2,
-    "tram": false
-   },
-   "haltes_binnen": 9,
-   "bus": {
-    "naam": "Gentbrugge Arsenaal",
-    "m": 490,
-    "per_richting": 11.7,
-    "per_uur": 23.2
-   },
-   "tram": {
-    "naam": "Gentbrugge Schooldreef",
-    "m": 500,
-    "per_richting": 5.9,
-    "per_uur": 11.8
-   },
-   "trein": {
-    "naam": {
-     "fr": "Gentbrugge",
-     "en": "Gentbrugge",
-     "nl": "Gentbrugge"
-    },
-    "m": 1060,
-    "per_uur": 4.2,
-    "per_richting": 2.1
    }
   },
   "st-cjydviokdhrn": {
@@ -6491,7 +6458,7 @@
     "per_uur": 4.0,
     "tram": false
    },
-   "haltes_binnen": 12,
+   "haltes_binnen": 11,
    "bus": {
     "naam": "Sint-Rochus Kerk",
     "m": 40,
@@ -8694,6 +8661,39 @@
     "m": 2460,
     "per_uur": 11.5,
     "per_richting": 5.8
+   }
+  },
+  "st-mgfdxulkzdko": {
+   "mobiscore": 7.3,
+   "halte": {
+    "naam": "Oostakker Zalegemstraat",
+    "m": 470,
+    "per_richting": 1.9,
+    "per_uur": 3.8,
+    "tram": false
+   },
+   "haltes_binnen": 3,
+   "bus": {
+    "naam": "Oostakker Zalegemstraat",
+    "m": 470,
+    "per_richting": 1.9,
+    "per_uur": 3.8
+   },
+   "tram": {
+    "naam": "Gent Muidebrug",
+    "m": 4910,
+    "per_richting": 11.9,
+    "per_uur": 11.9
+   },
+   "trein": {
+    "naam": {
+     "fr": "Wondelgem",
+     "en": "Wondelgem",
+     "nl": "Wondelgem"
+    },
+    "m": 4660,
+    "per_uur": 2.0,
+    "per_richting": 1.0
    }
   },
   "st-mgvddgkwjdhz": {
@@ -11069,7 +11069,7 @@
   "st-ossazlxwhses": {
    "mobiscore": 9.5,
    "halte": {
-    "naam": "Gent de Heerestraat",
+    "naam": "Gent Ottergemsesteenweg",
     "m": 150,
     "per_richting": 6.4,
     "per_uur": 12.8,
@@ -11077,7 +11077,7 @@
    },
    "haltes_binnen": 21,
    "bus": {
-    "naam": "Gent de Heerestraat",
+    "naam": "Gent Ottergemsesteenweg",
     "m": 150,
     "per_richting": 6.4,
     "per_uur": 12.8
@@ -13046,7 +13046,7 @@
     "per_uur": 6.0,
     "tram": false
    },
-   "haltes_binnen": 10,
+   "haltes_binnen": 9,
    "bus": {
     "naam": "Gent Heymanslaan",
     "m": 120,
@@ -17277,39 +17277,6 @@
     "m": 3420,
     "per_uur": 2.0,
     "per_richting": 1.0
-   }
-  },
-  "st-xsfhtowtseuq": {
-   "mobiscore": 9.1,
-   "halte": {
-    "naam": "Sint-Amandsberg Jef Crickstraat",
-    "m": 220,
-    "per_richting": 3.9,
-    "per_uur": 7.8,
-    "tram": false
-   },
-   "haltes_binnen": 8,
-   "bus": {
-    "naam": "Sint-Amandsberg Jef Crickstraat",
-    "m": 220,
-    "per_richting": 3.9,
-    "per_uur": 7.8
-   },
-   "tram": {
-    "naam": "Gent Heilig-Kerst",
-    "m": 2240,
-    "per_richting": 6.0,
-    "per_uur": 11.9
-   },
-   "trein": {
-    "naam": {
-     "fr": "Gand-Dampoort",
-     "en": "Gand-Dampoort",
-     "nl": "Gent-Dampoort"
-    },
-    "m": 1650,
-    "per_uur": 11.9,
-    "per_richting": 6.0
    }
   },
   "st-xsiznopaiqoj": {
