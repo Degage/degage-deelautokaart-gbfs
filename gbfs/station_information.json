@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T00:00:00+01:00",
+  "last_updated": "2026-12-29T00:00:00+01:00",
   "ttl": 86400,
   "version": "3.0",
   "data": {
@@ -3785,36 +3785,6 @@
         ]
       },
       {
-        "station_id": "st-tyfrzchmeemi",
-        "name": [
-          {
-            "text": "DeIdealePartner",
-            "language": "nl"
-          },
-          {
-            "text": "DeIdealePartner",
-            "language": "fr"
-          },
-          {
-            "text": "DeIdealePartner",
-            "language": "en"
-          }
-        ],
-        "lat": 51.137948,
-        "lon": 4.220896,
-        "post_code": "9140",
-        "is_virtual_station": true,
-        "region_id": "sint-niklaas",
-        "vehicle_types_capacity": [
-          {
-            "vehicle_type_ids": [
-              "car-combustion-van-5-peugeot-partner-tepee-manual"
-            ],
-            "count": 1
-          }
-        ]
-      },
-      {
         "station_id": "st-cbbobqfjlffb",
         "name": [
           {
@@ -6269,36 +6239,6 @@
           {
             "vehicle_type_ids": [
               "car-combustion_diesel-van-5-renault-kangoo-manual"
-            ],
-            "count": 1
-          }
-        ]
-      },
-      {
-        "station_id": "st-ndpdkzmogbej",
-        "name": [
-          {
-            "text": "Gec",
-            "language": "nl"
-          },
-          {
-            "text": "Gec",
-            "language": "fr"
-          },
-          {
-            "text": "Gec",
-            "language": "en"
-          }
-        ],
-        "lat": 51.046087,
-        "lon": 3.728672,
-        "post_code": "9000",
-        "is_virtual_station": true,
-        "region_id": "gent-binnenstad",
-        "vehicle_types_capacity": [
-          {
-            "vehicle_type_ids": [
-              "car-combustion_diesel-passenger-5-citroen-c3-picasso-manual"
             ],
             "count": 1
           }
@@ -14411,36 +14351,6 @@
           {
             "vehicle_type_ids": [
               "car-electric-passenger-5-peugeot-e-208-automatic"
-            ],
-            "count": 1
-          }
-        ]
-      },
-      {
-        "station_id": "st-pafxsnsqafpx",
-        "name": [
-          {
-            "text": "Smurfkangoo",
-            "language": "nl"
-          },
-          {
-            "text": "Smurfkangoo",
-            "language": "fr"
-          },
-          {
-            "text": "Smurfkangoo",
-            "language": "en"
-          }
-        ],
-        "lat": 50.899942,
-        "lon": 4.732383,
-        "post_code": "3010",
-        "is_virtual_station": true,
-        "region_id": "leuven",
-        "vehicle_types_capacity": [
-          {
-            "vehicle_type_ids": [
-              "car-combustion-van-5-renault-kangoo-automatic"
             ],
             "count": 1
           }

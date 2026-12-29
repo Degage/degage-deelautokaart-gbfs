@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T00:00:00+01:00",
+  "last_updated": "2026-12-29T00:00:00+01:00",
   "ttl": 86400,
   "version": "3.0",
   "data": {
@@ -18589,74 +18589,6 @@
           },
           {
             "text": "C3",
-            "language": "en"
-          }
-        ],
-        "description": [
-          {
-            "text": "Personenwagen, diesel, 5 zitplaatsen, manuele versnellingsbak",
-            "language": "nl"
-          },
-          {
-            "text": "Voiture, diesel, 5 places, boîte manuelle",
-            "language": "fr"
-          },
-          {
-            "text": "Passenger car, diesel, 5 seats, manual gearbox",
-            "language": "en"
-          }
-        ],
-        "wheel_count": 4,
-        "return_constraint": "roundtrip_station"
-      },
-      {
-        "vehicle_type_id": "car-combustion_diesel-passenger-5-citroen-c3-picasso-manual",
-        "form_factor": "car",
-        "rider_capacity": 5,
-        "propulsion_type": "combustion_diesel",
-        "max_range_meters": 400000,
-        "name": [
-          {
-            "text": "Citroën C3 Picasso",
-            "language": "nl"
-          },
-          {
-            "text": "Citroën C3 Picasso",
-            "language": "fr"
-          },
-          {
-            "text": "Citroën C3 Picasso",
-            "language": "en"
-          }
-        ],
-        "vehicle_accessories": [
-          "manual"
-        ],
-        "make": [
-          {
-            "text": "Citroën",
-            "language": "nl"
-          },
-          {
-            "text": "Citroën",
-            "language": "fr"
-          },
-          {
-            "text": "Citroën",
-            "language": "en"
-          }
-        ],
-        "model": [
-          {
-            "text": "C3 Picasso",
-            "language": "nl"
-          },
-          {
-            "text": "C3 Picasso",
-            "language": "fr"
-          },
-          {
-            "text": "C3 Picasso",
             "language": "en"
           }
         ],
