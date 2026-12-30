@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T00:00:00+01:00",
+  "last_updated": "2026-12-30T00:00:00+01:00",
   "ttl": 86400,
   "version": "3.0",
   "data": {
@@ -10109,36 +10109,6 @@
           {
             "vehicle_type_ids": [
               "car-combustion-passenger-5-skoda-scala-manual-nav"
-            ],
-            "count": 1
-          }
-        ]
-      },
-      {
-        "station_id": "st-vlzivdfdlozp",
-        "name": [
-          {
-            "text": "Mini-mobiel",
-            "language": "nl"
-          },
-          {
-            "text": "Mini-mobiel",
-            "language": "fr"
-          },
-          {
-            "text": "Mini-mobiel",
-            "language": "en"
-          }
-        ],
-        "lat": 50.744387,
-        "lon": 4.233232,
-        "post_code": "1500",
-        "is_virtual_station": true,
-        "region_id": "halle",
-        "vehicle_types_capacity": [
-          {
-            "vehicle_type_ids": [
-              "car-combustion-passenger-4-toyota-aygo-automatic"
             ],
             "count": 1
           }
