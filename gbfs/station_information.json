@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T00:00:00+01:00",
+  "last_updated": "2027-01-01T00:00:00+01:00",
   "ttl": 86400,
   "version": "3.0",
   "data": {
@@ -8909,36 +8909,6 @@
           {
             "vehicle_type_ids": [
               "car-combustion-passenger-5-hyundai-i-10-manual"
-            ],
-            "count": 1
-          }
-        ]
-      },
-      {
-        "station_id": "st-punusbjadzut",
-        "name": [
-          {
-            "text": "LittleCarrier",
-            "language": "nl"
-          },
-          {
-            "text": "LittleCarrier",
-            "language": "fr"
-          },
-          {
-            "text": "LittleCarrier",
-            "language": "en"
-          }
-        ],
-        "lat": 51.060763,
-        "lon": 3.710952,
-        "post_code": "9000",
-        "is_virtual_station": true,
-        "region_id": "gent-rabot",
-        "vehicle_types_capacity": [
-          {
-            "vehicle_type_ids": [
-              "car-combustion_diesel-van-3-peugeot-expert-l2h1-manual-nav"
             ],
             "count": 1
           }

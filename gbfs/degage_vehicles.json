@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T00:00:00+01:00",
+  "last_updated": "2027-01-01T00:00:00+01:00",
   "ttl": 86400,
   "version": "1.0",
   "toelichting": [
@@ -6284,29 +6284,6 @@
         "klasse": "A",
         "euronorm": "Euro 6",
         "toebehoren": {
-          "huisdieren": true
-        },
-        "plaats": "Gent",
-        "postcode": "9000",
-        "district": "Gent - Rabot",
-        "contact": "gent.brugsepoortrooigem@degage.be"
-      },
-      {
-        "station_id": "st-punusbjadzut",
-        "vehicle_type_id": "car-combustion_diesel-van-3-peugeot-expert-l2h1-manual-nav",
-        "naam": "LittleCarrier",
-        "merk": "Peugeot",
-        "model": "Expert L2H1",
-        "carrosserie": "Bestelwagen",
-        "brandstof": "diesel",
-        "zitplaatsen": 3,
-        "versnellingsbak": "manueel",
-        "bouwjaar": 2015,
-        "klasse": "B",
-        "euronorm": "Euro 5",
-        "toebehoren": {
-          "gps": true,
-          "trekhaak": true,
           "huisdieren": true
         },
         "plaats": "Gent",

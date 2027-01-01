@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T00:00:00+01:00",
+  "last_updated": "2027-01-01T00:00:00+01:00",
   "ttl": 86400,
   "version": "3.0",
   "data": {
@@ -21743,75 +21743,6 @@
           },
           {
             "text": "Jumpy",
-            "language": "en"
-          }
-        ],
-        "description": [
-          {
-            "text": "Bestelwagen, diesel, 3 zitplaatsen, manuele versnellingsbak, met gps",
-            "language": "nl"
-          },
-          {
-            "text": "Camionnette, diesel, 3 places, boîte manuelle, avec GPS",
-            "language": "fr"
-          },
-          {
-            "text": "Van, diesel, 3 seats, manual gearbox, with GPS",
-            "language": "en"
-          }
-        ],
-        "wheel_count": 4,
-        "return_constraint": "roundtrip_station"
-      },
-      {
-        "vehicle_type_id": "car-combustion_diesel-van-3-peugeot-expert-l2h1-manual-nav",
-        "form_factor": "car",
-        "rider_capacity": 3,
-        "propulsion_type": "combustion_diesel",
-        "max_range_meters": 400000,
-        "name": [
-          {
-            "text": "Peugeot Expert L2H1",
-            "language": "nl"
-          },
-          {
-            "text": "Peugeot Expert L2H1",
-            "language": "fr"
-          },
-          {
-            "text": "Peugeot Expert L2H1",
-            "language": "en"
-          }
-        ],
-        "vehicle_accessories": [
-          "manual",
-          "navigation"
-        ],
-        "make": [
-          {
-            "text": "Peugeot",
-            "language": "nl"
-          },
-          {
-            "text": "Peugeot",
-            "language": "fr"
-          },
-          {
-            "text": "Peugeot",
-            "language": "en"
-          }
-        ],
-        "model": [
-          {
-            "text": "Expert L2H1",
-            "language": "nl"
-          },
-          {
-            "text": "Expert L2H1",
-            "language": "fr"
-          },
-          {
-            "text": "Expert L2H1",
             "language": "en"
           }
         ],
